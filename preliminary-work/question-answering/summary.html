@@ -1,0 +1,672 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Question Answering — Summary</title><style>
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 1200px; margin: 2rem auto; padding: 0 1rem; color: #222; line-height: 1.55; }
+h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
+h2 { font-size: 1.1rem; margin-top: 2rem; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+h3 { font-size: 1.0rem; margin-top: 1.5rem; }
+hr { border: none; border-top: 1px solid #ccc; margin: 1.5rem 0; }
+table { border-collapse: collapse; font-size: 0.85rem; margin: 0.8rem 0 1.5rem; }
+th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f4f4f4; padding: 1px 4px; border-radius: 3px; font-size: 0.85em; }
+a { color: #1858a7; }
+.back { font-size: 0.82rem; margin-bottom: 1.5rem; }
+.dates { font-size: 0.8rem; color: #666; margin: 0.25rem 0 1.25rem; line-height: 1.45; }.scope { font-size: 0.85rem; color: #222; background: #f4f6f8; border-left: 3px solid #5a7ea8; padding: 0.5rem 0.8rem; margin: 0.4rem 0 0.9rem; line-height: 1.55; max-width: 900px; }</style></head><body>
+<p class="scope"><b>Condition:</b> Naive vs Guided — both conditions, scored identically<br><b>Figures shown:</b> mean accuracy across all 10 runs, naive and guided side by side</p>
+<p class="dates">Page generated: 2026-11-15<br>Data (model runs) generated: 2026-04-11<br>Scoring inputs: ground truth <code>cc2ed8f5</code>, evaluate.py <code>f9b1413b</code></p>
+<!-- provenance: ckpt=2026-04-11 gt=cc2ed8f5 eval=f9b1413b gen=2026-11-15 -->
+
+<p class="back"><a href="/preliminary-work/question-answering/">&larr; Question Answering</a></p>
+<h1>Part I: Question Answering — Summary</h1>
+<p>39 page images, 22 questions per page, 5 models, 10 runs each, in two conditions:</p>
+<ul>
+<li><strong>Naive</strong>: the page image, the 22 questions and the answer rules.</li>
+<li><strong>Guided</strong>: the same, plus the <a href="expert_guidance.html">expert guidance</a> knowledge transfer.</li>
+</ul>
+<hr />
+<h2>How scoring works</h2>
+<p>Scoring is defined in <strong><a href="eval_guidelines.html">eval_guidelines.html</a></strong>. Both conditions are scored by the same code and the same rules, so the prompt is the only difference between them. In brief:</p>
+<ul>
+<li><strong>Yes/no and counting questions</strong> are right or wrong (1 or 0). An answer of <code>illegible</code> counts as wrong.</li>
+<li><strong>Q2 (the year)</strong> is right or wrong, except that a year written with <code>?</code> for unreadable digits earns partial credit by character accuracy.</li>
+<li><strong>Q5 (where the signature is)</strong> is scored by character accuracy: 1 − (edit distance ÷ length of the correct answer).</li>
+<li><strong>Q10, Q12 and Q22 (transcribed word lists)</strong> are scored as the F1 of character accuracy over the best one-to-one pairing of entries, so both omitted and extra entries lower the score.</li>
+<li><strong>Questions that do not apply to a page</strong> (for example the year, when the page has no date) are scored for whether the model correctly left them blank; see the guidelines for the exact rules.</li>
+</ul>
+<p>A model's accuracy on a question is the mean of its scores over all 39 pages and all 10 runs. Δ is guided minus naive, in percentage points.</p>
+<hr />
+<h2>1. Overall accuracy by model and condition</h2>
+<p>Every answer to all 22 questions, on all 39 pages, in all 10 runs, pooled into one mean (question-weighted).</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Naive</th>
+<th>Guided</th>
+<th>Δ (points)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude</td>
+<td>55.9%</td>
+<td>54.9%</td>
+<td>-1.0</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>48.1%</td>
+<td>51.4%</td>
+<td>+3.3</td>
+</tr>
+<tr>
+<td>Gemini 2.5</td>
+<td>63.9%</td>
+<td>67.9%</td>
+<td>+4.0</td>
+</tr>
+<tr>
+<td>Gemini 3.1</td>
+<td>70.8%</td>
+<td>72.0%</td>
+<td>+1.2</td>
+</tr>
+<tr>
+<td>Claude (thinking)</td>
+<td>63.0%</td>
+<td>66.5%</td>
+<td>+3.5</td>
+</tr>
+</tbody>
+</table>
+<h3>1.1 Category-weighted</h3>
+<p>The mean of the six category means in Section 2, so each category counts equally however many questions it contains. This runs higher than the question-weighted figure, because the single-question categories are among the highest-scoring.</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Naive</th>
+<th>Guided</th>
+<th>Δ (points)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude</td>
+<td>61.5%</td>
+<td>61.2%</td>
+<td>-0.3</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>56.4%</td>
+<td>61.4%</td>
+<td>+5.1</td>
+</tr>
+<tr>
+<td>Gemini 2.5</td>
+<td>69.5%</td>
+<td>74.1%</td>
+<td>+4.6</td>
+</tr>
+<tr>
+<td>Gemini 3.1</td>
+<td>77.1%</td>
+<td>77.8%</td>
+<td>+0.7</td>
+</tr>
+<tr>
+<td>Claude (thinking)</td>
+<td>65.5%</td>
+<td>69.3%</td>
+<td>+3.8</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. Accuracy by question category</h2>
+<p>Each cell is naive → guided, with the difference in points in brackets.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Questions</th>
+<th>Claude</th>
+<th>GPT</th>
+<th>Gemini 2.5</th>
+<th>Gemini 3.1</th>
+<th>Claude (thinking)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feature identification</td>
+<td>Q1, Q3, Q4, Q6, Q21</td>
+<td>90.7% → 92.0% (+1.3)</td>
+<td>85.8% → 91.2% (+5.4)</td>
+<td>90.7% → 94.7% (+4.1)</td>
+<td>95.5% → 95.9% (+0.5)</td>
+<td>90.7% → 95.2% (+4.5)</td>
+</tr>
+<tr>
+<td>Spatial location</td>
+<td>Q5</td>
+<td>97.4% → 92.7% (-4.7)</td>
+<td>92.8% → 100.0% (+7.2)</td>
+<td>84.4% → 100.0% (+15.6)</td>
+<td>100.0% → 100.0% (±0.0)</td>
+<td>95.1% → 100.0% (+4.9)</td>
+</tr>
+<tr>
+<td>Counting</td>
+<td>Q7, Q8, Q9, Q11, Q13, Q14, Q15, Q16, Q18, Q19</td>
+<td>36.6% → 34.2% (-2.4)</td>
+<td>25.3% → 28.2% (+2.8)</td>
+<td>48.1% → 52.5% (+4.5)</td>
+<td>53.5% → 55.6% (+2.1)</td>
+<td>49.4% → 52.3% (+2.9)</td>
+</tr>
+<tr>
+<td>Transcription</td>
+<td>Q10, Q12, Q22</td>
+<td>70.7% → 69.9% (-0.8)</td>
+<td>57.9% → 58.5% (+0.6)</td>
+<td>70.2% → 73.6% (+3.4)</td>
+<td>85.0% → 85.4% (+0.4)</td>
+<td>74.9% → 76.0% (+1.1)</td>
+</tr>
+<tr>
+<td>Counting + Spatial location</td>
+<td>Q17, Q20</td>
+<td>28.3% → 27.7% (-0.6)</td>
+<td>37.2% → 31.5% (-5.6)</td>
+<td>55.6% → 51.8% (-3.8)</td>
+<td>61.4% → 62.3% (+0.9)</td>
+<td>35.0% → 41.5% (+6.5)</td>
+</tr>
+<tr>
+<td>Transcription + Rule-based resolution</td>
+<td>Q2</td>
+<td>45.2% → 50.4% (+5.2)</td>
+<td>39.1% → 59.1% (+20.0)</td>
+<td>67.9% → 71.9% (+4.1)</td>
+<td>67.5% → 67.9% (+0.4)</td>
+<td>48.1% → 50.7% (+2.7)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Accuracy by question</h2>
+<p>Each cell is naive → guided, with the difference in points in brackets. The <a href="naive_vs_guided.html">Naive vs Guided comparison</a> shows the same figures colour-coded, and the <a href="eval_report_tbase.html">evaluation report</a> adds run-to-run consistency per question.</p>
+<table>
+<thead>
+<tr>
+<th>Q</th>
+<th>Question</th>
+<th>Category</th>
+<th>Claude</th>
+<th>GPT</th>
+<th>Gemini 2.5</th>
+<th>Gemini 3.1</th>
+<th>Claude (thinking)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1</td>
+<td>Has date?</td>
+<td>Feature identification</td>
+<td>92.3% → 100.0% (+7.7)</td>
+<td>77.4% → 97.7% (+20.3)</td>
+<td>97.4% → 97.4% (±0.0)</td>
+<td>100.0% → 100.0% (±0.0)</td>
+<td>97.2% → 100.0% (+2.8)</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>Year?</td>
+<td>Transcription + Rule-based resolution</td>
+<td>45.2% → 50.4% (+5.2)</td>
+<td>39.1% → 59.1% (+20.0)</td>
+<td>67.9% → 71.9% (+4.1)</td>
+<td>67.5% → 67.9% (+0.4)</td>
+<td>48.1% → 50.7% (+2.7)</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>Two columns?</td>
+<td>Feature identification</td>
+<td>92.3% → 92.2% (±0.0)</td>
+<td>97.2% → 97.4% (+0.3)</td>
+<td>92.8% → 97.9% (+5.1)</td>
+<td>95.6% → 100.0% (+4.4)</td>
+<td>94.1% → 99.2% (+5.1)</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>Signed?</td>
+<td>Feature identification</td>
+<td>97.4% → 92.7% (-4.7)</td>
+<td>92.8% → 100.0% (+7.2)</td>
+<td>83.1% → 97.4% (+14.3)</td>
+<td>100.0% → 100.0% (±0.0)</td>
+<td>95.1% → 100.0% (+4.9)</td>
+</tr>
+<tr>
+<td>Q5</td>
+<td>Signature location</td>
+<td>Spatial location</td>
+<td>97.4% → 92.7% (-4.7)</td>
+<td>92.8% → 100.0% (+7.2)</td>
+<td>84.4% → 100.0% (+15.6)</td>
+<td>100.0% → 100.0% (±0.0)</td>
+<td>95.1% → 100.0% (+4.9)</td>
+</tr>
+<tr>
+<td>Q6</td>
+<td>Top-left mark?</td>
+<td>Feature identification</td>
+<td>74.4% → 77.7% (+3.4)</td>
+<td>80.3% → 83.8% (+3.6)</td>
+<td>90.0% → 91.0% (+1.0)</td>
+<td>87.2% → 84.1% (-3.1)</td>
+<td>70.3% → 79.0% (+8.7)</td>
+</tr>
+<tr>
+<td>Q7</td>
+<td>Archivist marks</td>
+<td>Counting</td>
+<td>55.1% → 67.6% (+12.5)</td>
+<td>46.7% → 52.3% (+5.6)</td>
+<td>51.5% → 71.6% (+20.0)</td>
+<td>62.6% → 72.3% (+9.7)</td>
+<td>56.4% → 65.4% (+9.0)</td>
+</tr>
+<tr>
+<td>Q8</td>
+<td>Quondam count</td>
+<td>Counting</td>
+<td>48.7% → 49.5% (+0.8)</td>
+<td>24.9% → 25.9% (+1.0)</td>
+<td>44.6% → 46.8% (+2.2)</td>
+<td>67.2% → 65.9% (-1.3)</td>
+<td>58.5% → 60.3% (+1.8)</td>
+</tr>
+<tr>
+<td>Q9</td>
+<td>Con count</td>
+<td>Counting</td>
+<td>47.4% → 45.3% (-2.1)</td>
+<td>23.1% → 22.6% (-0.5)</td>
+<td>64.4% → 71.8% (+7.5)</td>
+<td>69.5% → 69.0% (-0.5)</td>
+<td>69.7% → 71.5% (+1.8)</td>
+</tr>
+<tr>
+<td>Q10</td>
+<td>Words after con</td>
+<td>Transcription</td>
+<td>84.7% → 83.7% (-1.0)</td>
+<td>66.3% → 68.9% (+2.6)</td>
+<td>88.8% → 90.8% (+2.0)</td>
+<td>93.0% → 92.4% (-0.7)</td>
+<td>87.5% → 87.9% (+0.3)</td>
+</tr>
+<tr>
+<td>Q11</td>
+<td>E conjunction count</td>
+<td>Counting</td>
+<td>22.6% → 24.4% (+1.8)</td>
+<td>28.5% → 32.6% (+4.1)</td>
+<td>17.7% → 32.0% (+14.3)</td>
+<td>45.4% → 47.2% (+1.8)</td>
+<td>39.2% → 45.6% (+6.4)</td>
+</tr>
+<tr>
+<td>Q12</td>
+<td>Words after e</td>
+<td>Transcription</td>
+<td>53.2% → 49.3% (-3.8)</td>
+<td>41.4% → 45.2% (+3.8)</td>
+<td>43.8% → 52.4% (+8.6)</td>
+<td>72.8% → 74.7% (+1.9)</td>
+<td>60.1% → 60.8% (+0.7)</td>
+</tr>
+<tr>
+<td>Q13</td>
+<td>Named travelers</td>
+<td>Counting</td>
+<td>13.6% → 4.7% (-8.9)</td>
+<td>10.0% → 15.4% (+5.4)</td>
+<td>40.5% → 37.2% (-3.3)</td>
+<td>20.0% → 31.3% (+11.3)</td>
+<td>44.9% → 50.3% (+5.4)</td>
+</tr>
+<tr>
+<td>Q14</td>
+<td>Unnamed travelers</td>
+<td>Counting</td>
+<td>35.4% → 35.2% (±0.0)</td>
+<td>15.6% → 16.2% (+0.5)</td>
+<td>48.2% → 53.7% (+5.5)</td>
+<td>47.9% → 53.1% (+5.1)</td>
+<td>47.2% → 50.8% (+3.6)</td>
+</tr>
+<tr>
+<td>Q15</td>
+<td>Places of origin</td>
+<td>Counting</td>
+<td>30.3% → 37.6% (+7.3)</td>
+<td>2.6% → 5.9% (+3.3)</td>
+<td>33.6% → 33.3% (-0.3)</td>
+<td>34.4% → 22.1% (-12.3)</td>
+<td>31.0% → 34.4% (+3.3)</td>
+</tr>
+<tr>
+<td>Q16</td>
+<td>Unique places of stay</td>
+<td>Counting</td>
+<td>37.9% → 18.4% (-19.6)</td>
+<td>29.7% → 32.1% (+2.3)</td>
+<td>45.4% → 51.7% (+6.3)</td>
+<td>52.6% → 50.0% (-2.6)</td>
+<td>47.7% → 49.0% (+1.3)</td>
+</tr>
+<tr>
+<td>Q17</td>
+<td>Stay per column</td>
+<td>Counting + Spatial location</td>
+<td>31.0% → 31.6% (+0.6)</td>
+<td>22.3% → 15.4% (-6.9)</td>
+<td>60.3% → 64.1% (+3.8)</td>
+<td>50.0% → 47.2% (-2.8)</td>
+<td>34.4% → 40.3% (+5.9)</td>
+</tr>
+<tr>
+<td>Q18</td>
+<td>Stay w/ person name</td>
+<td>Counting</td>
+<td>42.8% → 33.2% (-9.7)</td>
+<td>12.8% → 18.2% (+5.4)</td>
+<td>81.3% → 86.6% (+5.3)</td>
+<td>62.6% → 67.4% (+4.9)</td>
+<td>60.0% → 46.2% (-13.8)</td>
+</tr>
+<tr>
+<td>Q19</td>
+<td>Bracket total</td>
+<td>Counting</td>
+<td>32.3% → 26.2% (-6.1)</td>
+<td>59.5% → 60.8% (+1.3)</td>
+<td>53.3% → 40.3% (-13.0)</td>
+<td>72.8% → 77.4% (+4.6)</td>
+<td>39.5% → 50.0% (+10.5)</td>
+</tr>
+<tr>
+<td>Q20</td>
+<td>Brackets per column</td>
+<td>Counting + Spatial location</td>
+<td>25.6% → 23.8% (-1.8)</td>
+<td>52.1% → 47.7% (-4.4)</td>
+<td>51.0% → 39.5% (-11.5)</td>
+<td>72.8% → 77.4% (+4.6)</td>
+<td>35.6% → 42.8% (+7.2)</td>
+</tr>
+<tr>
+<td>Q21</td>
+<td>Bracket annotation?</td>
+<td>Feature identification</td>
+<td>97.1% → 97.1% (±0.0)</td>
+<td>81.2% → 77.1% (-4.1)</td>
+<td>89.9% → 89.9% (±0.0)</td>
+<td>94.4% → 95.5% (+1.1)</td>
+<td>96.6% → 97.7% (+1.1)</td>
+</tr>
+<tr>
+<td>Q22</td>
+<td>Annotation text</td>
+<td>Transcription</td>
+<td>74.4% → 76.7% (+2.4)</td>
+<td>66.1% → 61.4% (-4.6)</td>
+<td>78.0% → 77.7% (-0.3)</td>
+<td>89.2% → 89.3% (±0.0)</td>
+<td>77.0% → 79.3% (+2.3)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. Run-to-run variation</h2>
+<p>The overall accuracy of each individual run: the mean of the 10 runs, the lowest and highest single run, and σ, the standard deviation across runs in points.</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Naive</th>
+<th>Guided</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude</td>
+<td>55.9% (range 55.1%–56.7%, σ 0.5)</td>
+<td>54.9% (range 54.0%–55.8%, σ 0.7)</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>48.1% (range 47.3%–48.8%, σ 0.5)</td>
+<td>51.4% (range 50.3%–52.1%, σ 0.6)</td>
+</tr>
+<tr>
+<td>Gemini 2.5</td>
+<td>63.9% (range 62.9%–65.2%, σ 0.9)</td>
+<td>67.9% (range 66.6%–69.6%, σ 1.0)</td>
+</tr>
+<tr>
+<td>Gemini 3.1</td>
+<td>70.8% (range 69.7%–71.3%, σ 0.5)</td>
+<td>72.0% (range 70.0%–74.1%, σ 1.1)</td>
+</tr>
+<tr>
+<td>Claude (thinking)</td>
+<td>63.0% (range 61.9%–64.5%, σ 0.8)</td>
+<td>66.5% (range 64.6%–69.1%, σ 1.3)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. Illegibility claims</h2>
+<p>How often a model answered <code>illegible</code> to the five yes/no questions (Q1, Q3, Q4, Q6, Q21), as a share of the answers scored. These answers are already counted as wrong in Sections 1–3.</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Naive</th>
+<th>Guided</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude</td>
+<td>0.0% (0 of 1910)</td>
+<td>0.0% (0 of 1890)</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>0.0% (0 of 1900)</td>
+<td>0.0% (0 of 1901)</td>
+</tr>
+<tr>
+<td>Gemini 2.5</td>
+<td>0.3% (5 of 1938)</td>
+<td>0.5% (10 of 1923)</td>
+</tr>
+<tr>
+<td>Gemini 3.1</td>
+<td>0.0% (0 of 1920)</td>
+<td>0.0% (0 of 1916)</td>
+</tr>
+<tr>
+<td>Claude (thinking)</td>
+<td>0.0% (0 of 1912)</td>
+<td>0.0% (0 of 1908)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. Hardest and easiest pages</h2>
+<p>A page's accuracy is the mean of the five models' accuracy on it (all 22 questions, all 10 runs). Pages are ranked by the average of the two conditions. All 39 pages are on <a href="image_difficulty_comparison.html">Image Difficulty: Naive vs Guided</a>.</p>
+<h3>6.1 Hardest pages</h3>
+<table>
+<thead>
+<tr>
+<th>Page ID</th>
+<th>Page</th>
+<th>Naive</th>
+<th>Guided</th>
+<th>Δ (points)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>1767/8 02 01 n1</td>
+<td>45.0%</td>
+<td>46.4%</td>
+<td>+1.4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1767 MV 02 01 n1</td>
+<td>42.1%</td>
+<td>51.1%</td>
+<td>+9.0</td>
+</tr>
+<tr>
+<td>11</td>
+<td>1768 05 08 n4</td>
+<td>42.9%</td>
+<td>51.0%</td>
+<td>+8.1</td>
+</tr>
+<tr>
+<td>37</td>
+<td>1770 05 28 n2</td>
+<td>46.3%</td>
+<td>48.8%</td>
+<td>+2.5</td>
+</tr>
+<tr>
+<td>23</td>
+<td>1768 MV 01 09</td>
+<td>46.7%</td>
+<td>48.4%</td>
+<td>+1.7</td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 Easiest pages</h3>
+<table>
+<thead>
+<tr>
+<th>Page ID</th>
+<th>Page</th>
+<th>Naive</th>
+<th>Guided</th>
+<th>Δ (points)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7</td>
+<td>1768 05 02</td>
+<td>87.2%</td>
+<td>86.4%</td>
+<td>-0.8</td>
+</tr>
+<tr>
+<td>39</td>
+<td>1770 08 20</td>
+<td>84.2%</td>
+<td>87.3%</td>
+<td>+3.1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1767/8 02 01 n2</td>
+<td>81.7%</td>
+<td>85.3%</td>
+<td>+3.6</td>
+</tr>
+<tr>
+<td>15</td>
+<td>1768 05 09 n3</td>
+<td>81.3%</td>
+<td>83.5%</td>
+<td>+2.2</td>
+</tr>
+<tr>
+<td>18</td>
+<td>1768 09 12</td>
+<td>81.7%</td>
+<td>81.9%</td>
+<td>±0.0</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. Notes and caveats</h2>
+<ul>
+<li><strong>Temperature</strong>: every model runs at temperature 0 except Claude (thinking), which runs at temperature 1 because the API requires it for extended thinking.</li>
+<li><strong>Gemini 3.1</strong>: has temperature-0 runs only, by design. Its naive and guided runs were collected at different times and the model API changed in between, so a varied-temperature comparison across the two conditions would not be like for like.</li>
+<li><strong>Collection dates</strong>: naive and guided runs were collected weeks apart (Section 8).</li>
+<li><strong>The <code>?</code> convention</strong>: only the guided prompt asks for <code>?</code> in place of unreadable characters. The scoring is the same in both conditions; how <code>?</code> is scored, and how often each condition used it, is in <a href="eval_guidelines.html#naive-vs-guided-prompt-differences">Section 6 of the evaluation guidelines</a>.</li>
+<li><strong>Not-applicable questions</strong>: a correctly blank Q5, Q10, Q12 or Q22 scores 1.0 and counts in the mean, while a correctly blank Q2 or Q21 is left out of the mean. A model that answers a question that does not apply scores 0.</li>
+<li><strong>Scoring changes</strong>: on 2026-08-16 a year given for a page with no date became wrong (it had been left unscored); on 2026-11-15 Q10, Q12 and Q22 changed from recall to F1, so extra entries now lower the score. Every figure here uses the current scoring.</li>
+<li><strong>Guidance revision</strong>: the guided runs here used the revised expert guidance. Earlier runs under the original guidance are compared with them on <a href="guidance_revision.html">Guidance Revision: Before vs After</a>, with both sets scored under the current rules.</li>
+</ul>
+<hr />
+<h2>8. Prompt provenance of the scored runs</h2>
+<p>Both prompts share the 22 questions and the answer rules, except for three lines. Where the naive prompt says to "give your best attempt" at a hard-to-read year or word, the guided prompt says to use <code>?</code> for each unreadable digit or character instead; and the naive line "If the location is hard to read, give your best attempt" (Q5) is not in the guided prompt. The guided prompt also places the <a href="expert_guidance.html">expert guidance</a> in the system prompt under <code>DOMAIN KNOWLEDGE</code>.</p>
+<p>Each model runs at the same temperature in both conditions. Dates are when the runs' checkpoint files were written (Pacific time).</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Temperature</th>
+<th>Naive collected</th>
+<th>Guided collected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude</td>
+<td>0</td>
+<td>2026-03-13</td>
+<td>2026-04-10</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>0</td>
+<td>2026-03-13</td>
+<td>2026-04-10</td>
+</tr>
+<tr>
+<td>Gemini 2.5</td>
+<td>0</td>
+<td>2026-03-13 – 2026-03-14</td>
+<td>2026-04-10</td>
+</tr>
+<tr>
+<td>Gemini 3.1</td>
+<td>0</td>
+<td>2026-03-13 – 2026-03-18</td>
+<td>2026-04-11</td>
+</tr>
+<tr>
+<td>Claude (thinking)</td>
+<td>1</td>
+<td>2026-04-07 – 2026-04-08</td>
+<td>2026-04-11</td>
+</tr>
+</tbody>
+</table>
+</body></html>

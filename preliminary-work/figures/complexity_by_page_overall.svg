@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 405" width="1100" height="405" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1100" height="405" fill="#ffffff"/>
+<line x1="60" y1="320.0" x2="1080" y2="320.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="324.0" text-anchor="end" font-size="12">0</text>
+<line x1="60" y1="291.4" x2="1080" y2="291.4" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="295.4" text-anchor="end" font-size="12">10</text>
+<line x1="60" y1="262.9" x2="1080" y2="262.9" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="266.9" text-anchor="end" font-size="12">20</text>
+<line x1="60" y1="234.3" x2="1080" y2="234.3" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="238.3" text-anchor="end" font-size="12">30</text>
+<line x1="60" y1="205.7" x2="1080" y2="205.7" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="209.7" text-anchor="end" font-size="12">40</text>
+<line x1="60" y1="177.1" x2="1080" y2="177.1" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="181.1" text-anchor="end" font-size="12">50</text>
+<line x1="60" y1="148.6" x2="1080" y2="148.6" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="152.6" text-anchor="end" font-size="12">60</text>
+<line x1="60" y1="120.0" x2="1080" y2="120.0" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="124.0" text-anchor="end" font-size="12">70</text>
+<line x1="60" y1="91.4" x2="1080" y2="91.4" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="95.4" text-anchor="end" font-size="12">80</text>
+<line x1="60" y1="62.9" x2="1080" y2="62.9" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="66.9" text-anchor="end" font-size="12">90</text>
+<line x1="60" y1="34.3" x2="1080" y2="34.3" stroke="#eeeeee" stroke-width="1"/>
+<text x="54" y="38.3" text-anchor="end" font-size="12">100</text>
+<text transform="translate(20,170.0) rotate(-90)" text-anchor="middle" font-size="14">Value (%)</text>
+<rect x="63.07" y="149.14" width="21.12" height="170.86" fill="#7c4dbb"><title>p1 Overall complexity and density: 59.8%</title></rect>
+<text x="73.1" y="334" text-anchor="middle" font-size="9">p1</text>
+<rect x="89.23" y="102.29" width="21.12" height="217.71" fill="#7c4dbb"><title>p2 Overall complexity and density: 76.2%</title></rect>
+<text x="99.2" y="334" text-anchor="middle" font-size="9">p2</text>
+<rect x="115.38" y="314.86" width="21.12" height="5.14" fill="#7c4dbb"><title>p3 Overall complexity and density: 1.8%</title></rect>
+<text x="125.4" y="334" text-anchor="middle" font-size="9">p3</text>
+<rect x="141.53" y="196.00" width="21.12" height="124.00" fill="#7c4dbb"><title>p4 Overall complexity and density: 43.4%</title></rect>
+<text x="151.5" y="334" text-anchor="middle" font-size="9">p4</text>
+<rect x="167.69" y="253.14" width="21.12" height="66.86" fill="#7c4dbb"><title>p5 Overall complexity and density: 23.4%</title></rect>
+<text x="177.7" y="334" text-anchor="middle" font-size="9">p5</text>
+<rect x="193.84" y="133.14" width="21.12" height="186.86" fill="#7c4dbb"><title>p6 Overall complexity and density: 65.4%</title></rect>
+<text x="203.8" y="334" text-anchor="middle" font-size="9">p6</text>
+<rect x="220.00" y="292.00" width="21.12" height="28.00" fill="#7c4dbb"><title>p7 Overall complexity and density: 9.8%</title></rect>
+<text x="230.0" y="334" text-anchor="middle" font-size="9">p7</text>
+<rect x="246.15" y="59.14" width="21.12" height="260.86" fill="#7c4dbb"><title>p8 Overall complexity and density: 91.3%</title></rect>
+<text x="256.2" y="334" text-anchor="middle" font-size="9">p8</text>
+<rect x="272.30" y="188.57" width="21.12" height="131.43" fill="#7c4dbb"><title>p9 Overall complexity and density: 46.0%</title></rect>
+<text x="282.3" y="334" text-anchor="middle" font-size="9">p9</text>
+<rect x="298.46" y="74.86" width="21.12" height="245.14" fill="#7c4dbb"><title>p10 Overall complexity and density: 85.8%</title></rect>
+<text x="308.5" y="334" text-anchor="middle" font-size="9">p10</text>
+<rect x="324.61" y="38.00" width="21.12" height="282.00" fill="#7c4dbb"><title>p11 Overall complexity and density: 98.7%</title></rect>
+<text x="334.6" y="334" text-anchor="middle" font-size="9">p11</text>
+<rect x="350.77" y="155.43" width="21.12" height="164.57" fill="#7c4dbb"><title>p12 Overall complexity and density: 57.6%</title></rect>
+<text x="360.8" y="334" text-anchor="middle" font-size="9">p12</text>
+<rect x="376.92" y="293.71" width="21.12" height="26.29" fill="#7c4dbb"><title>p13 Overall complexity and density: 9.2%</title></rect>
+<text x="386.9" y="334" text-anchor="middle" font-size="9">p13</text>
+<rect x="403.07" y="191.14" width="21.12" height="128.86" fill="#7c4dbb"><title>p14 Overall complexity and density: 45.1%</title></rect>
+<text x="413.1" y="334" text-anchor="middle" font-size="9">p14</text>
+<rect x="429.23" y="256.57" width="21.12" height="63.43" fill="#7c4dbb"><title>p15 Overall complexity and density: 22.2%</title></rect>
+<text x="439.2" y="334" text-anchor="middle" font-size="9">p15</text>
+<rect x="455.38" y="188.86" width="21.12" height="131.14" fill="#7c4dbb"><title>p16 Overall complexity and density: 45.9%</title></rect>
+<text x="465.4" y="334" text-anchor="middle" font-size="9">p16</text>
+<rect x="481.53" y="204.29" width="21.12" height="115.71" fill="#7c4dbb"><title>p17 Overall complexity and density: 40.5%</title></rect>
+<text x="491.5" y="334" text-anchor="middle" font-size="9">p17</text>
+<rect x="507.69" y="252.86" width="21.12" height="67.14" fill="#7c4dbb"><title>p18 Overall complexity and density: 23.5%</title></rect>
+<text x="517.7" y="334" text-anchor="middle" font-size="9">p18</text>
+<rect x="533.84" y="142.29" width="21.12" height="177.71" fill="#7c4dbb"><title>p19 Overall complexity and density: 62.2%</title></rect>
+<text x="543.8" y="334" text-anchor="middle" font-size="9">p19</text>
+<rect x="560.00" y="170.00" width="21.12" height="150.00" fill="#7c4dbb"><title>p20 Overall complexity and density: 52.5%</title></rect>
+<text x="570.0" y="334" text-anchor="middle" font-size="9">p20</text>
+<rect x="586.15" y="177.14" width="21.12" height="142.86" fill="#7c4dbb"><title>p21 Overall complexity and density: 50.0%</title></rect>
+<text x="596.2" y="334" text-anchor="middle" font-size="9">p21</text>
+<rect x="612.30" y="141.43" width="21.12" height="178.57" fill="#7c4dbb"><title>p22 Overall complexity and density: 62.5%</title></rect>
+<text x="622.3" y="334" text-anchor="middle" font-size="9">p22</text>
+<rect x="638.46" y="167.43" width="21.12" height="152.57" fill="#7c4dbb"><title>p23 Overall complexity and density: 53.4%</title></rect>
+<text x="648.5" y="334" text-anchor="middle" font-size="9">p23</text>
+<rect x="664.61" y="210.29" width="21.12" height="109.71" fill="#7c4dbb"><title>p24 Overall complexity and density: 38.4%</title></rect>
+<text x="674.6" y="334" text-anchor="middle" font-size="9">p24</text>
+<rect x="690.77" y="251.71" width="21.12" height="68.29" fill="#7c4dbb"><title>p25 Overall complexity and density: 23.9%</title></rect>
+<text x="700.8" y="334" text-anchor="middle" font-size="9">p25</text>
+<rect x="716.92" y="194.86" width="21.12" height="125.14" fill="#7c4dbb"><title>p26 Overall complexity and density: 43.8%</title></rect>
+<text x="726.9" y="334" text-anchor="middle" font-size="9">p26</text>
+<rect x="743.07" y="104.00" width="21.12" height="216.00" fill="#7c4dbb"><title>p27 Overall complexity and density: 75.6%</title></rect>
+<text x="753.1" y="334" text-anchor="middle" font-size="9">p27</text>
+<rect x="769.23" y="208.00" width="21.12" height="112.00" fill="#7c4dbb"><title>p28 Overall complexity and density: 39.2%</title></rect>
+<text x="779.2" y="334" text-anchor="middle" font-size="9">p28</text>
+<rect x="795.38" y="232.86" width="21.12" height="87.14" fill="#7c4dbb"><title>p29 Overall complexity and density: 30.5%</title></rect>
+<text x="805.4" y="334" text-anchor="middle" font-size="9">p29</text>
+<rect x="821.53" y="242.86" width="21.12" height="77.14" fill="#7c4dbb"><title>p30 Overall complexity and density: 27.0%</title></rect>
+<text x="831.5" y="334" text-anchor="middle" font-size="9">p30</text>
+<rect x="847.69" y="211.71" width="21.12" height="108.29" fill="#7c4dbb"><title>p31 Overall complexity and density: 37.9%</title></rect>
+<text x="857.7" y="334" text-anchor="middle" font-size="9">p31</text>
+<rect x="873.84" y="202.57" width="21.12" height="117.43" fill="#7c4dbb"><title>p32 Overall complexity and density: 41.1%</title></rect>
+<text x="883.8" y="334" text-anchor="middle" font-size="9">p32</text>
+<rect x="900.00" y="197.71" width="21.12" height="122.29" fill="#7c4dbb"><title>p33 Overall complexity and density: 42.8%</title></rect>
+<text x="910.0" y="334" text-anchor="middle" font-size="9">p33</text>
+<rect x="926.15" y="171.71" width="21.12" height="148.29" fill="#7c4dbb"><title>p34 Overall complexity and density: 51.9%</title></rect>
+<text x="936.2" y="334" text-anchor="middle" font-size="9">p34</text>
+<rect x="952.30" y="232.57" width="21.12" height="87.43" fill="#7c4dbb"><title>p35 Overall complexity and density: 30.6%</title></rect>
+<text x="962.3" y="334" text-anchor="middle" font-size="9">p35</text>
+<rect x="978.46" y="99.14" width="21.12" height="220.86" fill="#7c4dbb"><title>p36 Overall complexity and density: 77.3%</title></rect>
+<text x="988.5" y="334" text-anchor="middle" font-size="9">p36</text>
+<rect x="1004.61" y="59.43" width="21.12" height="260.57" fill="#7c4dbb"><title>p37 Overall complexity and density: 91.2%</title></rect>
+<text x="1014.6" y="334" text-anchor="middle" font-size="9">p37</text>
+<rect x="1030.77" y="186.29" width="21.12" height="133.71" fill="#7c4dbb"><title>p38 Overall complexity and density: 46.8%</title></rect>
+<text x="1040.8" y="334" text-anchor="middle" font-size="9">p38</text>
+<rect x="1056.92" y="228.86" width="21.12" height="91.14" fill="#7c4dbb"><title>p39 Overall complexity and density: 31.9%</title></rect>
+<text x="1066.9" y="334" text-anchor="middle" font-size="9">p39</text>
+<line x1="60" y1="320" x2="1080" y2="320" stroke="#444444" stroke-width="1"/>
+<text x="570.0" y="358" text-anchor="middle" font-size="14">Page ID</text>
+<rect x="413.5" y="378" width="12" height="12" fill="#7c4dbb"/>
+<text x="431.5" y="388" font-size="12">Overall complexity and density (norm %)</text>
+</svg>

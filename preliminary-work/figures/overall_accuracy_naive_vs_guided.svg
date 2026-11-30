@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 146" width="712" height="146" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" fill="#222222" style="font-variant-numeric: tabular-nums">
+<rect width="712" height="146" fill="#ffffff"/>
+<rect x="1" y="1" width="710" height="24" fill="#f5f5f5"/>
+<text x="10.6" y="17.6" text-anchor="start" font-size="13.6" font-weight="600">Model</text>
+<text x="336.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">Naive</text>
+<text x="486.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">Guided</text>
+<text x="636.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">Δ</text>
+<text x="10.6" y="41.6" text-anchor="start" font-size="13.6">Claude</text>
+<text x="401.4" y="41.6" text-anchor="end" font-size="13.6">55.9%</text>
+<text x="551.4" y="41.6" text-anchor="end" font-size="13.6">54.9%</text>
+<text x="701.4" y="41.6" text-anchor="end" font-size="12.8" fill="#bb0000">-1.0%</text>
+<text x="10.6" y="65.6" text-anchor="start" font-size="13.6">GPT</text>
+<text x="401.4" y="65.6" text-anchor="end" font-size="13.6">48.1%</text>
+<text x="551.4" y="65.6" text-anchor="end" font-size="13.6">51.4%</text>
+<text x="701.4" y="65.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+3.3%</text>
+<text x="10.6" y="89.6" text-anchor="start" font-size="13.6">Gemini 2.5</text>
+<text x="401.4" y="89.6" text-anchor="end" font-size="13.6">63.9%</text>
+<text x="551.4" y="89.6" text-anchor="end" font-size="13.6">67.9%</text>
+<text x="701.4" y="89.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+4.0%</text>
+<text x="10.6" y="113.6" text-anchor="start" font-size="13.6">Gemini 3.1</text>
+<text x="401.4" y="113.6" text-anchor="end" font-size="13.6">70.8%</text>
+<text x="551.4" y="113.6" text-anchor="end" font-size="13.6">72.0%</text>
+<text x="701.4" y="113.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.2%</text>
+<text x="10.6" y="137.6" text-anchor="start" font-size="13.6">Claude (thinking)</text>
+<text x="401.4" y="137.6" text-anchor="end" font-size="13.6">63.0%</text>
+<text x="551.4" y="137.6" text-anchor="end" font-size="13.6">66.5%</text>
+<text x="701.4" y="137.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+3.5%</text>
+<line x1="1" y1="1" x2="711" y2="1" stroke="#e0e0e0"/>
+<line x1="1" y1="25" x2="711" y2="25" stroke="#e0e0e0"/>
+<line x1="1" y1="49" x2="711" y2="49" stroke="#e0e0e0"/>
+<line x1="1" y1="73" x2="711" y2="73" stroke="#e0e0e0"/>
+<line x1="1" y1="97" x2="711" y2="97" stroke="#e0e0e0"/>
+<line x1="1" y1="121" x2="711" y2="121" stroke="#e0e0e0"/>
+<line x1="1" y1="145" x2="711" y2="145" stroke="#e0e0e0"/>
+<line x1="1" y1="1" x2="1" y2="145" stroke="#e0e0e0"/>
+<line x1="261" y1="1" x2="261" y2="145" stroke="#e0e0e0"/>
+<line x1="411" y1="1" x2="411" y2="145" stroke="#e0e0e0"/>
+<line x1="561" y1="1" x2="561" y2="145" stroke="#e0e0e0"/>
+<line x1="711" y1="1" x2="711" y2="145" stroke="#e0e0e0"/>
+</svg>
