@@ -1,0 +1,401 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 617" width="1080" height="617" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1080" height="617" fill="#ffffff"/>
+<text x="56" y="39.8" text-anchor="end" font-size="9">p1</text>
+<text x="56" y="52.8" text-anchor="end" font-size="9">p2</text>
+<text x="56" y="65.8" text-anchor="end" font-size="9">p3</text>
+<text x="56" y="78.8" text-anchor="end" font-size="9">p4</text>
+<text x="56" y="91.8" text-anchor="end" font-size="9">p5</text>
+<text x="56" y="104.8" text-anchor="end" font-size="9">p6</text>
+<text x="56" y="117.8" text-anchor="end" font-size="9">p7</text>
+<text x="56" y="130.8" text-anchor="end" font-size="9">p8</text>
+<text x="56" y="143.8" text-anchor="end" font-size="9">p9</text>
+<text x="56" y="156.8" text-anchor="end" font-size="9">p10</text>
+<text x="56" y="169.8" text-anchor="end" font-size="9">p11</text>
+<text x="56" y="182.8" text-anchor="end" font-size="9">p12</text>
+<text x="56" y="195.8" text-anchor="end" font-size="9">p13</text>
+<text x="56" y="208.8" text-anchor="end" font-size="9">p14</text>
+<text x="56" y="221.8" text-anchor="end" font-size="9">p15</text>
+<text x="56" y="234.8" text-anchor="end" font-size="9">p16</text>
+<text x="56" y="247.8" text-anchor="end" font-size="9">p17</text>
+<text x="56" y="260.8" text-anchor="end" font-size="9">p18</text>
+<text x="56" y="273.8" text-anchor="end" font-size="9">p19</text>
+<text x="56" y="286.8" text-anchor="end" font-size="9">p20</text>
+<text x="56" y="299.8" text-anchor="end" font-size="9">p21</text>
+<text x="56" y="312.8" text-anchor="end" font-size="9">p22</text>
+<text x="56" y="325.8" text-anchor="end" font-size="9">p23</text>
+<text x="56" y="338.8" text-anchor="end" font-size="9">p24</text>
+<text x="56" y="351.8" text-anchor="end" font-size="9">p25</text>
+<text x="56" y="364.8" text-anchor="end" font-size="9">p26</text>
+<text x="56" y="377.8" text-anchor="end" font-size="9">p27</text>
+<text x="56" y="390.8" text-anchor="end" font-size="9">p28</text>
+<text x="56" y="403.8" text-anchor="end" font-size="9">p29</text>
+<text x="56" y="416.8" text-anchor="end" font-size="9">p30</text>
+<text x="56" y="429.8" text-anchor="end" font-size="9">p31</text>
+<text x="56" y="442.8" text-anchor="end" font-size="9">p32</text>
+<text x="56" y="455.8" text-anchor="end" font-size="9">p33</text>
+<text x="56" y="468.8" text-anchor="end" font-size="9">p34</text>
+<text x="56" y="481.8" text-anchor="end" font-size="9">p35</text>
+<text x="56" y="494.8" text-anchor="end" font-size="9">p36</text>
+<text x="56" y="507.8" text-anchor="end" font-size="9">p37</text>
+<text x="56" y="520.8" text-anchor="end" font-size="9">p38</text>
+<text x="56" y="533.8" text-anchor="end" font-size="9">p39</text>
+<text transform="translate(18,283.5) rotate(-90)" text-anchor="middle" font-size="14">Page ID</text>
+<text x="157.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude</text>
+<line x1="62.0" y1="30" x2="62.0" y2="537" stroke="#eeeeee"/>
+<line x1="81.0" y1="30" x2="81.0" y2="537" stroke="#eeeeee"/>
+<text x="81.0" y="550" text-anchor="middle" font-size="10">−8</text>
+<line x1="100.0" y1="30" x2="100.0" y2="537" stroke="#eeeeee"/>
+<line x1="119.0" y1="30" x2="119.0" y2="537" stroke="#eeeeee"/>
+<text x="119.0" y="550" text-anchor="middle" font-size="10">−4</text>
+<line x1="138.0" y1="30" x2="138.0" y2="537" stroke="#eeeeee"/>
+<text x="157.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="176.0" y1="30" x2="176.0" y2="537" stroke="#eeeeee"/>
+<line x1="195.0" y1="30" x2="195.0" y2="537" stroke="#eeeeee"/>
+<text x="195.0" y="550" text-anchor="middle" font-size="10">4</text>
+<line x1="214.0" y1="30" x2="214.0" y2="537" stroke="#eeeeee"/>
+<line x1="233.0" y1="30" x2="233.0" y2="537" stroke="#eeeeee"/>
+<text x="233.0" y="550" text-anchor="middle" font-size="10">8</text>
+<line x1="252.0" y1="30" x2="252.0" y2="537" stroke="#eeeeee"/>
+<rect x="147.50" y="31.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p1 Q9: con count: -1</title></rect>
+<rect x="138.00" y="44.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p2 Q9: con count: -2</title></rect>
+<rect x="141.80" y="70.30" width="15.20" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p4 Q9: con count: -1.6</title></rect>
+<rect x="147.50" y="96.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p6 Q9: con count: -1</title></rect>
+<rect x="118.05" y="122.30" width="38.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p8 Q9: con count: -4.1</title></rect>
+<rect x="157.00" y="135.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p9 Q9: con count: +0.1</title></rect>
+<rect x="111.40" y="148.30" width="45.60" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p10 Q9: con count: -4.8</title></rect>
+<rect x="104.75" y="161.30" width="52.25" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p11 Q9: con count: -5.5</title></rect>
+<rect x="138.00" y="174.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p12 Q9: con count: -2</title></rect>
+<rect x="148.45" y="226.30" width="8.55" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p16 Q9: con count: -0.9</title></rect>
+<rect x="155.10" y="239.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p17 Q9: con count: -0.2</title></rect>
+<rect x="147.50" y="265.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p19 Q9: con count: -1</title></rect>
+<rect x="147.50" y="278.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p20 Q9: con count: -1</title></rect>
+<rect x="119.00" y="304.30" width="38.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p22 Q9: con count: -4</title></rect>
+<rect x="147.50" y="317.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p23 Q9: con count: -1</title></rect>
+<rect x="147.50" y="343.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p25 Q9: con count: -1</title></rect>
+<rect x="138.00" y="369.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p27 Q9: con count: -2</title></rect>
+<rect x="157.00" y="382.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p28 Q9: con count: +1</title></rect>
+<rect x="147.50" y="434.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p32 Q9: con count: -1</title></rect>
+<rect x="147.50" y="447.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p33 Q9: con count: -1</title></rect>
+<rect x="157.00" y="460.30" width="5.70" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p34 Q9: con count: +0.6</title></rect>
+<rect x="157.00" y="473.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p35 Q9: con count: +2</title></rect>
+<rect x="157.00" y="486.30" width="3.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p36 Q9: con count: +0.4</title></rect>
+<rect x="119.00" y="499.30" width="38.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p37 Q9: con count: -4</title></rect>
+<rect x="157.00" y="31.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p1 Q11: e conjunction count: +2</title></rect>
+<rect x="157.00" y="44.30" width="1.04" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p2 Q11: e conjunction count: +0.11</title></rect>
+<rect x="152.25" y="57.30" width="4.75" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p3 Q11: e conjunction count: -0.5</title></rect>
+<rect x="156.05" y="70.30" width="0.95" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p4 Q11: e conjunction count: -0.1</title></rect>
+<rect x="139.90" y="83.30" width="17.10" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p5 Q11: e conjunction count: -1.8</title></rect>
+<rect x="157.00" y="96.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p6 Q11: e conjunction count: +1</title></rect>
+<rect x="157.00" y="122.30" width="17.10" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p8 Q11: e conjunction count: +1.8</title></rect>
+<rect x="157.00" y="135.30" width="26.60" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p9 Q11: e conjunction count: +2.8</title></rect>
+<rect x="157.00" y="148.30" width="36.10" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p10 Q11: e conjunction count: +3.8</title></rect>
+<rect x="126.60" y="161.30" width="30.40" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p11 Q11: e conjunction count: -3.2</title></rect>
+<rect x="138.00" y="174.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p12 Q11: e conjunction count: -2</title></rect>
+<rect x="157.00" y="200.30" width="22.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p14 Q11: e conjunction count: +2.4</title></rect>
+<rect x="157.00" y="226.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p16 Q11: e conjunction count: +2</title></rect>
+<rect x="157.00" y="239.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p17 Q11: e conjunction count: +1</title></rect>
+<rect x="149.40" y="265.30" width="7.60" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p19 Q11: e conjunction count: -0.8</title></rect>
+<rect x="157.00" y="291.30" width="28.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p21 Q11: e conjunction count: +3</title></rect>
+<rect x="157.00" y="304.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p22 Q11: e conjunction count: +2</title></rect>
+<rect x="157.00" y="317.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p23 Q11: e conjunction count: +1</title></rect>
+<rect x="138.00" y="330.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p24 Q11: e conjunction count: -2</title></rect>
+<rect x="157.00" y="343.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p25 Q11: e conjunction count: +2</title></rect>
+<rect x="146.55" y="356.30" width="10.45" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p26 Q11: e conjunction count: -1.1</title></rect>
+<rect x="157.00" y="369.30" width="25.37" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p27 Q11: e conjunction count: +2.67</title></rect>
+<rect x="157.00" y="382.30" width="48.45" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p28 Q11: e conjunction count: +5.1</title></rect>
+<rect x="149.40" y="395.30" width="7.60" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p29 Q11: e conjunction count: -0.8</title></rect>
+<rect x="157.00" y="408.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p30 Q11: e conjunction count: +2</title></rect>
+<rect x="157.00" y="421.30" width="17.10" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p31 Q11: e conjunction count: +1.8</title></rect>
+<rect x="157.00" y="434.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p32 Q11: e conjunction count: +1</title></rect>
+<rect x="157.00" y="447.30" width="47.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p33 Q11: e conjunction count: +5</title></rect>
+<rect x="157.00" y="460.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p34 Q11: e conjunction count: +2</title></rect>
+<rect x="157.00" y="473.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p35 Q11: e conjunction count: +2</title></rect>
+<rect x="157.00" y="486.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p36 Q11: e conjunction count: +1</title></rect>
+<rect x="135.15" y="499.30" width="21.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p37 Q11: e conjunction count: -2.3</title></rect>
+<rect x="157.00" y="512.30" width="3.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p38 Q11: e conjunction count: +0.4</title></rect>
+<line x1="62" y1="537" x2="252" y2="537" stroke="#444444"/>
+<line x1="157.0" y1="30" x2="157.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="361.0" y="20" text-anchor="middle" font-size="13" font-weight="600">GPT</text>
+<line x1="266.0" y1="30" x2="266.0" y2="537" stroke="#eeeeee"/>
+<line x1="285.0" y1="30" x2="285.0" y2="537" stroke="#eeeeee"/>
+<text x="285.0" y="550" text-anchor="middle" font-size="10">−8</text>
+<line x1="304.0" y1="30" x2="304.0" y2="537" stroke="#eeeeee"/>
+<line x1="323.0" y1="30" x2="323.0" y2="537" stroke="#eeeeee"/>
+<text x="323.0" y="550" text-anchor="middle" font-size="10">−4</text>
+<line x1="342.0" y1="30" x2="342.0" y2="537" stroke="#eeeeee"/>
+<text x="361.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="380.0" y1="30" x2="380.0" y2="537" stroke="#eeeeee"/>
+<line x1="399.0" y1="30" x2="399.0" y2="537" stroke="#eeeeee"/>
+<text x="399.0" y="550" text-anchor="middle" font-size="10">4</text>
+<line x1="418.0" y1="30" x2="418.0" y2="537" stroke="#eeeeee"/>
+<line x1="437.0" y1="30" x2="437.0" y2="537" stroke="#eeeeee"/>
+<text x="437.0" y="550" text-anchor="middle" font-size="10">8</text>
+<line x1="456.0" y1="30" x2="456.0" y2="537" stroke="#eeeeee"/>
+<rect x="342.00" y="31.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p1 Q9: con count: -2</title></rect>
+<rect x="329.65" y="44.30" width="31.35" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p2 Q9: con count: -3.3</title></rect>
+<rect x="351.50" y="57.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p3 Q9: con count: -1</title></rect>
+<rect x="327.75" y="70.30" width="33.25" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p4 Q9: con count: -3.5</title></rect>
+<rect x="361.00" y="83.30" width="12.35" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p5 Q9: con count: +1.3</title></rect>
+<rect x="322.05" y="96.30" width="38.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p6 Q9: con count: -4.1</title></rect>
+<rect x="299.25" y="122.30" width="61.75" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p8 Q9: con count: -6.5</title></rect>
+<rect x="351.50" y="135.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p9 Q9: con count: -1</title></rect>
+<rect x="276.45" y="148.30" width="84.55" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p10 Q9: con count: -8.9</title></rect>
+<rect x="301.15" y="161.30" width="59.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p11 Q9: con count: -6.3</title></rect>
+<rect x="348.65" y="174.30" width="12.35" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p12 Q9: con count: -1.3</title></rect>
+<rect x="361.00" y="213.30" width="2.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p15 Q9: con count: +0.3</title></rect>
+<rect x="338.20" y="226.30" width="22.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p16 Q9: con count: -2.4</title></rect>
+<rect x="342.00" y="239.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p17 Q9: con count: -2</title></rect>
+<rect x="361.00" y="252.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p18 Q9: con count: +0.1</title></rect>
+<rect x="324.90" y="265.30" width="36.10" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p19 Q9: con count: -3.8</title></rect>
+<rect x="343.90" y="278.30" width="17.10" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p20 Q9: con count: -1.8</title></rect>
+<rect x="350.55" y="291.30" width="10.45" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p21 Q9: con count: -1.1</title></rect>
+<rect x="329.65" y="304.30" width="31.35" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p22 Q9: con count: -3.3</title></rect>
+<rect x="339.15" y="317.30" width="21.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p23 Q9: con count: -2.3</title></rect>
+<rect x="345.80" y="343.30" width="15.20" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p25 Q9: con count: -1.6</title></rect>
+<rect x="301.15" y="369.30" width="59.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p27 Q9: con count: -6.3</title></rect>
+<rect x="361.00" y="382.30" width="8.55" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p28 Q9: con count: +0.9</title></rect>
+<rect x="361.00" y="395.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p29 Q9: con count: +0.2</title></rect>
+<rect x="351.50" y="408.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p30 Q9: con count: -1</title></rect>
+<rect x="357.20" y="421.30" width="3.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p31 Q9: con count: -0.4</title></rect>
+<rect x="345.80" y="434.30" width="15.20" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p32 Q9: con count: -1.6</title></rect>
+<rect x="348.65" y="447.30" width="12.35" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p33 Q9: con count: -1.3</title></rect>
+<rect x="348.65" y="460.30" width="12.35" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p34 Q9: con count: -1.3</title></rect>
+<rect x="311.60" y="486.30" width="49.40" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p36 Q9: con count: -5.2</title></rect>
+<rect x="269.80" y="499.30" width="91.20" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p37 Q9: con count: -9.6</title></rect>
+<rect x="357.20" y="512.30" width="3.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p38 Q9: con count: -0.4</title></rect>
+<rect x="351.50" y="525.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p39 Q9: con count: -1</title></rect>
+<rect x="324.90" y="31.30" width="36.10" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p1 Q11: e conjunction count: -3.8</title></rect>
+<rect x="338.20" y="44.30" width="22.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p2 Q11: e conjunction count: -2.4</title></rect>
+<rect x="351.50" y="57.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p3 Q11: e conjunction count: -1</title></rect>
+<rect x="361.00" y="70.30" width="6.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p4 Q11: e conjunction count: +0.7</title></rect>
+<rect x="336.30" y="83.30" width="24.70" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p5 Q11: e conjunction count: -2.6</title></rect>
+<rect x="360.05" y="96.30" width="0.95" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p6 Q11: e conjunction count: -0.1</title></rect>
+<rect x="349.60" y="122.30" width="11.40" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p8 Q11: e conjunction count: -1.2</title></rect>
+<rect x="334.40" y="135.30" width="26.60" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p9 Q11: e conjunction count: -2.8</title></rect>
+<rect x="361.00" y="148.30" width="20.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p10 Q11: e conjunction count: +2.2</title></rect>
+<rect x="338.20" y="161.30" width="22.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p11 Q11: e conjunction count: -2.4</title></rect>
+<rect x="336.30" y="174.30" width="24.70" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p12 Q11: e conjunction count: -2.6</title></rect>
+<rect x="361.00" y="200.30" width="1.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p14 Q11: e conjunction count: +0.2</title></rect>
+<rect x="361.00" y="226.30" width="5.70" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p16 Q11: e conjunction count: +0.6</title></rect>
+<rect x="358.15" y="239.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p17 Q11: e conjunction count: -0.3</title></rect>
+<rect x="361.00" y="252.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p18 Q11: e conjunction count: +0.3</title></rect>
+<rect x="332.50" y="265.30" width="28.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p19 Q11: e conjunction count: -3</title></rect>
+<rect x="361.00" y="278.30" width="1.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p20 Q11: e conjunction count: +0.2</title></rect>
+<rect x="349.60" y="291.30" width="11.40" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p21 Q11: e conjunction count: -1.2</title></rect>
+<rect x="354.35" y="304.30" width="6.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p22 Q11: e conjunction count: -0.7</title></rect>
+<rect x="346.75" y="317.30" width="14.25" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p23 Q11: e conjunction count: -1.5</title></rect>
+<rect x="304.00" y="330.30" width="57.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p24 Q11: e conjunction count: -6</title></rect>
+<rect x="361.00" y="343.30" width="0.95" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p25 Q11: e conjunction count: +0.1</title></rect>
+<rect x="326.80" y="356.30" width="34.20" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p26 Q11: e conjunction count: -3.6</title></rect>
+<rect x="361.00" y="369.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p27 Q11: e conjunction count: +0.3</title></rect>
+<rect x="361.00" y="382.30" width="25.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p28 Q11: e conjunction count: +2.7</title></rect>
+<rect x="342.00" y="395.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p29 Q11: e conjunction count: -2</title></rect>
+<rect x="361.00" y="434.30" width="4.75" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p32 Q11: e conjunction count: +0.5</title></rect>
+<rect x="332.50" y="460.30" width="28.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p34 Q11: e conjunction count: -3</title></rect>
+<rect x="326.80" y="486.30" width="34.20" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p36 Q11: e conjunction count: -3.6</title></rect>
+<rect x="307.80" y="499.30" width="53.20" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p37 Q11: e conjunction count: -5.6</title></rect>
+<rect x="332.50" y="512.30" width="28.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p38 Q11: e conjunction count: -3</title></rect>
+<line x1="266" y1="537" x2="456" y2="537" stroke="#444444"/>
+<line x1="361.0" y1="30" x2="361.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="565.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini 2.5</text>
+<line x1="470.0" y1="30" x2="470.0" y2="537" stroke="#eeeeee"/>
+<line x1="489.0" y1="30" x2="489.0" y2="537" stroke="#eeeeee"/>
+<text x="489.0" y="550" text-anchor="middle" font-size="10">−8</text>
+<line x1="508.0" y1="30" x2="508.0" y2="537" stroke="#eeeeee"/>
+<line x1="527.0" y1="30" x2="527.0" y2="537" stroke="#eeeeee"/>
+<text x="527.0" y="550" text-anchor="middle" font-size="10">−4</text>
+<line x1="546.0" y1="30" x2="546.0" y2="537" stroke="#eeeeee"/>
+<text x="565.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="584.0" y1="30" x2="584.0" y2="537" stroke="#eeeeee"/>
+<line x1="603.0" y1="30" x2="603.0" y2="537" stroke="#eeeeee"/>
+<text x="603.0" y="550" text-anchor="middle" font-size="10">4</text>
+<line x1="622.0" y1="30" x2="622.0" y2="537" stroke="#eeeeee"/>
+<line x1="641.0" y1="30" x2="641.0" y2="537" stroke="#eeeeee"/>
+<text x="641.0" y="550" text-anchor="middle" font-size="10">8</text>
+<line x1="660.0" y1="30" x2="660.0" y2="537" stroke="#eeeeee"/>
+<rect x="565.00" y="83.30" width="7.60" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p5 Q9: con count: +0.8</title></rect>
+<rect x="554.55" y="96.30" width="10.45" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p6 Q9: con count: -1.1</title></rect>
+<rect x="562.15" y="122.30" width="2.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p8 Q9: con count: -0.3</title></rect>
+<rect x="565.00" y="135.30" width="6.65" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p9 Q9: con count: +0.7</title></rect>
+<rect x="554.55" y="148.30" width="10.45" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p10 Q9: con count: -1.1</title></rect>
+<rect x="559.30" y="239.30" width="5.70" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p17 Q9: con count: -0.6</title></rect>
+<rect x="565.00" y="252.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p18 Q9: con count: +0.1</title></rect>
+<rect x="565.00" y="265.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p19 Q9: con count: +0.2</title></rect>
+<rect x="565.00" y="278.30" width="5.70" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p20 Q9: con count: +0.6</title></rect>
+<rect x="565.00" y="304.30" width="4.75" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p22 Q9: con count: +0.5</title></rect>
+<rect x="565.00" y="356.30" width="15.20" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p26 Q9: con count: +1.6</title></rect>
+<rect x="565.00" y="382.30" width="5.70" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p28 Q9: con count: +0.6</title></rect>
+<rect x="555.50" y="447.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p33 Q9: con count: -1</title></rect>
+<rect x="555.50" y="486.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p36 Q9: con count: -1</title></rect>
+<rect x="565.00" y="499.30" width="6.65" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p37 Q9: con count: +0.7</title></rect>
+<rect x="565.00" y="512.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p38 Q9: con count: +0.2</title></rect>
+<rect x="563.10" y="31.30" width="1.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p1 Q11: e conjunction count: -0.2</title></rect>
+<rect x="565.00" y="44.30" width="22.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p2 Q11: e conjunction count: +2.4</title></rect>
+<rect x="565.00" y="57.30" width="3.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p3 Q11: e conjunction count: +0.4</title></rect>
+<rect x="561.20" y="70.30" width="3.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p4 Q11: e conjunction count: -0.4</title></rect>
+<rect x="556.45" y="83.30" width="8.55" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p5 Q11: e conjunction count: -0.9</title></rect>
+<rect x="555.50" y="96.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p6 Q11: e conjunction count: -1</title></rect>
+<rect x="558.35" y="122.30" width="6.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p8 Q11: e conjunction count: -0.7</title></rect>
+<rect x="557.40" y="135.30" width="7.60" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p9 Q11: e conjunction count: -0.8</title></rect>
+<rect x="565.00" y="148.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p10 Q11: e conjunction count: +1</title></rect>
+<rect x="565.00" y="174.30" width="5.70" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p12 Q11: e conjunction count: +0.6</title></rect>
+<rect x="565.00" y="226.30" width="25.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p16 Q11: e conjunction count: +2.7</title></rect>
+<rect x="565.00" y="239.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p17 Q11: e conjunction count: +1</title></rect>
+<rect x="565.00" y="252.30" width="0.95" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p18 Q11: e conjunction count: +0.1</title></rect>
+<rect x="534.60" y="265.30" width="30.40" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p19 Q11: e conjunction count: -3.2</title></rect>
+<rect x="565.00" y="278.30" width="10.45" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p20 Q11: e conjunction count: +1.1</title></rect>
+<rect x="559.30" y="291.30" width="5.70" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p21 Q11: e conjunction count: -0.6</title></rect>
+<rect x="565.00" y="304.30" width="1.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p22 Q11: e conjunction count: +0.2</title></rect>
+<rect x="565.00" y="317.30" width="28.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p23 Q11: e conjunction count: +3</title></rect>
+<rect x="539.35" y="330.30" width="25.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p24 Q11: e conjunction count: -2.7</title></rect>
+<rect x="565.00" y="343.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p25 Q11: e conjunction count: +1</title></rect>
+<rect x="555.50" y="356.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p26 Q11: e conjunction count: -1</title></rect>
+<rect x="565.00" y="369.30" width="43.89" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p27 Q11: e conjunction count: +4.62</title></rect>
+<rect x="565.00" y="382.30" width="13.30" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p28 Q11: e conjunction count: +1.4</title></rect>
+<rect x="565.00" y="408.30" width="16.15" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p30 Q11: e conjunction count: +1.7</title></rect>
+<rect x="565.00" y="421.30" width="38.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p31 Q11: e conjunction count: +4</title></rect>
+<rect x="565.00" y="434.30" width="13.30" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p32 Q11: e conjunction count: +1.4</title></rect>
+<rect x="565.00" y="447.30" width="32.30" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p33 Q11: e conjunction count: +3.4</title></rect>
+<rect x="565.00" y="460.30" width="27.55" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p34 Q11: e conjunction count: +2.9</title></rect>
+<rect x="565.00" y="473.30" width="20.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p35 Q11: e conjunction count: +2.2</title></rect>
+<rect x="557.40" y="486.30" width="7.60" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p36 Q11: e conjunction count: -0.8</title></rect>
+<rect x="565.00" y="499.30" width="19.95" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p37 Q11: e conjunction count: +2.1</title></rect>
+<rect x="565.00" y="512.30" width="41.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p38 Q11: e conjunction count: +4.4</title></rect>
+<line x1="470" y1="537" x2="660" y2="537" stroke="#444444"/>
+<line x1="565.0" y1="30" x2="565.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="769.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini 3.1</text>
+<line x1="674.0" y1="30" x2="674.0" y2="537" stroke="#eeeeee"/>
+<line x1="693.0" y1="30" x2="693.0" y2="537" stroke="#eeeeee"/>
+<text x="693.0" y="550" text-anchor="middle" font-size="10">−8</text>
+<line x1="712.0" y1="30" x2="712.0" y2="537" stroke="#eeeeee"/>
+<line x1="731.0" y1="30" x2="731.0" y2="537" stroke="#eeeeee"/>
+<text x="731.0" y="550" text-anchor="middle" font-size="10">−4</text>
+<line x1="750.0" y1="30" x2="750.0" y2="537" stroke="#eeeeee"/>
+<text x="769.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="788.0" y1="30" x2="788.0" y2="537" stroke="#eeeeee"/>
+<line x1="807.0" y1="30" x2="807.0" y2="537" stroke="#eeeeee"/>
+<text x="807.0" y="550" text-anchor="middle" font-size="10">4</text>
+<line x1="826.0" y1="30" x2="826.0" y2="537" stroke="#eeeeee"/>
+<line x1="845.0" y1="30" x2="845.0" y2="537" stroke="#eeeeee"/>
+<text x="845.0" y="550" text-anchor="middle" font-size="10">8</text>
+<line x1="864.0" y1="30" x2="864.0" y2="537" stroke="#eeeeee"/>
+<rect x="759.50" y="44.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p2 Q9: con count: -1</title></rect>
+<rect x="768.05" y="70.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p4 Q9: con count: -0.1</title></rect>
+<rect x="758.55" y="96.30" width="10.45" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p6 Q9: con count: -1.1</title></rect>
+<rect x="763.30" y="122.30" width="5.70" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p8 Q9: con count: -0.6</title></rect>
+<rect x="752.85" y="148.30" width="16.15" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p10 Q9: con count: -1.7</title></rect>
+<rect x="754.75" y="161.30" width="14.25" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p11 Q9: con count: -1.5</title></rect>
+<rect x="766.15" y="174.30" width="2.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p12 Q9: con count: -0.3</title></rect>
+<rect x="766.15" y="200.30" width="2.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p14 Q9: con count: -0.3</title></rect>
+<rect x="769.00" y="239.30" width="3.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p17 Q9: con count: +0.4</title></rect>
+<rect x="767.10" y="265.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p19 Q9: con count: -0.2</title></rect>
+<rect x="762.35" y="278.30" width="6.65" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p20 Q9: con count: -0.7</title></rect>
+<rect x="762.35" y="304.30" width="6.65" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p22 Q9: con count: -0.7</title></rect>
+<rect x="759.50" y="317.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p23 Q9: con count: -1</title></rect>
+<rect x="750.00" y="369.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p27 Q9: con count: -2</title></rect>
+<rect x="760.45" y="434.30" width="8.55" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p32 Q9: con count: -0.9</title></rect>
+<rect x="759.50" y="460.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p34 Q9: con count: -1</title></rect>
+<rect x="750.95" y="486.30" width="18.05" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p36 Q9: con count: -1.9</title></rect>
+<rect x="750.00" y="499.30" width="19.00" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p37 Q9: con count: -2</title></rect>
+<rect x="750.00" y="31.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p1 Q11: e conjunction count: -2</title></rect>
+<rect x="760.45" y="44.30" width="8.55" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p2 Q11: e conjunction count: -0.9</title></rect>
+<rect x="759.50" y="70.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p4 Q11: e conjunction count: -1</title></rect>
+<rect x="762.35" y="83.30" width="6.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p5 Q11: e conjunction count: -0.7</title></rect>
+<rect x="759.50" y="96.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p6 Q11: e conjunction count: -1</title></rect>
+<rect x="766.15" y="122.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p8 Q11: e conjunction count: -0.3</title></rect>
+<rect x="754.75" y="135.30" width="14.25" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p9 Q11: e conjunction count: -1.5</title></rect>
+<rect x="764.25" y="148.30" width="4.75" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p10 Q11: e conjunction count: -0.5</title></rect>
+<rect x="769.00" y="161.30" width="15.20" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p11 Q11: e conjunction count: +1.6</title></rect>
+<rect x="746.20" y="174.30" width="22.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p12 Q11: e conjunction count: -2.4</title></rect>
+<rect x="769.00" y="226.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p16 Q11: e conjunction count: +1</title></rect>
+<rect x="740.50" y="265.30" width="28.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p19 Q11: e conjunction count: -3</title></rect>
+<rect x="755.70" y="291.30" width="13.30" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p21 Q11: e conjunction count: -1.4</title></rect>
+<rect x="766.15" y="304.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p22 Q11: e conjunction count: -0.3</title></rect>
+<rect x="759.50" y="317.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p23 Q11: e conjunction count: -1</title></rect>
+<rect x="738.60" y="330.30" width="30.40" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p24 Q11: e conjunction count: -3.2</title></rect>
+<rect x="769.00" y="343.30" width="3.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p25 Q11: e conjunction count: +0.4</title></rect>
+<rect x="768.05" y="356.30" width="0.95" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p26 Q11: e conjunction count: -0.1</title></rect>
+<rect x="769.00" y="369.30" width="15.20" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p27 Q11: e conjunction count: +1.6</title></rect>
+<rect x="769.00" y="382.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p28 Q11: e conjunction count: +1</title></rect>
+<rect x="757.60" y="460.30" width="11.40" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p34 Q11: e conjunction count: -1.2</title></rect>
+<rect x="769.00" y="473.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p35 Q11: e conjunction count: +0.3</title></rect>
+<rect x="750.00" y="486.30" width="19.00" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p36 Q11: e conjunction count: -2</title></rect>
+<rect x="724.35" y="499.30" width="44.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p37 Q11: e conjunction count: -4.7</title></rect>
+<rect x="753.80" y="512.30" width="15.20" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p38 Q11: e conjunction count: -1.6</title></rect>
+<line x1="674" y1="537" x2="864" y2="537" stroke="#444444"/>
+<line x1="769.0" y1="30" x2="769.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="973.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude (thinking)</text>
+<line x1="878.0" y1="30" x2="878.0" y2="537" stroke="#eeeeee"/>
+<line x1="897.0" y1="30" x2="897.0" y2="537" stroke="#eeeeee"/>
+<text x="897.0" y="550" text-anchor="middle" font-size="10">−8</text>
+<line x1="916.0" y1="30" x2="916.0" y2="537" stroke="#eeeeee"/>
+<line x1="935.0" y1="30" x2="935.0" y2="537" stroke="#eeeeee"/>
+<text x="935.0" y="550" text-anchor="middle" font-size="10">−4</text>
+<line x1="954.0" y1="30" x2="954.0" y2="537" stroke="#eeeeee"/>
+<text x="973.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="992.0" y1="30" x2="992.0" y2="537" stroke="#eeeeee"/>
+<line x1="1011.0" y1="30" x2="1011.0" y2="537" stroke="#eeeeee"/>
+<text x="1011.0" y="550" text-anchor="middle" font-size="10">4</text>
+<line x1="1030.0" y1="30" x2="1030.0" y2="537" stroke="#eeeeee"/>
+<line x1="1049.0" y1="30" x2="1049.0" y2="537" stroke="#eeeeee"/>
+<text x="1049.0" y="550" text-anchor="middle" font-size="10">8</text>
+<line x1="1068.0" y1="30" x2="1068.0" y2="537" stroke="#eeeeee"/>
+<rect x="962.55" y="44.30" width="10.45" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p2 Q9: con count: -1.1</title></rect>
+<rect x="971.10" y="70.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p4 Q9: con count: -0.2</title></rect>
+<rect x="973.00" y="96.30" width="2.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p6 Q9: con count: +0.3</title></rect>
+<rect x="950.20" y="122.30" width="22.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p8 Q9: con count: -2.4</title></rect>
+<rect x="969.20" y="135.30" width="3.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p9 Q9: con count: -0.4</title></rect>
+<rect x="942.60" y="148.30" width="30.40" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p10 Q9: con count: -3.2</title></rect>
+<rect x="935.95" y="161.30" width="37.05" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p11 Q9: con count: -3.9</title></rect>
+<rect x="971.10" y="200.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p14 Q9: con count: -0.2</title></rect>
+<rect x="972.05" y="226.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p16 Q9: con count: -0.1</title></rect>
+<rect x="971.10" y="265.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p19 Q9: con count: -0.2</title></rect>
+<rect x="972.05" y="291.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p21 Q9: con count: -0.1</title></rect>
+<rect x="973.00" y="304.30" width="1.90" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p22 Q9: con count: +0.2</title></rect>
+<rect x="972.05" y="317.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p23 Q9: con count: -0.1</title></rect>
+<rect x="967.30" y="369.30" width="5.70" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p27 Q9: con count: -0.6</title></rect>
+<rect x="973.00" y="382.30" width="9.50" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p28 Q9: con count: +1</title></rect>
+<rect x="969.20" y="447.30" width="3.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p33 Q9: con count: -0.4</title></rect>
+<rect x="973.00" y="460.30" width="0.95" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p34 Q9: con count: +0.1</title></rect>
+<rect x="973.00" y="473.30" width="8.55" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p35 Q9: con count: +0.9</title></rect>
+<rect x="969.20" y="486.30" width="3.80" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p36 Q9: con count: -0.4</title></rect>
+<rect x="932.15" y="499.30" width="40.85" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p37 Q9: con count: -4.3</title></rect>
+<rect x="973.00" y="512.30" width="5.70" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"><title>p38 Q9: con count: +0.6</title></rect>
+<rect x="971.10" y="31.30" width="1.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p1 Q11: e conjunction count: -0.2</title></rect>
+<rect x="970.15" y="44.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p2 Q11: e conjunction count: -0.3</title></rect>
+<rect x="963.50" y="70.30" width="9.50" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p4 Q11: e conjunction count: -1</title></rect>
+<rect x="966.35" y="83.30" width="6.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p5 Q11: e conjunction count: -0.7</title></rect>
+<rect x="973.00" y="96.30" width="5.70" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p6 Q11: e conjunction count: +0.6</title></rect>
+<rect x="968.25" y="122.30" width="4.75" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p8 Q11: e conjunction count: -0.5</title></rect>
+<rect x="972.05" y="135.30" width="0.95" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p9 Q11: e conjunction count: -0.1</title></rect>
+<rect x="973.00" y="148.30" width="14.25" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p10 Q11: e conjunction count: +1.5</title></rect>
+<rect x="951.15" y="161.30" width="21.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p11 Q11: e conjunction count: -2.3</title></rect>
+<rect x="956.85" y="174.30" width="16.15" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p12 Q11: e conjunction count: -1.7</title></rect>
+<rect x="973.00" y="226.30" width="12.35" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p16 Q11: e conjunction count: +1.3</title></rect>
+<rect x="973.00" y="239.30" width="5.70" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p17 Q11: e conjunction count: +0.6</title></rect>
+<rect x="955.90" y="265.30" width="17.10" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p19 Q11: e conjunction count: -1.8</title></rect>
+<rect x="971.10" y="291.30" width="1.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p21 Q11: e conjunction count: -0.2</title></rect>
+<rect x="973.00" y="304.30" width="6.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p22 Q11: e conjunction count: +0.7</title></rect>
+<rect x="970.15" y="317.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p23 Q11: e conjunction count: -0.3</title></rect>
+<rect x="931.20" y="330.30" width="41.80" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p24 Q11: e conjunction count: -4.4</title></rect>
+<rect x="973.00" y="343.30" width="13.30" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p25 Q11: e conjunction count: +1.4</title></rect>
+<rect x="964.45" y="356.30" width="8.55" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p26 Q11: e conjunction count: -0.9</title></rect>
+<rect x="973.00" y="369.30" width="23.75" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p27 Q11: e conjunction count: +2.5</title></rect>
+<rect x="973.00" y="382.30" width="13.30" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p28 Q11: e conjunction count: +1.4</title></rect>
+<rect x="966.35" y="395.30" width="6.65" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p29 Q11: e conjunction count: -0.7</title></rect>
+<rect x="973.00" y="408.30" width="14.25" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p30 Q11: e conjunction count: +1.5</title></rect>
+<rect x="973.00" y="421.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p31 Q11: e conjunction count: +0.3</title></rect>
+<rect x="973.00" y="434.30" width="2.85" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p32 Q11: e conjunction count: +0.3</title></rect>
+<rect x="973.00" y="447.30" width="39.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p33 Q11: e conjunction count: +4.2</title></rect>
+<rect x="973.00" y="460.30" width="14.25" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p34 Q11: e conjunction count: +1.5</title></rect>
+<rect x="973.00" y="473.30" width="20.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p35 Q11: e conjunction count: +2.2</title></rect>
+<rect x="973.00" y="486.30" width="1.90" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p36 Q11: e conjunction count: +0.2</title></rect>
+<rect x="959.70" y="499.30" width="13.30" height="10.40" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"><title>p37 Q11: e conjunction count: -1.4</title></rect>
+<line x1="878" y1="537" x2="1068" y2="537" stroke="#444444"/>
+<line x1="973.0" y1="30" x2="973.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="565.0" y="571" text-anchor="middle" font-size="14">Error (mean response over 10 runs − ground truth)</text>
+<rect x="395.5" y="589" width="12" height="12" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.8)" stroke-width="1"/>
+<text x="413.5" y="599" font-size="12">Q9: con count</text>
+<rect x="526.5" y="589" width="12" height="12" fill="rgba(214,39,40,0.5)" stroke="rgba(214,39,40,0.8)" stroke-width="1"/>
+<text x="544.5" y="599" font-size="12">Q11: e conjunction count</text>
+</svg>

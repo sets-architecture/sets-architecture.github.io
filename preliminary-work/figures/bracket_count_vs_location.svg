@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902 286" width="902" height="286" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" fill="#222222" style="font-variant-numeric: tabular-nums">
+<rect width="902" height="286" fill="#ffffff"/>
+<rect x="1" y="1" width="900" height="44" fill="#f5f5f5"/>
+<text x="10.6" y="27.6" text-anchor="start" font-size="13.6" font-weight="600">Model</text>
+<text x="180.6" y="27.6" text-anchor="start" font-size="13.6" font-weight="600">Condition</text>
+<text x="316.0" y="19.6" text-anchor="middle" font-size="13.6" font-weight="600">Q19 total</text>
+<text x="316.0" y="35.6" text-anchor="middle" font-size="13.6" font-weight="600">exactly right</text>
+<text x="446.0" y="19.6" text-anchor="middle" font-size="13.6" font-weight="600">Q20</text>
+<text x="446.0" y="35.6" text-anchor="middle" font-size="13.6" font-weight="600">exactly right</text>
+<text x="576.0" y="19.6" text-anchor="middle" font-size="13.6" font-weight="600">Q20 right total,</text>
+<text x="576.0" y="35.6" text-anchor="middle" font-size="13.6" font-weight="600">wrong split</text>
+<text x="706.0" y="19.6" text-anchor="middle" font-size="13.6" font-weight="600">Q20</text>
+<text x="706.0" y="35.6" text-anchor="middle" font-size="13.6" font-weight="600">wrong total</text>
+<text x="836.0" y="19.6" text-anchor="middle" font-size="13.6" font-weight="600">Q22 annotation</text>
+<text x="836.0" y="35.6" text-anchor="middle" font-size="13.6" font-weight="600">count exactly right</text>
+<text x="10.6" y="73.6" text-anchor="start" font-size="13.6">Claude</text>
+<text x="180.6" y="61.6" text-anchor="start" font-size="13.6" fill="#666666">Naive</text>
+<text x="371.4" y="61.6" text-anchor="end" font-size="13.6">32%</text>
+<text x="501.4" y="61.6" text-anchor="end" font-size="13.6">26%</text>
+<text x="631.4" y="61.6" text-anchor="end" font-size="13.6">7%</text>
+<text x="761.4" y="61.6" text-anchor="end" font-size="13.6">68%</text>
+<text x="891.4" y="61.6" text-anchor="end" font-size="13.6">38%</text>
+<text x="180.6" y="85.6" text-anchor="start" font-size="13.6" fill="#666666">Guided</text>
+<text x="371.4" y="85.6" text-anchor="end" font-size="13.6">26%</text>
+<text x="501.4" y="85.6" text-anchor="end" font-size="13.6">24%</text>
+<text x="631.4" y="85.6" text-anchor="end" font-size="13.6">2%</text>
+<text x="761.4" y="85.6" text-anchor="end" font-size="13.6">74%</text>
+<text x="891.4" y="85.6" text-anchor="end" font-size="13.6">38%</text>
+<text x="10.6" y="121.6" text-anchor="start" font-size="13.6">GPT</text>
+<text x="180.6" y="109.6" text-anchor="start" font-size="13.6" fill="#666666">Naive</text>
+<text x="371.4" y="109.6" text-anchor="end" font-size="13.6">59%</text>
+<text x="501.4" y="109.6" text-anchor="end" font-size="13.6">52%</text>
+<text x="631.4" y="109.6" text-anchor="end" font-size="13.6">7%</text>
+<text x="761.4" y="109.6" text-anchor="end" font-size="13.6">41%</text>
+<text x="891.4" y="109.6" text-anchor="end" font-size="13.6">49%</text>
+<text x="180.6" y="133.6" text-anchor="start" font-size="13.6" fill="#666666">Guided</text>
+<text x="371.4" y="133.6" text-anchor="end" font-size="13.6">61%</text>
+<text x="501.4" y="133.6" text-anchor="end" font-size="13.6">48%</text>
+<text x="631.4" y="133.6" text-anchor="end" font-size="13.6">13%</text>
+<text x="761.4" y="133.6" text-anchor="end" font-size="13.6">39%</text>
+<text x="891.4" y="133.6" text-anchor="end" font-size="13.6">45%</text>
+<text x="10.6" y="169.6" text-anchor="start" font-size="13.6">Gemini 2.5</text>
+<text x="180.6" y="157.6" text-anchor="start" font-size="13.6" fill="#666666">Naive</text>
+<text x="371.4" y="157.6" text-anchor="end" font-size="13.6">53%</text>
+<text x="501.4" y="157.6" text-anchor="end" font-size="13.6">51%</text>
+<text x="631.4" y="157.6" text-anchor="end" font-size="13.6">2%</text>
+<text x="761.4" y="157.6" text-anchor="end" font-size="13.6">47%</text>
+<text x="891.4" y="157.6" text-anchor="end" font-size="13.6">57%</text>
+<text x="180.6" y="181.6" text-anchor="start" font-size="13.6" fill="#666666">Guided</text>
+<text x="371.4" y="181.6" text-anchor="end" font-size="13.6">40%</text>
+<text x="501.4" y="181.6" text-anchor="end" font-size="13.6">40%</text>
+<text x="631.4" y="181.6" text-anchor="end" font-size="13.6">1%</text>
+<text x="761.4" y="181.6" text-anchor="end" font-size="13.6">60%</text>
+<text x="891.4" y="181.6" text-anchor="end" font-size="13.6">45%</text>
+<text x="10.6" y="217.6" text-anchor="start" font-size="13.6">Gemini 3.1</text>
+<text x="180.6" y="205.6" text-anchor="start" font-size="13.6" fill="#666666">Naive</text>
+<text x="371.4" y="205.6" text-anchor="end" font-size="13.6">73%</text>
+<text x="501.4" y="205.6" text-anchor="end" font-size="13.6">73%</text>
+<text x="631.4" y="205.6" text-anchor="end" font-size="13.6">0%</text>
+<text x="761.4" y="205.6" text-anchor="end" font-size="13.6">27%</text>
+<text x="891.4" y="205.6" text-anchor="end" font-size="13.6">74%</text>
+<text x="180.6" y="229.6" text-anchor="start" font-size="13.6" fill="#666666">Guided</text>
+<text x="371.4" y="229.6" text-anchor="end" font-size="13.6">77%</text>
+<text x="501.4" y="229.6" text-anchor="end" font-size="13.6">77%</text>
+<text x="631.4" y="229.6" text-anchor="end" font-size="13.6">0%</text>
+<text x="761.4" y="229.6" text-anchor="end" font-size="13.6">23%</text>
+<text x="891.4" y="229.6" text-anchor="end" font-size="13.6">81%</text>
+<text x="10.6" y="265.6" text-anchor="start" font-size="13.6">Claude (thinking)</text>
+<text x="180.6" y="253.6" text-anchor="start" font-size="13.6" fill="#666666">Naive</text>
+<text x="371.4" y="253.6" text-anchor="end" font-size="13.6">39%</text>
+<text x="501.4" y="253.6" text-anchor="end" font-size="13.6">36%</text>
+<text x="631.4" y="253.6" text-anchor="end" font-size="13.6">4%</text>
+<text x="761.4" y="253.6" text-anchor="end" font-size="13.6">61%</text>
+<text x="891.4" y="253.6" text-anchor="end" font-size="13.6">48%</text>
+<text x="180.6" y="277.6" text-anchor="start" font-size="13.6" fill="#666666">Guided</text>
+<text x="371.4" y="277.6" text-anchor="end" font-size="13.6">50%</text>
+<text x="501.4" y="277.6" text-anchor="end" font-size="13.6">43%</text>
+<text x="631.4" y="277.6" text-anchor="end" font-size="13.6">7%</text>
+<text x="761.4" y="277.6" text-anchor="end" font-size="13.6">50%</text>
+<text x="891.4" y="277.6" text-anchor="end" font-size="13.6">54%</text>
+<line x1="1" y1="1" x2="901" y2="1" stroke="#e0e0e0"/>
+<line x1="1" y1="45" x2="901" y2="45" stroke="#e0e0e0"/>
+<line x1="1" y1="93" x2="901" y2="93" stroke="#e0e0e0"/>
+<line x1="1" y1="141" x2="901" y2="141" stroke="#e0e0e0"/>
+<line x1="1" y1="189" x2="901" y2="189" stroke="#e0e0e0"/>
+<line x1="1" y1="237" x2="901" y2="237" stroke="#e0e0e0"/>
+<line x1="1" y1="285" x2="901" y2="285" stroke="#e0e0e0"/>
+<line x1="171" y1="69" x2="901" y2="69" stroke="#f0f0f0"/>
+<line x1="171" y1="117" x2="901" y2="117" stroke="#f0f0f0"/>
+<line x1="171" y1="165" x2="901" y2="165" stroke="#f0f0f0"/>
+<line x1="171" y1="213" x2="901" y2="213" stroke="#f0f0f0"/>
+<line x1="171" y1="261" x2="901" y2="261" stroke="#f0f0f0"/>
+<line x1="1" y1="1" x2="1" y2="285" stroke="#e0e0e0"/>
+<line x1="171" y1="1" x2="171" y2="285" stroke="#e0e0e0"/>
+<line x1="251" y1="1" x2="251" y2="285" stroke="#e0e0e0"/>
+<line x1="381" y1="1" x2="381" y2="285" stroke="#e0e0e0"/>
+<line x1="511" y1="1" x2="511" y2="285" stroke="#e0e0e0"/>
+<line x1="641" y1="1" x2="641" y2="285" stroke="#e0e0e0"/>
+<line x1="771" y1="1" x2="771" y2="285" stroke="#e0e0e0"/>
+<line x1="901" y1="1" x2="901" y2="285" stroke="#e0e0e0"/>
+</svg>

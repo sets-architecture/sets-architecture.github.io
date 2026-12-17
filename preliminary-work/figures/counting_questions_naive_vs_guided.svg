@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 434" width="1300" height="434" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" fill="#222222" style="font-variant-numeric: tabular-nums">
+<rect width="1300" height="434" fill="#ffffff"/>
+<rect x="1" y="1" width="1298" height="48" fill="#f5f5f5"/>
+<text x="10.6" y="29.6" text-anchor="start" font-size="13.6" font-weight="600">Q#</text>
+<text x="128.6" y="29.6" text-anchor="start" font-size="13.6" font-weight="600">Description</text>
+<text x="381.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">Claude</text>
+<text x="585.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">GPT</text>
+<text x="789.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">Gemini 2.5</text>
+<text x="993.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">Gemini 3.1</text>
+<text x="1197.0" y="17.6" text-anchor="middle" font-size="13.6" font-weight="600">Claude (thinking)</text>
+<text x="313.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Naive</text>
+<text x="381.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Guided</text>
+<text x="449.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Δ</text>
+<text x="517.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Naive</text>
+<text x="585.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Guided</text>
+<text x="653.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Δ</text>
+<text x="721.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Naive</text>
+<text x="789.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Guided</text>
+<text x="857.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Δ</text>
+<text x="925.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Naive</text>
+<text x="993.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Guided</text>
+<text x="1061.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Δ</text>
+<text x="1129.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Naive</text>
+<text x="1197.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Guided</text>
+<text x="1265.0" y="41.6" text-anchor="middle" font-size="13.6" font-weight="600">Δ</text>
+<rect x="1" y="49" width="1298" height="24" fill="#eeeeee"/>
+<text x="10.6" y="65.6" text-anchor="start" font-size="13.6" font-weight="600">Counting</text>
+<rect x="1" y="73" width="1298" height="24" fill="#fafafa"/>
+<text x="10.6" y="89.6" text-anchor="start" font-size="12.5" fill="#555555" font-style="italic">Category mean</text>
+<text x="337.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">36.6%</text>
+<text x="405.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">34.2%</text>
+<text x="473.4" y="89.6" text-anchor="end" font-size="12.8" fill="#bb0000">-2.4%</text>
+<text x="541.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">25.3%</text>
+<text x="609.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">28.2%</text>
+<text x="677.4" y="89.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+2.8%</text>
+<text x="745.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">48.1%</text>
+<text x="813.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">52.5%</text>
+<text x="881.4" y="89.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+4.5%</text>
+<text x="949.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">53.5%</text>
+<text x="1017.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">55.6%</text>
+<text x="1085.4" y="89.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+2.1%</text>
+<text x="1153.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">49.4%</text>
+<text x="1221.4" y="89.6" text-anchor="end" font-size="12.5" fill="#555555">52.3%</text>
+<text x="1289.4" y="89.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+2.9%</text>
+<text x="10.6" y="113.6" text-anchor="start" font-size="13.6">Q7 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="113.6" text-anchor="start" font-size="12.5">Archivist marks</text>
+<text x="337.4" y="113.6" text-anchor="end" font-size="13.6">55.1%</text>
+<text x="405.4" y="113.6" text-anchor="end" font-size="13.6">67.6%</text>
+<text x="473.4" y="113.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+12.5%</text>
+<text x="541.4" y="113.6" text-anchor="end" font-size="13.6">46.7%</text>
+<text x="609.4" y="113.6" text-anchor="end" font-size="13.6">52.3%</text>
+<text x="677.4" y="113.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.6%</text>
+<text x="745.4" y="113.6" text-anchor="end" font-size="13.6">51.5%</text>
+<text x="813.4" y="113.6" text-anchor="end" font-size="13.6">71.6%</text>
+<text x="881.4" y="113.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+20.0%</text>
+<text x="949.4" y="113.6" text-anchor="end" font-size="13.6">62.6%</text>
+<text x="1017.4" y="113.6" text-anchor="end" font-size="13.6">72.3%</text>
+<text x="1085.4" y="113.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+9.7%</text>
+<text x="1153.4" y="113.6" text-anchor="end" font-size="13.6">56.4%</text>
+<text x="1221.4" y="113.6" text-anchor="end" font-size="13.6">65.4%</text>
+<text x="1289.4" y="113.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+9.0%</text>
+<text x="10.6" y="137.6" text-anchor="start" font-size="13.6">Q8 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="137.6" text-anchor="start" font-size="12.5">Quondam count</text>
+<text x="337.4" y="137.6" text-anchor="end" font-size="13.6">48.7%</text>
+<text x="405.4" y="137.6" text-anchor="end" font-size="13.6">49.5%</text>
+<text x="473.4" y="137.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+0.8%</text>
+<text x="541.4" y="137.6" text-anchor="end" font-size="13.6">24.9%</text>
+<text x="609.4" y="137.6" text-anchor="end" font-size="13.6">25.9%</text>
+<text x="677.4" y="137.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.0%</text>
+<text x="745.4" y="137.6" text-anchor="end" font-size="13.6">44.6%</text>
+<text x="813.4" y="137.6" text-anchor="end" font-size="13.6">46.8%</text>
+<text x="881.4" y="137.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+2.2%</text>
+<text x="949.4" y="137.6" text-anchor="end" font-size="13.6">67.2%</text>
+<text x="1017.4" y="137.6" text-anchor="end" font-size="13.6">65.9%</text>
+<text x="1085.4" y="137.6" text-anchor="end" font-size="12.8" fill="#bb0000">-1.3%</text>
+<text x="1153.4" y="137.6" text-anchor="end" font-size="13.6">58.5%</text>
+<text x="1221.4" y="137.6" text-anchor="end" font-size="13.6">60.3%</text>
+<text x="1289.4" y="137.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.8%</text>
+<text x="10.6" y="161.6" text-anchor="start" font-size="13.6">Q9 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="161.6" text-anchor="start" font-size="12.5">Con count</text>
+<text x="337.4" y="161.6" text-anchor="end" font-size="13.6">47.4%</text>
+<text x="405.4" y="161.6" text-anchor="end" font-size="13.6">45.3%</text>
+<text x="473.4" y="161.6" text-anchor="end" font-size="12.8" fill="#bb0000">-2.1%</text>
+<text x="541.4" y="161.6" text-anchor="end" font-size="13.6">23.1%</text>
+<text x="609.4" y="161.6" text-anchor="end" font-size="13.6">22.6%</text>
+<text x="677.4" y="161.6" text-anchor="end" font-size="12.8" fill="#bb0000">-0.5%</text>
+<text x="745.4" y="161.6" text-anchor="end" font-size="13.6">64.4%</text>
+<text x="813.4" y="161.6" text-anchor="end" font-size="13.6">71.8%</text>
+<text x="881.4" y="161.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+7.5%</text>
+<text x="949.4" y="161.6" text-anchor="end" font-size="13.6">69.5%</text>
+<text x="1017.4" y="161.6" text-anchor="end" font-size="13.6">69.0%</text>
+<text x="1085.4" y="161.6" text-anchor="end" font-size="12.8" fill="#bb0000">-0.5%</text>
+<text x="1153.4" y="161.6" text-anchor="end" font-size="13.6">69.7%</text>
+<text x="1221.4" y="161.6" text-anchor="end" font-size="13.6">71.5%</text>
+<text x="1289.4" y="161.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.8%</text>
+<text x="10.6" y="185.6" text-anchor="start" font-size="13.6">Q11 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="185.6" text-anchor="start" font-size="12.5">E conjunction count</text>
+<text x="337.4" y="185.6" text-anchor="end" font-size="13.6">22.6%</text>
+<text x="405.4" y="185.6" text-anchor="end" font-size="13.6">24.4%</text>
+<text x="473.4" y="185.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.8%</text>
+<text x="541.4" y="185.6" text-anchor="end" font-size="13.6">28.5%</text>
+<text x="609.4" y="185.6" text-anchor="end" font-size="13.6">32.6%</text>
+<text x="677.4" y="185.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+4.1%</text>
+<text x="745.4" y="185.6" text-anchor="end" font-size="13.6">17.7%</text>
+<text x="813.4" y="185.6" text-anchor="end" font-size="13.6">32.0%</text>
+<text x="881.4" y="185.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+14.3%</text>
+<text x="949.4" y="185.6" text-anchor="end" font-size="13.6">45.4%</text>
+<text x="1017.4" y="185.6" text-anchor="end" font-size="13.6">47.2%</text>
+<text x="1085.4" y="185.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.8%</text>
+<text x="1153.4" y="185.6" text-anchor="end" font-size="13.6">39.2%</text>
+<text x="1221.4" y="185.6" text-anchor="end" font-size="13.6">45.6%</text>
+<text x="1289.4" y="185.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+6.4%</text>
+<text x="10.6" y="209.6" text-anchor="start" font-size="13.6">Q13 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="209.6" text-anchor="start" font-size="12.5">Named travelers</text>
+<text x="337.4" y="209.6" text-anchor="end" font-size="13.6">13.6%</text>
+<text x="405.4" y="209.6" text-anchor="end" font-size="13.6">4.7%</text>
+<text x="473.4" y="209.6" text-anchor="end" font-size="12.8" fill="#bb0000">-8.9%</text>
+<text x="541.4" y="209.6" text-anchor="end" font-size="13.6">10.0%</text>
+<text x="609.4" y="209.6" text-anchor="end" font-size="13.6">15.4%</text>
+<text x="677.4" y="209.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.4%</text>
+<text x="745.4" y="209.6" text-anchor="end" font-size="13.6">40.5%</text>
+<text x="813.4" y="209.6" text-anchor="end" font-size="13.6">37.2%</text>
+<text x="881.4" y="209.6" text-anchor="end" font-size="12.8" fill="#bb0000">-3.3%</text>
+<text x="949.4" y="209.6" text-anchor="end" font-size="13.6">20.0%</text>
+<text x="1017.4" y="209.6" text-anchor="end" font-size="13.6">31.3%</text>
+<text x="1085.4" y="209.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+11.3%</text>
+<text x="1153.4" y="209.6" text-anchor="end" font-size="13.6">44.9%</text>
+<text x="1221.4" y="209.6" text-anchor="end" font-size="13.6">50.3%</text>
+<text x="1289.4" y="209.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.4%</text>
+<text x="10.6" y="233.6" text-anchor="start" font-size="13.6">Q14 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="233.6" text-anchor="start" font-size="12.5">Unnamed travelers</text>
+<text x="337.4" y="233.6" text-anchor="end" font-size="13.6">35.4%</text>
+<text x="405.4" y="233.6" text-anchor="end" font-size="13.6">35.2%</text>
+<text x="473.4" y="233.6" text-anchor="end" font-size="12.8" fill="#888888">±0.0%</text>
+<text x="541.4" y="233.6" text-anchor="end" font-size="13.6">15.6%</text>
+<text x="609.4" y="233.6" text-anchor="end" font-size="13.6">16.2%</text>
+<text x="677.4" y="233.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+0.5%</text>
+<text x="745.4" y="233.6" text-anchor="end" font-size="13.6">48.2%</text>
+<text x="813.4" y="233.6" text-anchor="end" font-size="13.6">53.7%</text>
+<text x="881.4" y="233.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.5%</text>
+<text x="949.4" y="233.6" text-anchor="end" font-size="13.6">47.9%</text>
+<text x="1017.4" y="233.6" text-anchor="end" font-size="13.6">53.1%</text>
+<text x="1085.4" y="233.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.1%</text>
+<text x="1153.4" y="233.6" text-anchor="end" font-size="13.6">47.2%</text>
+<text x="1221.4" y="233.6" text-anchor="end" font-size="13.6">50.8%</text>
+<text x="1289.4" y="233.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+3.6%</text>
+<text x="10.6" y="257.6" text-anchor="start" font-size="13.6">Q15 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="257.6" text-anchor="start" font-size="12.5">Places of origin</text>
+<text x="337.4" y="257.6" text-anchor="end" font-size="13.6">30.3%</text>
+<text x="405.4" y="257.6" text-anchor="end" font-size="13.6">37.6%</text>
+<text x="473.4" y="257.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+7.3%</text>
+<text x="541.4" y="257.6" text-anchor="end" font-size="13.6">2.6%</text>
+<text x="609.4" y="257.6" text-anchor="end" font-size="13.6">5.9%</text>
+<text x="677.4" y="257.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+3.3%</text>
+<text x="745.4" y="257.6" text-anchor="end" font-size="13.6">33.6%</text>
+<text x="813.4" y="257.6" text-anchor="end" font-size="13.6">33.3%</text>
+<text x="881.4" y="257.6" text-anchor="end" font-size="12.8" fill="#bb0000">-0.3%</text>
+<text x="949.4" y="257.6" text-anchor="end" font-size="13.6">34.4%</text>
+<text x="1017.4" y="257.6" text-anchor="end" font-size="13.6">22.1%</text>
+<text x="1085.4" y="257.6" text-anchor="end" font-size="12.8" fill="#bb0000">-12.3%</text>
+<text x="1153.4" y="257.6" text-anchor="end" font-size="13.6">31.0%</text>
+<text x="1221.4" y="257.6" text-anchor="end" font-size="13.6">34.4%</text>
+<text x="1289.4" y="257.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+3.3%</text>
+<text x="10.6" y="281.6" text-anchor="start" font-size="13.6">Q16 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="281.6" text-anchor="start" font-size="12.5">Unique places of stay</text>
+<text x="337.4" y="281.6" text-anchor="end" font-size="13.6">37.9%</text>
+<text x="405.4" y="281.6" text-anchor="end" font-size="13.6">18.4%</text>
+<text x="473.4" y="281.6" text-anchor="end" font-size="12.8" fill="#bb0000">-19.6%</text>
+<text x="541.4" y="281.6" text-anchor="end" font-size="13.6">29.7%</text>
+<text x="609.4" y="281.6" text-anchor="end" font-size="13.6">32.1%</text>
+<text x="677.4" y="281.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+2.3%</text>
+<text x="745.4" y="281.6" text-anchor="end" font-size="13.6">45.4%</text>
+<text x="813.4" y="281.6" text-anchor="end" font-size="13.6">51.7%</text>
+<text x="881.4" y="281.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+6.3%</text>
+<text x="949.4" y="281.6" text-anchor="end" font-size="13.6">52.6%</text>
+<text x="1017.4" y="281.6" text-anchor="end" font-size="13.6">50.0%</text>
+<text x="1085.4" y="281.6" text-anchor="end" font-size="12.8" fill="#bb0000">-2.6%</text>
+<text x="1153.4" y="281.6" text-anchor="end" font-size="13.6">47.7%</text>
+<text x="1221.4" y="281.6" text-anchor="end" font-size="13.6">49.0%</text>
+<text x="1289.4" y="281.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.3%</text>
+<text x="10.6" y="305.6" text-anchor="start" font-size="13.6">Q18 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="305.6" text-anchor="start" font-size="12.5">Stay w/ person name</text>
+<text x="337.4" y="305.6" text-anchor="end" font-size="13.6">42.8%</text>
+<text x="405.4" y="305.6" text-anchor="end" font-size="13.6">33.2%</text>
+<text x="473.4" y="305.6" text-anchor="end" font-size="12.8" fill="#bb0000">-9.7%</text>
+<text x="541.4" y="305.6" text-anchor="end" font-size="13.6">12.8%</text>
+<text x="609.4" y="305.6" text-anchor="end" font-size="13.6">18.2%</text>
+<text x="677.4" y="305.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.4%</text>
+<text x="745.4" y="305.6" text-anchor="end" font-size="13.6">81.3%</text>
+<text x="813.4" y="305.6" text-anchor="end" font-size="13.6">86.6%</text>
+<text x="881.4" y="305.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.3%</text>
+<text x="949.4" y="305.6" text-anchor="end" font-size="13.6">62.6%</text>
+<text x="1017.4" y="305.6" text-anchor="end" font-size="13.6">67.4%</text>
+<text x="1085.4" y="305.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+4.9%</text>
+<text x="1153.4" y="305.6" text-anchor="end" font-size="13.6">60.0%</text>
+<text x="1221.4" y="305.6" text-anchor="end" font-size="13.6">46.2%</text>
+<text x="1289.4" y="305.6" text-anchor="end" font-size="12.8" fill="#bb0000">-13.8%</text>
+<text x="10.6" y="329.6" text-anchor="start" font-size="13.6">Q19 <tspan font-size="11.3">Int</tspan></text>
+<text x="128.6" y="329.6" text-anchor="start" font-size="12.5">Bracket total</text>
+<text x="337.4" y="329.6" text-anchor="end" font-size="13.6">32.3%</text>
+<text x="405.4" y="329.6" text-anchor="end" font-size="13.6">26.2%</text>
+<text x="473.4" y="329.6" text-anchor="end" font-size="12.8" fill="#bb0000">-6.1%</text>
+<text x="541.4" y="329.6" text-anchor="end" font-size="13.6">59.5%</text>
+<text x="609.4" y="329.6" text-anchor="end" font-size="13.6">60.8%</text>
+<text x="677.4" y="329.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.3%</text>
+<text x="745.4" y="329.6" text-anchor="end" font-size="13.6">53.3%</text>
+<text x="813.4" y="329.6" text-anchor="end" font-size="13.6">40.3%</text>
+<text x="881.4" y="329.6" text-anchor="end" font-size="12.8" fill="#bb0000">-13.0%</text>
+<text x="949.4" y="329.6" text-anchor="end" font-size="13.6">72.8%</text>
+<text x="1017.4" y="329.6" text-anchor="end" font-size="13.6">77.4%</text>
+<text x="1085.4" y="329.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+4.6%</text>
+<text x="1153.4" y="329.6" text-anchor="end" font-size="13.6">39.5%</text>
+<text x="1221.4" y="329.6" text-anchor="end" font-size="13.6">50.0%</text>
+<text x="1289.4" y="329.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+10.5%</text>
+<rect x="1" y="337" width="1298" height="24" fill="#eeeeee"/>
+<text x="10.6" y="353.6" text-anchor="start" font-size="13.6" font-weight="600">Counting + Spatial location</text>
+<rect x="1" y="361" width="1298" height="24" fill="#fafafa"/>
+<text x="10.6" y="377.6" text-anchor="start" font-size="12.5" fill="#555555" font-style="italic">Category mean</text>
+<text x="337.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">28.3%</text>
+<text x="405.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">27.7%</text>
+<text x="473.4" y="377.6" text-anchor="end" font-size="12.8" fill="#bb0000">-0.6%</text>
+<text x="541.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">37.2%</text>
+<text x="609.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">31.5%</text>
+<text x="677.4" y="377.6" text-anchor="end" font-size="12.8" fill="#bb0000">-5.6%</text>
+<text x="745.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">55.6%</text>
+<text x="813.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">51.8%</text>
+<text x="881.4" y="377.6" text-anchor="end" font-size="12.8" fill="#bb0000">-3.8%</text>
+<text x="949.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">61.4%</text>
+<text x="1017.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">62.3%</text>
+<text x="1085.4" y="377.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+0.9%</text>
+<text x="1153.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">35.0%</text>
+<text x="1221.4" y="377.6" text-anchor="end" font-size="12.5" fill="#555555">41.5%</text>
+<text x="1289.4" y="377.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+6.5%</text>
+<text x="10.6" y="401.6" text-anchor="start" font-size="13.6">Q17 <tspan font-size="11.3">Pair</tspan></text>
+<text x="128.6" y="401.6" text-anchor="start" font-size="12.5">Stay per column</text>
+<text x="337.4" y="401.6" text-anchor="end" font-size="13.6">31.0%</text>
+<text x="405.4" y="401.6" text-anchor="end" font-size="13.6">31.6%</text>
+<text x="473.4" y="401.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+0.6%</text>
+<text x="541.4" y="401.6" text-anchor="end" font-size="13.6">22.3%</text>
+<text x="609.4" y="401.6" text-anchor="end" font-size="13.6">15.4%</text>
+<text x="677.4" y="401.6" text-anchor="end" font-size="12.8" fill="#bb0000">-6.9%</text>
+<text x="745.4" y="401.6" text-anchor="end" font-size="13.6">60.3%</text>
+<text x="813.4" y="401.6" text-anchor="end" font-size="13.6">64.1%</text>
+<text x="881.4" y="401.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+3.8%</text>
+<text x="949.4" y="401.6" text-anchor="end" font-size="13.6">50.0%</text>
+<text x="1017.4" y="401.6" text-anchor="end" font-size="13.6">47.2%</text>
+<text x="1085.4" y="401.6" text-anchor="end" font-size="12.8" fill="#bb0000">-2.8%</text>
+<text x="1153.4" y="401.6" text-anchor="end" font-size="13.6">34.4%</text>
+<text x="1221.4" y="401.6" text-anchor="end" font-size="13.6">40.3%</text>
+<text x="1289.4" y="401.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+5.9%</text>
+<text x="10.6" y="425.6" text-anchor="start" font-size="13.6">Q20 <tspan font-size="11.3">Pair</tspan></text>
+<text x="128.6" y="425.6" text-anchor="start" font-size="12.5">Brackets per column</text>
+<text x="337.4" y="425.6" text-anchor="end" font-size="13.6">25.6%</text>
+<text x="405.4" y="425.6" text-anchor="end" font-size="13.6">23.8%</text>
+<text x="473.4" y="425.6" text-anchor="end" font-size="12.8" fill="#bb0000">-1.8%</text>
+<text x="541.4" y="425.6" text-anchor="end" font-size="13.6">52.1%</text>
+<text x="609.4" y="425.6" text-anchor="end" font-size="13.6">47.7%</text>
+<text x="677.4" y="425.6" text-anchor="end" font-size="12.8" fill="#bb0000">-4.4%</text>
+<text x="745.4" y="425.6" text-anchor="end" font-size="13.6">51.0%</text>
+<text x="813.4" y="425.6" text-anchor="end" font-size="13.6">39.5%</text>
+<text x="881.4" y="425.6" text-anchor="end" font-size="12.8" fill="#bb0000">-11.5%</text>
+<text x="949.4" y="425.6" text-anchor="end" font-size="13.6">72.8%</text>
+<text x="1017.4" y="425.6" text-anchor="end" font-size="13.6">77.4%</text>
+<text x="1085.4" y="425.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+4.6%</text>
+<text x="1153.4" y="425.6" text-anchor="end" font-size="13.6">35.6%</text>
+<text x="1221.4" y="425.6" text-anchor="end" font-size="13.6">42.8%</text>
+<text x="1289.4" y="425.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+7.2%</text>
+<line x1="1" y1="49" x2="1299" y2="49" stroke="#e0e0e0"/>
+<line x1="1" y1="73" x2="1299" y2="73" stroke="#e0e0e0"/>
+<line x1="1" y1="97" x2="1299" y2="97" stroke="#e0e0e0"/>
+<line x1="1" y1="121" x2="1299" y2="121" stroke="#e0e0e0"/>
+<line x1="1" y1="145" x2="1299" y2="145" stroke="#e0e0e0"/>
+<line x1="1" y1="169" x2="1299" y2="169" stroke="#e0e0e0"/>
+<line x1="1" y1="193" x2="1299" y2="193" stroke="#e0e0e0"/>
+<line x1="1" y1="217" x2="1299" y2="217" stroke="#e0e0e0"/>
+<line x1="1" y1="241" x2="1299" y2="241" stroke="#e0e0e0"/>
+<line x1="1" y1="265" x2="1299" y2="265" stroke="#e0e0e0"/>
+<line x1="1" y1="289" x2="1299" y2="289" stroke="#e0e0e0"/>
+<line x1="1" y1="313" x2="1299" y2="313" stroke="#e0e0e0"/>
+<line x1="1" y1="337" x2="1299" y2="337" stroke="#e0e0e0"/>
+<line x1="1" y1="361" x2="1299" y2="361" stroke="#e0e0e0"/>
+<line x1="1" y1="385" x2="1299" y2="385" stroke="#e0e0e0"/>
+<line x1="1" y1="409" x2="1299" y2="409" stroke="#e0e0e0"/>
+<line x1="1" y1="433" x2="1299" y2="433" stroke="#e0e0e0"/>
+<line x1="1" y1="1" x2="1299" y2="1" stroke="#e0e0e0"/>
+<line x1="279" y1="25" x2="1299" y2="25" stroke="#e0e0e0"/>
+<line x1="1" y1="1" x2="1" y2="433" stroke="#e0e0e0"/>
+<line x1="119" y1="1" x2="119" y2="49" stroke="#e0e0e0"/>
+<line x1="119" y1="73" x2="119" y2="337" stroke="#e0e0e0"/>
+<line x1="119" y1="361" x2="119" y2="433" stroke="#e0e0e0"/>
+<line x1="279" y1="1" x2="279" y2="49" stroke="#e0e0e0"/>
+<line x1="279" y1="73" x2="279" y2="337" stroke="#e0e0e0"/>
+<line x1="279" y1="361" x2="279" y2="433" stroke="#e0e0e0"/>
+<line x1="347" y1="25" x2="347" y2="49" stroke="#e0e0e0"/>
+<line x1="347" y1="73" x2="347" y2="337" stroke="#e0e0e0"/>
+<line x1="347" y1="361" x2="347" y2="433" stroke="#e0e0e0"/>
+<line x1="415" y1="25" x2="415" y2="49" stroke="#e0e0e0"/>
+<line x1="415" y1="73" x2="415" y2="337" stroke="#e0e0e0"/>
+<line x1="415" y1="361" x2="415" y2="433" stroke="#e0e0e0"/>
+<line x1="483" y1="1" x2="483" y2="49" stroke="#e0e0e0"/>
+<line x1="483" y1="73" x2="483" y2="337" stroke="#e0e0e0"/>
+<line x1="483" y1="361" x2="483" y2="433" stroke="#e0e0e0"/>
+<line x1="551" y1="25" x2="551" y2="49" stroke="#e0e0e0"/>
+<line x1="551" y1="73" x2="551" y2="337" stroke="#e0e0e0"/>
+<line x1="551" y1="361" x2="551" y2="433" stroke="#e0e0e0"/>
+<line x1="619" y1="25" x2="619" y2="49" stroke="#e0e0e0"/>
+<line x1="619" y1="73" x2="619" y2="337" stroke="#e0e0e0"/>
+<line x1="619" y1="361" x2="619" y2="433" stroke="#e0e0e0"/>
+<line x1="687" y1="1" x2="687" y2="49" stroke="#e0e0e0"/>
+<line x1="687" y1="73" x2="687" y2="337" stroke="#e0e0e0"/>
+<line x1="687" y1="361" x2="687" y2="433" stroke="#e0e0e0"/>
+<line x1="755" y1="25" x2="755" y2="49" stroke="#e0e0e0"/>
+<line x1="755" y1="73" x2="755" y2="337" stroke="#e0e0e0"/>
+<line x1="755" y1="361" x2="755" y2="433" stroke="#e0e0e0"/>
+<line x1="823" y1="25" x2="823" y2="49" stroke="#e0e0e0"/>
+<line x1="823" y1="73" x2="823" y2="337" stroke="#e0e0e0"/>
+<line x1="823" y1="361" x2="823" y2="433" stroke="#e0e0e0"/>
+<line x1="891" y1="1" x2="891" y2="49" stroke="#e0e0e0"/>
+<line x1="891" y1="73" x2="891" y2="337" stroke="#e0e0e0"/>
+<line x1="891" y1="361" x2="891" y2="433" stroke="#e0e0e0"/>
+<line x1="959" y1="25" x2="959" y2="49" stroke="#e0e0e0"/>
+<line x1="959" y1="73" x2="959" y2="337" stroke="#e0e0e0"/>
+<line x1="959" y1="361" x2="959" y2="433" stroke="#e0e0e0"/>
+<line x1="1027" y1="25" x2="1027" y2="49" stroke="#e0e0e0"/>
+<line x1="1027" y1="73" x2="1027" y2="337" stroke="#e0e0e0"/>
+<line x1="1027" y1="361" x2="1027" y2="433" stroke="#e0e0e0"/>
+<line x1="1095" y1="1" x2="1095" y2="49" stroke="#e0e0e0"/>
+<line x1="1095" y1="73" x2="1095" y2="337" stroke="#e0e0e0"/>
+<line x1="1095" y1="361" x2="1095" y2="433" stroke="#e0e0e0"/>
+<line x1="1163" y1="25" x2="1163" y2="49" stroke="#e0e0e0"/>
+<line x1="1163" y1="73" x2="1163" y2="337" stroke="#e0e0e0"/>
+<line x1="1163" y1="361" x2="1163" y2="433" stroke="#e0e0e0"/>
+<line x1="1231" y1="25" x2="1231" y2="49" stroke="#e0e0e0"/>
+<line x1="1231" y1="73" x2="1231" y2="337" stroke="#e0e0e0"/>
+<line x1="1231" y1="361" x2="1231" y2="433" stroke="#e0e0e0"/>
+<line x1="1299" y1="1" x2="1299" y2="433" stroke="#e0e0e0"/>
+</svg>

@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1164 350" width="1164" height="350" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1164" height="350" fill="#ffffff"/>
+<text x="54" y="258.0" text-anchor="end" font-size="11">0%</text>
+<text x="54" y="214.0" text-anchor="end" font-size="11">20%</text>
+<text x="54" y="170.0" text-anchor="end" font-size="11">40%</text>
+<text x="54" y="126.0" text-anchor="end" font-size="11">60%</text>
+<text x="54" y="82.0" text-anchor="end" font-size="11">80%</text>
+<text x="54" y="38.0" text-anchor="end" font-size="11">100%</text>
+<text transform="translate(16,144.0) rotate(-90)" text-anchor="middle" font-size="13">Q20 accuracy (exact match)</text>
+<text x="162.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude</text>
+<line x1="62" y1="254.0" x2="262" y2="254.0" stroke="#eeeeee"/>
+<line x1="62" y1="210.0" x2="262" y2="210.0" stroke="#eeeeee"/>
+<line x1="62" y1="166.0" x2="262" y2="166.0" stroke="#eeeeee"/>
+<line x1="62" y1="122.0" x2="262" y2="122.0" stroke="#eeeeee"/>
+<line x1="62" y1="78.0" x2="262" y2="78.0" stroke="#eeeeee"/>
+<line x1="62" y1="34.0" x2="262" y2="34.0" stroke="#eeeeee"/>
+<line x1="62" y1="254" x2="262" y2="254" stroke="#444444"/>
+<path d="M82.0,78.0 L122.0,180.7 L162.0,191.1 L202.0,243.0 L242.0,226.9" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="82.0" cy="78.0" r="3" fill="#1f77b4"><title>Claude Q20 Naive 0: 80.0%</title></circle>
+<circle cx="122.0" cy="180.7" r="3" fill="#1f77b4"><title>Claude Q20 Naive 1: 33.3%</title></circle>
+<circle cx="162.0" cy="191.1" r="3" fill="#1f77b4"><title>Claude Q20 Naive 2: 28.6%</title></circle>
+<circle cx="202.0" cy="243.0" r="3" fill="#1f77b4"><title>Claude Q20 Naive 3–4: 5.0%</title></circle>
+<circle cx="242.0" cy="226.9" r="3" fill="#1f77b4"><title>Claude Q20 Naive 5+: 12.3%</title></circle>
+<path d="M82.0,78.0 L122.0,147.7 L162.0,194.3 L202.0,242.6 L242.0,254.0" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="82.0" cy="78.0" r="3" fill="#ff7f0e"><title>Claude Q20 Guided 0: 80.0%</title></circle>
+<circle cx="122.0" cy="147.7" r="3" fill="#ff7f0e"><title>Claude Q20 Guided 1: 48.3%</title></circle>
+<circle cx="162.0" cy="194.3" r="3" fill="#ff7f0e"><title>Claude Q20 Guided 2: 27.1%</title></circle>
+<circle cx="202.0" cy="242.6" r="3" fill="#ff7f0e"><title>Claude Q20 Guided 3–4: 5.2%</title></circle>
+<circle cx="242.0" cy="254.0" r="3" fill="#ff7f0e"><title>Claude Q20 Guided 5+: 0.0%</title></circle>
+<text x="82.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="82.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="122.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="122.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="162.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="162.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="202.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="202.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="242.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="242.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="384.0" y="20" text-anchor="middle" font-size="13" font-weight="600">GPT</text>
+<line x1="284" y1="254.0" x2="484" y2="254.0" stroke="#eeeeee"/>
+<line x1="284" y1="210.0" x2="484" y2="210.0" stroke="#eeeeee"/>
+<line x1="284" y1="166.0" x2="484" y2="166.0" stroke="#eeeeee"/>
+<line x1="284" y1="122.0" x2="484" y2="122.0" stroke="#eeeeee"/>
+<line x1="284" y1="78.0" x2="484" y2="78.0" stroke="#eeeeee"/>
+<line x1="284" y1="34.0" x2="484" y2="34.0" stroke="#eeeeee"/>
+<line x1="284" y1="254" x2="484" y2="254" stroke="#444444"/>
+<path d="M304.0,34.0 L344.0,74.3 L384.0,71.7 L424.0,152.2 L464.0,238.8" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="304.0" cy="34.0" r="3" fill="#1f77b4"><title>GPT Q20 Naive 0: 100.0%</title></circle>
+<circle cx="344.0" cy="74.3" r="3" fill="#1f77b4"><title>GPT Q20 Naive 1: 81.7%</title></circle>
+<circle cx="384.0" cy="71.7" r="3" fill="#1f77b4"><title>GPT Q20 Naive 2: 82.9%</title></circle>
+<circle cx="424.0" cy="152.2" r="3" fill="#1f77b4"><title>GPT Q20 Naive 3–4: 46.2%</title></circle>
+<circle cx="464.0" cy="238.8" r="3" fill="#1f77b4"><title>GPT Q20 Naive 5+: 6.9%</title></circle>
+<path d="M304.0,38.4 L344.0,85.3 L384.0,100.0 L424.0,204.5 L464.0,213.4" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="304.0" cy="38.4" r="3" fill="#ff7f0e"><title>GPT Q20 Guided 0: 98.0%</title></circle>
+<circle cx="344.0" cy="85.3" r="3" fill="#ff7f0e"><title>GPT Q20 Guided 1: 76.7%</title></circle>
+<circle cx="384.0" cy="100.0" r="3" fill="#ff7f0e"><title>GPT Q20 Guided 2: 70.0%</title></circle>
+<circle cx="424.0" cy="204.5" r="3" fill="#ff7f0e"><title>GPT Q20 Guided 3–4: 22.5%</title></circle>
+<circle cx="464.0" cy="213.4" r="3" fill="#ff7f0e"><title>GPT Q20 Guided 5+: 18.5%</title></circle>
+<text x="304.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="304.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="344.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="344.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="384.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="384.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="424.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="424.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="464.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="464.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="606.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini 2.5</text>
+<line x1="506" y1="254.0" x2="706" y2="254.0" stroke="#eeeeee"/>
+<line x1="506" y1="210.0" x2="706" y2="210.0" stroke="#eeeeee"/>
+<line x1="506" y1="166.0" x2="706" y2="166.0" stroke="#eeeeee"/>
+<line x1="506" y1="122.0" x2="706" y2="122.0" stroke="#eeeeee"/>
+<line x1="506" y1="78.0" x2="706" y2="78.0" stroke="#eeeeee"/>
+<line x1="506" y1="34.0" x2="706" y2="34.0" stroke="#eeeeee"/>
+<line x1="506" y1="254" x2="706" y2="254" stroke="#444444"/>
+<path d="M526.0,201.2 L566.0,111.0 L606.0,87.4 L646.0,160.5 L686.0,150.8" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="526.0" cy="201.2" r="3" fill="#1f77b4"><title>Gemini 2.5 Q20 Naive 0: 24.0%</title></circle>
+<circle cx="566.0" cy="111.0" r="3" fill="#1f77b4"><title>Gemini 2.5 Q20 Naive 1: 65.0%</title></circle>
+<circle cx="606.0" cy="87.4" r="3" fill="#1f77b4"><title>Gemini 2.5 Q20 Naive 2: 75.7%</title></circle>
+<circle cx="646.0" cy="160.5" r="3" fill="#1f77b4"><title>Gemini 2.5 Q20 Naive 3–4: 42.5%</title></circle>
+<circle cx="686.0" cy="150.8" r="3" fill="#1f77b4"><title>Gemini 2.5 Q20 Naive 5+: 46.9%</title></circle>
+<path d="M526.0,201.2 L566.0,114.7 L606.0,150.3 L646.0,177.0 L686.0,181.2" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="526.0" cy="201.2" r="3" fill="#ff7f0e"><title>Gemini 2.5 Q20 Guided 0: 24.0%</title></circle>
+<circle cx="566.0" cy="114.7" r="3" fill="#ff7f0e"><title>Gemini 2.5 Q20 Guided 1: 63.3%</title></circle>
+<circle cx="606.0" cy="150.3" r="3" fill="#ff7f0e"><title>Gemini 2.5 Q20 Guided 2: 47.1%</title></circle>
+<circle cx="646.0" cy="177.0" r="3" fill="#ff7f0e"><title>Gemini 2.5 Q20 Guided 3–4: 35.0%</title></circle>
+<circle cx="686.0" cy="181.2" r="3" fill="#ff7f0e"><title>Gemini 2.5 Q20 Guided 5+: 33.1%</title></circle>
+<text x="526.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="526.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="566.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="566.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="606.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="606.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="646.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="646.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="686.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="686.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="828.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini 3.1</text>
+<line x1="728" y1="254.0" x2="928" y2="254.0" stroke="#eeeeee"/>
+<line x1="728" y1="210.0" x2="928" y2="210.0" stroke="#eeeeee"/>
+<line x1="728" y1="166.0" x2="928" y2="166.0" stroke="#eeeeee"/>
+<line x1="728" y1="122.0" x2="928" y2="122.0" stroke="#eeeeee"/>
+<line x1="728" y1="78.0" x2="928" y2="78.0" stroke="#eeeeee"/>
+<line x1="728" y1="34.0" x2="928" y2="34.0" stroke="#eeeeee"/>
+<line x1="728" y1="254" x2="928" y2="254" stroke="#444444"/>
+<path d="M748.0,122.0 L788.0,78.0 L828.0,40.3 L868.0,61.5 L908.0,138.9" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="748.0" cy="122.0" r="3" fill="#1f77b4"><title>Gemini 3.1 Q20 Naive 0: 60.0%</title></circle>
+<circle cx="788.0" cy="78.0" r="3" fill="#1f77b4"><title>Gemini 3.1 Q20 Naive 1: 80.0%</title></circle>
+<circle cx="828.0" cy="40.3" r="3" fill="#1f77b4"><title>Gemini 3.1 Q20 Naive 2: 97.1%</title></circle>
+<circle cx="868.0" cy="61.5" r="3" fill="#1f77b4"><title>Gemini 3.1 Q20 Naive 3–4: 87.5%</title></circle>
+<circle cx="908.0" cy="138.9" r="3" fill="#1f77b4"><title>Gemini 3.1 Q20 Naive 5+: 52.3%</title></circle>
+<path d="M748.0,104.4 L788.0,92.7 L828.0,34.0 L868.0,61.5 L908.0,111.8" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="748.0" cy="104.4" r="3" fill="#ff7f0e"><title>Gemini 3.1 Q20 Guided 0: 68.0%</title></circle>
+<circle cx="788.0" cy="92.7" r="3" fill="#ff7f0e"><title>Gemini 3.1 Q20 Guided 1: 73.3%</title></circle>
+<circle cx="828.0" cy="34.0" r="3" fill="#ff7f0e"><title>Gemini 3.1 Q20 Guided 2: 100.0%</title></circle>
+<circle cx="868.0" cy="61.5" r="3" fill="#ff7f0e"><title>Gemini 3.1 Q20 Guided 3–4: 87.5%</title></circle>
+<circle cx="908.0" cy="111.8" r="3" fill="#ff7f0e"><title>Gemini 3.1 Q20 Guided 5+: 64.6%</title></circle>
+<text x="748.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="748.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="788.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="788.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="828.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="828.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="868.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="868.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="908.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="908.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="1050.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude (thinking)</text>
+<line x1="950" y1="254.0" x2="1150" y2="254.0" stroke="#eeeeee"/>
+<line x1="950" y1="210.0" x2="1150" y2="210.0" stroke="#eeeeee"/>
+<line x1="950" y1="166.0" x2="1150" y2="166.0" stroke="#eeeeee"/>
+<line x1="950" y1="122.0" x2="1150" y2="122.0" stroke="#eeeeee"/>
+<line x1="950" y1="78.0" x2="1150" y2="78.0" stroke="#eeeeee"/>
+<line x1="950" y1="34.0" x2="1150" y2="34.0" stroke="#eeeeee"/>
+<line x1="950" y1="254" x2="1150" y2="254" stroke="#444444"/>
+<path d="M970.0,86.8 L1010.0,144.0 L1050.0,140.9 L1090.0,193.5 L1130.0,232.0" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="970.0" cy="86.8" r="3" fill="#1f77b4"><title>Claude (thinking) Q20 Naive 0: 76.0%</title></circle>
+<circle cx="1010.0" cy="144.0" r="3" fill="#1f77b4"><title>Claude (thinking) Q20 Naive 1: 50.0%</title></circle>
+<circle cx="1050.0" cy="140.9" r="3" fill="#1f77b4"><title>Claude (thinking) Q20 Naive 2: 51.4%</title></circle>
+<circle cx="1090.0" cy="193.5" r="3" fill="#1f77b4"><title>Claude (thinking) Q20 Naive 3–4: 27.5%</title></circle>
+<circle cx="1130.0" cy="232.0" r="3" fill="#1f77b4"><title>Claude (thinking) Q20 Naive 5+: 10.0%</title></circle>
+<path d="M970.0,69.2 L1010.0,111.0 L1050.0,106.3 L1090.0,196.2 L1130.0,223.5" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="970.0" cy="69.2" r="3" fill="#ff7f0e"><title>Claude (thinking) Q20 Guided 0: 84.0%</title></circle>
+<circle cx="1010.0" cy="111.0" r="3" fill="#ff7f0e"><title>Claude (thinking) Q20 Guided 1: 65.0%</title></circle>
+<circle cx="1050.0" cy="106.3" r="3" fill="#ff7f0e"><title>Claude (thinking) Q20 Guided 2: 67.1%</title></circle>
+<circle cx="1090.0" cy="196.2" r="3" fill="#ff7f0e"><title>Claude (thinking) Q20 Guided 3–4: 26.2%</title></circle>
+<circle cx="1130.0" cy="223.5" r="3" fill="#ff7f0e"><title>Claude (thinking) Q20 Guided 5+: 13.8%</title></circle>
+<text x="970.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="970.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="1010.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="1010.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="1050.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="1050.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="1090.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="1090.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="1130.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="1130.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="54" y="281" text-anchor="end" font-size="8.5" fill="#888888">pages</text>
+<text x="606.0" y="302" text-anchor="middle" font-size="13">Brackets on the page</text>
+<line x1="516.0" y1="326" x2="534.0" y2="326" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="525.0" cy="326.0" r="3" fill="#1f77b4"></circle>
+<text x="540.0" y="330" font-size="12">Naive</text>
+<line x1="616.0" y1="326" x2="634.0" y2="326" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="625.0" cy="326.0" r="3" fill="#ff7f0e"></circle>
+<text x="640.0" y="330" font-size="12">Guided</text>
+</svg>

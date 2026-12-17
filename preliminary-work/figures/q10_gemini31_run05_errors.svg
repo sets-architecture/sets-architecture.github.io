@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 606 719" width="606" height="719" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" fill="#222222">
+<rect width="606" height="719" fill="#ffffff"/>
+<text x="10.6" y="20" font-size="14" font-weight="600">Gemini 3.1 · Q10 · Run 5</text>
+<rect x="1" y="30" width="604" height="28" fill="#f5f5f5"/>
+<text x="10.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Page</text>
+<text x="74.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Ground truth</text>
+<text x="254.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Naive</text>
+<text x="434.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Guided</text>
+<text x="74.6" y="73.6" text-anchor="start" font-size="13.6">tre fratelli</text>
+<text x="254.6" y="73.6" text-anchor="start" font-size="13.6">tre fratelli</text>
+<text x="434.6" y="73.6" text-anchor="start" font-size="13.6" font-weight="700">tre figliuoli</text>
+<text x="74.6" y="95.6" text-anchor="start" font-size="13.6">—</text>
+<text x="254.6" y="95.6" text-anchor="start" font-size="13.6" font-weight="700">gio maltese</text>
+<text x="434.6" y="95.6" text-anchor="start" font-size="13.6"></text>
+<text x="74.6" y="117.6" text-anchor="start" font-size="13.6">due figliuole</text>
+<text x="254.6" y="117.6" text-anchor="start" font-size="13.6">due figle</text>
+<text x="434.6" y="117.6" text-anchor="start" font-size="13.6" font-weight="700">due figliuoli</text>
+<text x="74.6" y="139.6" text-anchor="start" font-size="13.6">un figliuolo</text>
+<text x="254.6" y="139.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="139.6" text-anchor="start" font-size="13.6">un fig.o</text>
+<text x="74.6" y="161.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="161.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="161.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="183.6" text-anchor="start" font-size="13.6">una cameriera</text>
+<text x="254.6" y="183.6" text-anchor="start" font-size="13.6" font-weight="700">una fantesca</text>
+<text x="434.6" y="183.6" text-anchor="start" font-size="13.6">una cameriera</text>
+<text x="74.6" y="205.6" text-anchor="start" font-size="13.6">sua moglie</text>
+<text x="254.6" y="205.6" text-anchor="start" font-size="13.6">sua moglie</text>
+<text x="434.6" y="205.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="227.6" text-anchor="start" font-size="13.6">dodeci domestici</text>
+<text x="254.6" y="227.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="227.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="249.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="249.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="434.6" y="249.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="271.6" text-anchor="start" font-size="13.6">otto domestici</text>
+<text x="254.6" y="271.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="271.6" text-anchor="start" font-size="13.6">otto domes.ti</text>
+<text x="74.6" y="293.6" text-anchor="start" font-size="13.6">due domestici</text>
+<text x="254.6" y="293.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="293.6" text-anchor="start" font-size="13.6">due domes.ti</text>
+<text x="74.6" y="315.6" text-anchor="start" font-size="13.6">tre domestici</text>
+<text x="254.6" y="315.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="315.6" text-anchor="start" font-size="13.6">tre domes.ti</text>
+<text x="74.6" y="337.6" text-anchor="start" font-size="13.6">sua moglie</text>
+<text x="254.6" y="337.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="337.6" text-anchor="start" font-size="13.6">sua moglie</text>
+<text x="74.6" y="359.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="359.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="359.6" text-anchor="start" font-size="13.6">un domes:o</text>
+<text x="74.6" y="381.6" text-anchor="start" font-size="13.6">tre domestici</text>
+<text x="254.6" y="381.6" text-anchor="start" font-size="13.6">tre domestici</text>
+<text x="434.6" y="381.6" text-anchor="start" font-size="13.6" font-weight="700">due domestici</text>
+<text x="74.6" y="403.6" text-anchor="start" font-size="13.6">un suo</text>
+<text x="254.6" y="403.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="403.6" text-anchor="start" font-size="13.6" font-weight="700">suo fi</text>
+<text x="74.6" y="425.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="425.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="425.6" text-anchor="start" font-size="13.6">un domes.to</text>
+<text x="74.6" y="447.6" text-anchor="start" font-size="13.6">un figliuolo</text>
+<text x="254.6" y="447.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="447.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="469.6" text-anchor="start" font-size="13.6">due compagni</text>
+<text x="254.6" y="469.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="469.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="491.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="491.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="491.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="513.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="513.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="513.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="535.6" text-anchor="start" font-size="13.6">quattro domestici</text>
+<text x="254.6" y="535.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="535.6" text-anchor="start" font-size="13.6">quattro domestici</text>
+<text x="74.6" y="557.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="557.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="434.6" y="557.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="579.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="579.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="434.6" y="579.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="601.6" text-anchor="start" font-size="13.6">il suo</text>
+<text x="254.6" y="601.6" text-anchor="start" font-size="13.6" font-weight="700">suo paggio</text>
+<text x="434.6" y="601.6" text-anchor="start" font-size="13.6" font-weight="700">un suo</text>
+<text x="74.6" y="623.6" text-anchor="start" font-size="13.6">moglie ed</text>
+<text x="254.6" y="623.6" text-anchor="start" font-size="13.6">moglie ed</text>
+<text x="434.6" y="623.6" text-anchor="start" font-size="13.6" font-weight="700">—</text>
+<text x="74.6" y="645.6" text-anchor="start" font-size="13.6">un suo</text>
+<text x="254.6" y="645.6" text-anchor="start" font-size="13.6" font-weight="700">suo capellano</text>
+<text x="434.6" y="645.6" text-anchor="start" font-size="13.6">un suo</text>
+<text x="74.6" y="667.6" text-anchor="start" font-size="13.6">un capellano</text>
+<text x="254.6" y="667.6" text-anchor="start" font-size="13.6">un capellano</text>
+<text x="434.6" y="667.6" text-anchor="start" font-size="13.6" font-weight="700">un agellano</text>
+<text x="74.6" y="689.6" text-anchor="start" font-size="13.6">un figliuolo</text>
+<text x="254.6" y="689.6" text-anchor="start" font-size="13.6">un figliuolo</text>
+<text x="434.6" y="689.6" text-anchor="start" font-size="13.6" font-weight="700">un domestico</text>
+<text x="74.6" y="711.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="254.6" y="711.6" text-anchor="start" font-size="13.6">un domestico</text>
+<text x="434.6" y="711.6" text-anchor="start" font-size="13.6" font-weight="700">due domestici</text>
+<text x="10.6" y="84.6" text-anchor="start" font-size="13.6">p2</text>
+<text x="10.6" y="128.6" text-anchor="start" font-size="13.6">p4</text>
+<text x="10.6" y="161.6" text-anchor="start" font-size="13.6">p6</text>
+<text x="10.6" y="183.6" text-anchor="start" font-size="13.6">p8</text>
+<text x="10.6" y="227.6" text-anchor="start" font-size="13.6">p10</text>
+<text x="10.6" y="304.6" text-anchor="start" font-size="13.6">p11</text>
+<text x="10.6" y="359.6" text-anchor="start" font-size="13.6">p12</text>
+<text x="10.6" y="381.6" text-anchor="start" font-size="13.6">p13</text>
+<text x="10.6" y="403.6" text-anchor="start" font-size="13.6">p17</text>
+<text x="10.6" y="425.6" text-anchor="start" font-size="13.6">p19</text>
+<text x="10.6" y="447.6" text-anchor="start" font-size="13.6">p23</text>
+<text x="10.6" y="480.6" text-anchor="start" font-size="13.6">p27</text>
+<text x="10.6" y="513.6" text-anchor="start" font-size="13.6">p32</text>
+<text x="10.6" y="557.6" text-anchor="start" font-size="13.6">p36</text>
+<text x="10.6" y="656.6" text-anchor="start" font-size="13.6">p37</text>
+<line x1="1" y1="30" x2="605" y2="30" stroke="#e0e0e0"/>
+<line x1="1" y1="58" x2="605" y2="58" stroke="#e0e0e0"/>
+<line x1="65" y1="80" x2="605" y2="80" stroke="#f0f0f0"/>
+<line x1="1" y1="102" x2="605" y2="102" stroke="#e0e0e0"/>
+<line x1="65" y1="124" x2="605" y2="124" stroke="#f0f0f0"/>
+<line x1="1" y1="146" x2="605" y2="146" stroke="#e0e0e0"/>
+<line x1="1" y1="168" x2="605" y2="168" stroke="#e0e0e0"/>
+<line x1="1" y1="190" x2="605" y2="190" stroke="#e0e0e0"/>
+<line x1="65" y1="212" x2="605" y2="212" stroke="#f0f0f0"/>
+<line x1="65" y1="234" x2="605" y2="234" stroke="#f0f0f0"/>
+<line x1="1" y1="256" x2="605" y2="256" stroke="#e0e0e0"/>
+<line x1="65" y1="278" x2="605" y2="278" stroke="#f0f0f0"/>
+<line x1="65" y1="300" x2="605" y2="300" stroke="#f0f0f0"/>
+<line x1="65" y1="322" x2="605" y2="322" stroke="#f0f0f0"/>
+<line x1="1" y1="344" x2="605" y2="344" stroke="#e0e0e0"/>
+<line x1="1" y1="366" x2="605" y2="366" stroke="#e0e0e0"/>
+<line x1="1" y1="388" x2="605" y2="388" stroke="#e0e0e0"/>
+<line x1="1" y1="410" x2="605" y2="410" stroke="#e0e0e0"/>
+<line x1="1" y1="432" x2="605" y2="432" stroke="#e0e0e0"/>
+<line x1="1" y1="454" x2="605" y2="454" stroke="#e0e0e0"/>
+<line x1="65" y1="476" x2="605" y2="476" stroke="#f0f0f0"/>
+<line x1="1" y1="498" x2="605" y2="498" stroke="#e0e0e0"/>
+<line x1="1" y1="520" x2="605" y2="520" stroke="#e0e0e0"/>
+<line x1="65" y1="542" x2="605" y2="542" stroke="#f0f0f0"/>
+<line x1="65" y1="564" x2="605" y2="564" stroke="#f0f0f0"/>
+<line x1="1" y1="586" x2="605" y2="586" stroke="#e0e0e0"/>
+<line x1="65" y1="608" x2="605" y2="608" stroke="#f0f0f0"/>
+<line x1="65" y1="630" x2="605" y2="630" stroke="#f0f0f0"/>
+<line x1="65" y1="652" x2="605" y2="652" stroke="#f0f0f0"/>
+<line x1="65" y1="674" x2="605" y2="674" stroke="#f0f0f0"/>
+<line x1="65" y1="696" x2="605" y2="696" stroke="#f0f0f0"/>
+<line x1="1" y1="718" x2="605" y2="718" stroke="#e0e0e0"/>
+<line x1="1" y1="30" x2="1" y2="718" stroke="#e0e0e0"/>
+<line x1="65" y1="30" x2="65" y2="718" stroke="#e0e0e0"/>
+<line x1="245" y1="30" x2="245" y2="718" stroke="#e0e0e0"/>
+<line x1="425" y1="30" x2="425" y2="718" stroke="#e0e0e0"/>
+<line x1="605" y1="30" x2="605" y2="718" stroke="#e0e0e0"/>
+</svg>

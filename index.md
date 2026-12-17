@@ -51,11 +51,11 @@ body_class: landing
         <span class="affiliation">Cambridge University</span>
       </div>
       <div class="person">
-          <span class="mug"><img src="{{ '/assets/images/people/mauri-michele.jpg' | relative_url }}" alt=""></span>
-          <span class="name">Michele Mauri</span>
-          <span class="role">Co-investigator</span>
-          <span class="role">Design Lead</span>
-          <span class="affiliation">Politecnico di Milano, DensityDesign</span>
+        <span class="mug"><img src="{{ '/assets/images/people/mauri-michele.jpg' | relative_url }}" alt=""></span>
+        <span class="name">Michele Mauri</span>
+        <span class="role">Co-investigator</span>
+        <span class="role">Design Lead</span>
+        <span class="affiliation">Politecnico di Milano, DensityDesign</span>
       </div>
     </div>
     <div class="team">
@@ -73,10 +73,16 @@ body_class: landing
           <span class="affiliation">Politecnico di Milano, DensityDesign</span>
         </div>
         <div class="person">
-          <span class="mug"><img src="{{ '/assets/images/people/aversa-elena.png' | relative_url }}" alt=""></span>
-          <span class="name">Elena Aversa</span>
+          <span class="mug placeholder"><svg viewBox="0 0 45 45" aria-hidden="true"><circle cx="22.5" cy="17" r="8"/><path d="M6 45c0-10 7.4-16 16.5-16S39 35 39 45z"/></svg></span>
+          <span class="name">Benedetta Riccio</span>
           <span class="role">Design</span>
           <span class="affiliation">Politecnico di Milano, DensityDesign</span>
+        </div>
+        <div class="person">
+          <span class="mug"><img src="{{ '/assets/images/people/anuradha-isuri.jpg' | relative_url }}" alt=""></span>
+          <span class="name">Isuri Anuradha</span>
+          <span class="role">Postdoctoral Researcher</span>
+          <span class="affiliation">Cambridge University</span>
         </div>
       </div>
     </div>
@@ -105,6 +111,15 @@ body_class: landing
         <span class="mug"><img src="{{ '/assets/images/people/romano-allen.jpg' | relative_url }}" alt=""></span>
         <span class="name">Allen Romano</span>
         <span class="affiliation">Independent</span>
+      </div>
+    </div>
+    <div class="former">
+      <h3>Former team members</h3>
+      <div class="person">
+        <span class="mug"><img src="{{ '/assets/images/people/aversa-elena.png' | relative_url }}" alt=""></span>
+        <span class="name">Elena Aversa</span>
+        <span class="role">Design</span>
+        <span class="affiliation">Politecnico di Milano, DensityDesign</span>
       </div>
     </div>
   </div>

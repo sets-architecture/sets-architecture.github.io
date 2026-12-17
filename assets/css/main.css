@@ -273,7 +273,8 @@ footer .footer-updated {
 .people .investigators,
 .people .consultants,
 .people .team,
-.people .project-leads {
+.people .project-leads,
+.people .former {
   clear: both;
   overflow: hidden;
 }
@@ -305,6 +306,14 @@ footer .footer-updated {
     width: 22.5%;
     float: left;
   }
+  .people .former {
+    clear: none;
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+    width: 30%;
+    float: left;
+  }
   .people .team .columns {
     display: grid;
     grid-template-columns: repeat(1, 255px);
@@ -321,6 +330,7 @@ footer .footer-updated {
 .people .consultants h3,
 .people .team h3,
 .people .project-leads h3,
+.people .former h3,
 .funding h3 {
   font-family: var(--font-sans);
   font-style: normal;
@@ -338,7 +348,8 @@ footer .footer-updated {
   .people .investigators h3,
   .people .consultants h3,
   .people .team h3,
-  .people .project-leads h3 {
+  .people .project-leads h3,
+  .people .former h3 {
     margin-top: 26px;
   }
 }
@@ -369,6 +380,13 @@ footer .footer-updated {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+.person .mug.placeholder svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  fill: var(--muted);
+  opacity: .45;
 }
 .person .name {
   margin-top: 6px;
