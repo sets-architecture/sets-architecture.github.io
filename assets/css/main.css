@@ -321,6 +321,7 @@ footer .footer-updated {
 .people .consultants h3,
 .people .team h3,
 .people .project-leads h3,
+.people .former h3,
 .funding h3 {
   font-family: var(--font-sans);
   font-style: normal;
@@ -338,7 +339,8 @@ footer .footer-updated {
   .people .investigators h3,
   .people .consultants h3,
   .people .team h3,
-  .people .project-leads h3 {
+  .people .project-leads h3,
+  .people .former h3 {
     margin-top: 26px;
   }
 }

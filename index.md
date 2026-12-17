@@ -112,12 +112,14 @@ body_class: landing
 
 <section id="former-team" class="people" aria-labelledby="former-team-title">
   <div class="wrap">
-    <h2 id="former-team-title">Former team members</h2>
-    <div class="person">
-      <span class="mug"><img src="{{ '/assets/images/people/aversa-elena.png' | relative_url }}" alt=""></span>
-      <span class="name">Elena Aversa</span>
-      <span class="role">Design</span>
-      <span class="affiliation">Politecnico di Milano, DensityDesign</span>
+    <div class="former">
+      <h3 id="former-team-title">Former team members</h3>
+      <div class="person">
+        <span class="mug"><img src="{{ '/assets/images/people/aversa-elena.png' | relative_url }}" alt=""></span>
+        <span class="name">Elena Aversa</span>
+        <span class="role">Design</span>
+        <span class="affiliation">Politecnico di Milano, DensityDesign</span>
+      </div>
     </div>
   </div>
 </section>
