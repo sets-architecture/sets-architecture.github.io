@@ -67,12 +67,6 @@ body_class: landing
           <span class="affiliation">Independent</span>
         </div>
         <div class="person">
-          <span class="mug"><img src="{{ '/assets/images/people/Colombo-Gabriele.png' | relative_url }}" alt=""></span>
-          <span class="name">Gabriele Colombo</span>
-          <span class="role">Design</span>
-          <span class="affiliation">Politecnico di Milano, DensityDesign</span>
-        </div>
-        <div class="person">
           <span class="mug placeholder"><svg viewBox="0 0 45 45" aria-hidden="true"><circle cx="22.5" cy="17" r="8"/><path d="M6 45c0-10 7.4-16 16.5-16S39 35 39 45z"/></svg></span>
           <span class="name">Benedetta Riccio</span>
           <span class="role">Design</span>
@@ -113,14 +107,17 @@ body_class: landing
         <span class="affiliation">Independent</span>
       </div>
     </div>
-    <div class="former">
-      <h3>Former team members</h3>
-      <div class="person">
-        <span class="mug"><img src="{{ '/assets/images/people/aversa-elena.png' | relative_url }}" alt=""></span>
-        <span class="name">Elena Aversa</span>
-        <span class="role">Design</span>
-        <span class="affiliation">Politecnico di Milano, DensityDesign</span>
-      </div>
+  </div>
+</section>
+
+<section id="former-team" class="people" aria-labelledby="former-team-title">
+  <div class="wrap">
+    <h2 id="former-team-title">Former team members</h2>
+    <div class="person">
+      <span class="mug"><img src="{{ '/assets/images/people/aversa-elena.png' | relative_url }}" alt=""></span>
+      <span class="name">Elena Aversa</span>
+      <span class="role">Design</span>
+      <span class="affiliation">Politecnico di Milano, DensityDesign</span>
     </div>
   </div>
 </section>
