@@ -107,13 +107,8 @@ body_class: landing
         <span class="affiliation">Independent</span>
       </div>
     </div>
-  </div>
-</section>
-
-<section id="former-team" class="people" aria-labelledby="former-team-title">
-  <div class="wrap">
     <div class="former">
-      <h3 id="former-team-title">Former team members</h3>
+      <h3>Former team members</h3>
       <div class="person">
         <span class="mug"><img src="{{ '/assets/images/people/aversa-elena.png' | relative_url }}" alt=""></span>
         <span class="name">Elena Aversa</span>

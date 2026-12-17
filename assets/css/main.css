@@ -273,7 +273,8 @@ footer .footer-updated {
 .people .investigators,
 .people .consultants,
 .people .team,
-.people .project-leads {
+.people .project-leads,
+.people .former {
   clear: both;
   overflow: hidden;
 }
@@ -304,6 +305,9 @@ footer .footer-updated {
     margin-left: 5%;
     width: 22.5%;
     float: left;
+  }
+  .people .former {
+    width: 22.5%;
   }
   .people .team .columns {
     display: grid;
