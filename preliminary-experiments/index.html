@@ -1,0 +1,196 @@
+---
+layout: default
+title: Preliminary Experiments — Question Answering and Data Extraction
+description: Two experiments on 18th-century Venetian archival records, rerun with five newer models.
+---
+
+<style>
+  .pe-page { max-width: 860px; margin: 0 auto; line-height: 1.5; }
+  .pe-page h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+  .pe-page h2.part { font-size: 1.25rem; margin: 3rem 0 0.25rem; padding: 0; border: none; color: #222; }
+  .pe-page h3 { font-size: 1.05rem; margin: 1.8rem 0 0.8rem; padding-bottom: 0.25rem; border-bottom: 1px solid #ddd; color: #333; }
+  .pe-page h3 .legend { font-size: 0.75rem; color: #888; font-weight: normal; margin-left: 0.6rem; }
+  .pe-page p.sub { font-size: 0.9rem; color: #555; margin: 0 0 0.4rem; }
+  .pe-page p.intro { font-size: 0.88rem; color: #555; margin: 0 0 1rem; }
+  .pe-page p.empty { font-size: 0.88rem; color: #888; font-style: italic; margin: 0; }
+  .pe-page ul.report-list { list-style: none; padding: 0; margin: 0; }
+  .pe-page ul.report-list li { padding: 0.55rem 0; border-bottom: 1px solid #eee; display: flex; align-items: baseline; gap: 0.8rem; }
+  .pe-page ul.report-list li:last-child { border-bottom: none; }
+  .pe-page .report-main { flex: 1; min-width: 0; }
+  .pe-page .report-title { font-size: 0.95rem; font-weight: 600; color: #222; }
+  .pe-page .report-title a { color: #1a5fa8; text-decoration: none; }
+  .pe-page .report-title a:hover { text-decoration: underline; }
+  .pe-page .desc { font-size: 0.82rem; color: #666; margin-top: 0.2rem; }
+  .pe-page .pair { display: flex; gap: 0.4rem; flex-shrink: 0; }
+  .pe-page .pill { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 0.78rem; text-decoration: none; border: 1px solid; font-weight: 500; }
+  .pe-page .pill.naive  { color: #1a5fa8; border-color: #c2d6ec; background: #f0f6fc; }
+  .pe-page .pill.naive:hover  { background: #1a5fa8; color: #fff; }
+  .pe-page .pill.guided { color: #1a7a1a; border-color: #c8e0c8; background: #f1f8f1; }
+  .pe-page .pill.guided:hover { background: #1a7a1a; color: #fff; }
+  .pe-page .pill.page  { color: #6a3aa0; border-color: #d6c7e6; background: #f4eef9; }
+  .pe-page .pill.page:hover { background: #6a3aa0; color: #fff; }
+  .breadcrumb { max-width: 860px; margin: 0 auto 1.5rem; font-size: 0.82rem; color: #888; }
+  .breadcrumb a { color: #1a5fa8; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { margin: 0 0.35rem; color: #bbb; }
+  .breadcrumb [aria-current="page"] { color: #555; }
+</style>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">SETS</a><span class="sep">&rsaquo;</span>
+  <span aria-current="page">Preliminary experiments</span>
+</nav>
+
+<div class="pe-page">
+
+<h1>Preliminary Experiments</h1>
+<p class="sub">Claude Opus 5.6 &middot; Claude Fable 5.2 &middot; Gemini 4 Carbon &middot; Gemini Helium &middot; GPT-6.3 Astra</p>
+<p class="intro">
+  The two experiments from our <a href="{{ '/preliminary-work/' | relative_url }}">preliminary work</a>,
+  run again on five newer models with the same prompts and the same scoring.
+  Each results page gives the date it was generated and the date its data was collected.
+</p>
+<ul class="report-list">
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/model_parameters.html' | relative_url }}">Model Parameters</a></div>
+      <div class="desc">The settings each model was run with and the reasons for them, for both parts. Explains why the Gemini models run at a lower thinking level in Part II.</div>
+    </div>
+  </li>
+</ul>
+
+<!-- ======================== PART I ======================== -->
+<h2 class="part" id="question-answering">Part I: Question Answering</h2>
+<p class="sub">39 archival document images &middot; 22 questions &middot; 5 models &middot; 2 conditions &middot; 10 runs each</p>
+<p class="intro">
+  <b>Naive</b>: the questions only. <b>Guided</b>: the same questions, preceded by
+  domain knowledge written by an expert.
+</p>
+
+<h3>Experiment Design <span class="legend">unchanged from the first experiments</span></h3>
+<ul class="report-list">
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-work/question-answering/22_questions.html' | relative_url }}">Questions</a></div>
+      <div class="desc">The 22 questions asked of each page image: categories, data types, and answer formats.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-work/question-answering/expert_guidance.html' | relative_url }}">Expert Guidance</a></div>
+      <div class="desc">The domain knowledge added to the prompt in the guided condition.</div>
+    </div>
+  </li>
+</ul>
+
+<h3>Results and Analyses</h3>
+<ul class="report-list">
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/summary.html' | relative_url }}">Summary</a></div>
+      <div class="desc">Overall, category and per-question accuracy for all 5 models, naive and guided side by side; run-to-run variation, illegibility claims, and the hardest and easiest pages. Includes how the questions are scored, model settings and collection dates.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/naive_vs_guided.html' | relative_url }}">Naive vs Guided Comparison</a></div>
+      <div class="desc">Per-question and per-category accuracy for each model in both conditions, with the differences and the largest gains and losses.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/count_error_comparison.html' | relative_url }}">Count Error: Naive vs Guided</a></div>
+      <div class="desc">Signed error from ground truth on each page for the 10 counting questions, naive and guided overlaid.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/count_errors_raw.html' | relative_url }}">Counting Errors per Run: Raw Responses</a></div>
+      <div class="desc">The answers behind the count error charts: every run&rsquo;s raw number (10 per model), naive and guided in separate tables. Raw responses, not accuracy.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/difficulty_comparison.html' | relative_url }}">Difficulty Analysis</a></div>
+      <div class="desc">Which questions are hardest and easiest across models, naive and guided side by side.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/bracket_errors_comparison.html' | relative_url }}">Bracket Errors</a></div>
+      <div class="desc">Q20 signed error per page for each model, naive (blue) and guided (green) overlaid. Can be filtered by condition and by number of brackets.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/q11_q12_consistency_comparison.html' | relative_url }}">Q11 / Q12 Internal Consistency</a></div>
+      <div class="desc">Does the count a model gives for Q11 match the number of values it lists in Q12? Raw counts per run, not accuracy.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/q1_q2_consistency_comparison.html' | relative_url }}">Q1 / Q2 Date Consistency</a></div>
+      <div class="desc">Does the answer to Q1 (is there a date?) agree with whether Q2 supplies a year? Every page, model and run, with the raw Q2 answer and its score.</div>
+    </div>
+  </li>
+</ul>
+
+<!-- ======================== PART II ======================== -->
+<h2 class="part" id="data-extraction">Part II: Data Extraction</h2>
+<p class="sub">3 archival document images &middot; 9 fields per traveler &middot; 5 models &middot; 3 conditions &middot; 10 runs each</p>
+<p class="intro">
+  Pages 28 (18 travelers), 36 (37 travelers, the densest) and 39 (10 travelers).
+  <b>N, naive</b>: the image only. <b>G, guided</b>: the image and expert guidance.
+  <b>T, transcription</b>: the image, the guidance and a transcription with introduced errors.
+</p>
+
+<h3>Experiment Design <span class="legend">unchanged from the first experiments</span></h3>
+<ul class="report-list">
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-work/data-extraction/expert_guidance.html' | relative_url }}">Expert Guidance</a></div>
+      <div class="desc">The domain knowledge added to the prompt in conditions G and T.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-work/data-extraction/transcription_with_errors.html' | relative_url }}">Transcriptions Used in Condition T</a></div>
+      <div class="desc">The three transcriptions the models received, and how they differ from the correct ones. That page calls the condition &ldquo;phase B&rdquo;.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-work/data-extraction/equivalences.html' | relative_url }}">Equivalences &amp; Ignore Rules</a></div>
+      <div class="desc">The equivalence, ignore and acceptable-alternative rules used in scoring.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-work/data-extraction/gt_all_pages.html' | relative_url }}">Ground Truth</a></div>
+      <div class="desc">The verified record for every traveler on the three pages, against which model output is scored.</div>
+    </div>
+  </li>
+</ul>
+
+<h3>Results and Analyses</h3>
+<ul class="report-list">
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/de_summary.html' | relative_url }}">Summary</a></div>
+      <div class="desc">F1, rows returned, name spelling errors and accuracy by field for each model in conditions N, G and T, with run-to-run variation. The Gemini models run at a lower thinking level than their default; see <a href="{{ '/preliminary-experiments/model_parameters.html' | relative_url }}">Model Parameters</a>.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title">Compare Interactive</div>
+      <div class="desc">The best run of each model and condition beside the ground truth, traveler by traveler and field by field. Choose which columns to show.</div>
+    </div>
+    <div class="pair">
+      <a class="pill page" href="{{ '/preliminary-experiments/compare_page_28.html' | relative_url }}">Page 28</a>
+      <a class="pill page" href="{{ '/preliminary-experiments/compare_page_36.html' | relative_url }}">Page 36</a>
+      <a class="pill page" href="{{ '/preliminary-experiments/compare_page_39.html' | relative_url }}">Page 39</a>
+    </div>
+  </li>
+</ul>
+
+</div>

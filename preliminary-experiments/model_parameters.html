@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model parameters: what each model is sent, and why</title>
+<style>body { font-family: system-ui, -apple-system, sans-serif; max-width: 1200px; margin: 2rem auto; padding: 0 1rem; color: #222; line-height: 1.55; }
+h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
+h2 { font-size: 1.1rem; margin-top: 2rem; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+h3 { font-size: 1.0rem; margin-top: 1.5rem; }
+table { border-collapse: collapse; font-size: 0.85rem; margin: 0.8rem 0 1.5rem; }
+th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f4f4f4; padding: 1px 4px; border-radius: 3px; font-size: 0.85em; }
+a { color: #1858a7; }
+.back { font-size: 0.82rem; margin-bottom: 1.5rem; }
+.dates { font-size: 0.8rem; color: #666; margin: 0.25rem 0 1.25rem; line-height: 1.45; }</style>
+</head>
+<body>
+<p class="back"><a href="/preliminary-experiments/">&larr; Preliminary Experiments</a></p>
+<h1>Model parameters: what each model is sent, and why</h1>
+<p class="dates">Page generated: 2026-12-29<br>Source updated: 2026-12-29</p>
+<p>Applies to every call in both experiments: question answering (guided and naive) and
+data extraction (phases N naive, G guided, T + transcription). Vendor documentation was read on 2026-12-28, and the
+behaviour marked <em>verified</em> was observed from the APIs that day.</p>
+<h2 id="the-rule-applied-to-every-model">The rule applied to every model</h2>
+<ol>
+<li><strong>One sampling setting, the vendor default.</strong> The original experiments ran at
+   temperature 0. None of these five models allows that (details per model
+   below). Temperature is therefore not sent to any model. Checkpoints carry the
+   label <code>single</code> instead of <code>t0</code>.</li>
+<li><strong>Reasoning depth at the vendor's default level, written out explicitly.</strong> All
+   five models reason before answering, and none can be switched to plain
+   generation. Each vendor advises starting from its default level. We use that
+   default and write it into every request, so a later change of default on the
+   vendor's side cannot silently change a run.
+   <em>Exception:</em> the Gemini models in Part 2 (data extraction) run at a lower level;
+   see "Alternative conditions for Gemini" below. The table shows the default levels.
+   <em>Caveat:</em> the defaults are not the same depth. Two models default to <code>high</code>
+   (Fable 5.2, Helium) and three to <code>medium</code>. The level names are not comparable
+   across vendors either, so matching the names would not make the depth equal.</li>
+<li><strong>An output cap with room for reasoning.</strong> For all three vendors, reasoning
+   tokens count against the output cap. A response that hits the cap is recorded
+   as an error with its raw text. It is never scored.</li>
+<li><strong>Everything else is identical across models and conditions:</strong><ul>
+<li>the frozen prompt text;</li>
+<li>the same image per page in both experiments, rotated
+ upright from its EXIF tag and re-encoded, so the bytes sent are identical;</li>
+<li>the original per-provider message layout;</li>
+<li>JSON mode where the provider has one;</li>
+<li>one parsing rule: Claude's code fence is stripped, otherwise the output must
+ be strict JSON;</li>
+<li>the same retry policy.</li>
+</ul>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Claude Opus 5.6</th>
+<th>Claude Fable 5.2</th>
+<th>Gemini 4 Carbon</th>
+<th>Gemini Helium</th>
+<th>GPT-6.3 Astra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>API model ID</td>
+<td><code>claude-opus-5-6</code></td>
+<td><code>claude-fable-5-2</code></td>
+<td><code>gemini-4-carbon</code></td>
+<td><code>gemini-helium</code></td>
+<td><code>gpt-6.3-astra</code></td>
+</tr>
+<tr>
+<td>Released</td>
+<td>2026-12-21</td>
+<td>2026-11-09</td>
+<td>Nov 2026</td>
+<td>2026-12-18</td>
+<td>2026-12-11</td>
+</tr>
+<tr>
+<td>Reasoning control</td>
+<td>effort <code>medium</code></td>
+<td>effort <code>high</code></td>
+<td>thinking level <code>medium</code></td>
+<td>thinking level <code>high</code></td>
+<td>reasoning effort <code>medium</code></td>
+</tr>
+<tr>
+<td>Output cap</td>
+<td>64,000</td>
+<td>64,000</td>
+<td>32,768</td>
+<td>65,536</td>
+<td>64,000</td>
+</tr>
+<tr>
+<td>Temperature</td>
+<td>not sent (400 if sent)</td>
+<td>not sent (400 if sent)</td>
+<td>not sent (accepted, ignored)</td>
+<td>not sent (accepted, ignored)</td>
+<td>not sent (400 if sent)</td>
+</tr>
+<tr>
+<td>JSON</td>
+<td>prompt only</td>
+<td>prompt only</td>
+<td><code>application/json</code></td>
+<td><code>application/json</code></td>
+<td><code>json_object</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="claude-opus-56-anthropic-opus56">Claude Opus 5.6 (Anthropic) — <code>opus56</code></h2>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>model</code></td>
+<td><code>claude-opus-5-6</code></td>
+<td>Fixed ID, with no dated snapshot and no alias.</td>
+</tr>
+<tr>
+<td><code>output_config.effort</code></td>
+<td><code>medium</code></td>
+<td>Anthropic: "Start with <code>medium</code>, the default."</td>
+</tr>
+<tr>
+<td><code>thinking</code></td>
+<td>not sent (adaptive)</td>
+<td>Adaptive thinking is the only mode. <code>"disabled"</code> and fixed <code>budget_tokens</code> both return 400. The original <code>claude_thinking</code> variant used a 10,000-token budget, which is no longer accepted.</td>
+</tr>
+<tr>
+<td><code>max_tokens</code></td>
+<td>64,000</td>
+<td>Anthropic suggests 64,000 as a starting cap, and thinking plus answer share it. Requests are <strong>streamed</strong>, because the Python SDK refuses non-streaming requests above 21,333.</td>
+</tr>
+<tr>
+<td><code>temperature</code>, <code>top_p</code>, <code>top_k</code></td>
+<td>not sent</td>
+<td>Anthropic: "Omit temperature, top_p, and top_k." The current SDK no longer has the argument.</td>
+</tr>
+<tr>
+<td>Message layout</td>
+<td>image, then prompt, one user turn</td>
+<td>Same as the original Claude calls. No system prompt and no prefill (prefill is rejected on current models).</td>
+</tr>
+<tr>
+<td>JSON</td>
+<td>prompt instruction only; one code fence stripped</td>
+<td>Same as the original. We do not use Anthropic's schema-enforced structured outputs, because the other models get JSON mode only, not a schema.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verified 2026-12-28:</strong></p>
+<ul>
+<li><code>temperature=0</code> → HTTP 400, "temperature: Extra inputs are not permitted".</li>
+<li>Pre-flight, QA guided, page 28: 22/22 answers in 15.7 s, <code>stop_reason=end_turn</code>, 10,081 input and 1,725 output tokens (thinking included).</li>
+</ul>
+<p><strong>Notes:</strong></p>
+<ul>
+<li>Thinking text is not returned by default. Its tokens are counted in <code>output</code>.</li>
+<li>A <code>stop_reason</code> of <code>refusal</code> is recorded as an error.</li>
+<li>Anthropic requires 30-day data retention for this model; the account accepted it.</li>
+</ul>
+<h2 id="claude-fable-52-anthropic-fable52">Claude Fable 5.2 (Anthropic) — <code>fable52</code></h2>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>model</code></td>
+<td><code>claude-fable-5-2</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>output_config.effort</code></td>
+<td><code>high</code></td>
+<td>Fable's default is <code>high</code>. Anthropic: "Start with <code>high</code>. Most of the gain in capability is already present at <code>high</code>."</td>
+</tr>
+<tr>
+<td><code>thinking</code></td>
+<td>not sent (adaptive)</td>
+<td>"Adaptive thinking is always on and can't be turned off."</td>
+</tr>
+<tr>
+<td><code>max_tokens</code></td>
+<td>64,000, streamed</td>
+<td>Anthropic gives no number for Fable; it advises "a large <code>max_tokens</code>" at <code>high</code> and above. The same cap as Opus keeps the two Claude models alike.</td>
+</tr>
+<tr>
+<td><code>temperature</code>, <code>top_p</code>, <code>top_k</code></td>
+<td>not sent</td>
+<td>"Omit <code>temperature</code>, <code>top_p</code>, and <code>top_k</code>."</td>
+</tr>
+<tr>
+<td>Message layout, JSON</td>
+<td>as Opus 5.6</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verified 2026-12-28:</strong></p>
+<ul>
+<li><code>temperature=0</code> → HTTP 400 (same message).</li>
+<li>Pre-flight: 22/22 answers in 16.0 s, <code>end_turn</code>, 1,699 output tokens.</li>
+</ul>
+<p><strong>Notes:</strong></p>
+<ul>
+<li>Fable 5.2 requires 30-day retention and is not available under legacy zero data retention.</li>
+</ul>
+<h2 id="gemini-connection-handling-both-gemini-models">Gemini connection handling (both Gemini models)</h2>
+<p>Added 2026-12-29, after the Gemini QA runs and the DE calls collected so far. It
+changes how the connection is held, not the request or what the model sees.</p>
+<ul>
+<li><strong>TCP keepalive</strong> (first probe after 30 s, then every 30 s, 8 unanswered probes end
+  the connection). Gemini sends nothing while it thinks, and silent connections
+  appeared to be dropped after roughly 4–5 minutes.</li>
+<li><strong>No automatic re-send</strong> when a request is lost (timeout or disconnect) after 60 s
+  or more. It is recorded as failed. Quick
+  connection errors, rate limits and server errors are still retried, up to 5 attempts.</li>
+</ul>
+<h2 id="alternative-conditions-for-gemini-part-2-data-extraction-only">Alternative conditions for Gemini: Part 2 (data extraction) ONLY</h2>
+<p>Decided 2026-12-29. Both Gemini models are run again on all of Part 2 (N, G and T,
+3 pages, 10 runs) at a lower thinking level, because they could not complete it at
+their default level. <strong>Part 1 (question answering) is not affected:</strong> both models
+completed it at the default level.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Default condition</th>
+<th>Alternative condition (Part 2 only)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini 4 Carbon, thinking level</td>
+<td><code>medium</code></td>
+<td><strong><code>low</code></strong> (label <code>gemini4carbonlow</code>)</td>
+</tr>
+<tr>
+<td>Gemini Helium, thinking level</td>
+<td><code>high</code></td>
+<td><strong><code>medium</code></strong> (label <code>geminiheliummedium</code>)</td>
+</tr>
+<tr>
+<td>Output cap</td>
+<td>32,768 / 65,536</td>
+<td>the same</td>
+</tr>
+<tr>
+<td>Prompts, images, JSON mode, parsing, scoring</td>
+<td>as documented here</td>
+<td>the same</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>The published Part 2 pages use the alternative condition</strong> for both Gemini models,
+  in N, G and T alike (decided 2026-12-29). The thinking level is part of the model's
+  name there. The default-level results are kept on record and are not published.</li>
+<li><strong>Never mix the two levels within a model.</strong> This is an exception to rule 2 above
+  (every model at its vendor's default level). All three conditions were rerun, so
+  that N, G and T are compared at one thinking level.</li>
+<li><strong>Carbon reported no thinking tokens at <code>low</code></strong> in the three test calls, so these
+  may in effect be results without thinking.</li>
+<li><strong>Result (2026-12-29, 180 calls):</strong> Carbon completed N, G and T; Helium
+  completed G and T. <strong>Helium N is incomplete, 6 of 10 runs:</strong> 4 page 28 answers failed,
+  three with extra text after the JSON (runs 03, 06, 09) and one that ran on to the
+  output cap (run 08). It is not scored.</li>
+<li><strong>Connection:</strong> every alternative call uses keepalive (see above). Most of the
+  default-level Gemini calls were made before it was added.</li>
+</ul>
+<h3 id="how-the-default-conditions-failed">How the default conditions failed</h3>
+<p>The main cause was that <strong>thinking used up the whole output allowance and
+no answer was returned</strong> (<code>MAX_TOKENS</code>, empty text).</p>
+<table>
+<thead>
+<tr>
+<th>Model, condition</th>
+<th>Complete runs</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carbon N</td>
+<td>10 of 10</td>
+<td>No failure left; F1 0.972.</td>
+</tr>
+<tr>
+<td>Carbon G</td>
+<td>0 of 10</td>
+<td>Page 28: used the 32,768 cap (1 test call); finished once in a test at 65,536. Page 36: used the whole cap at both 32,768 and 65,536 (1 test call each). Every earlier attempt on both pages in runs 01 and 02, and on page 28 in run 03, was lost without a reply. Page 39 finished in both runs, after 1 and 2 timeouts. Everything else in runs 03–10 met only spend-cap refusals, and was then stopped on cost.</td>
+</tr>
+<tr>
+<td>Carbon T</td>
+<td>0 of 10</td>
+<td>One run tried: pages 28 and 36 finished, page 39 used the 32,768 cap. Stopped on cost.</td>
+</tr>
+<tr>
+<td>Helium N</td>
+<td>2 of 10</td>
+<td>Page 36: used the 65,536 cap in 3 of the 5 calls that returned; earlier attempts in two runs were lost without a reply. Page 28: 3 replies broke the JSON rule (text after the JSON); those runs succeeded when sent again. Stopped after run 05.</td>
+</tr>
+<tr>
+<td>Helium G</td>
+<td>0 of 10</td>
+<td>Never tested: only spend-cap refusals.</td>
+</tr>
+<tr>
+<td>Helium T</td>
+<td>10 of 10</td>
+<td>All 30 calls succeeded; F1 0.998.</td>
+</tr>
+</tbody>
+</table>
+<p>Other failures, not caused by the thinking level:</p>
+<ul>
+<li><strong>Lost connections.</strong> Gemini sends nothing while it thinks, and long silent
+  connections appeared to be dropped, so the call timed out (900 s) or was
+  disconnected. Fixed with keepalive. Some of these calls had probably also used up
+  their output allowance, but that cannot be shown.</li>
+<li><strong>Spend-cap refusals (HTTP 429).</strong> By far the most numerous entries in the record.
+  They say nothing about the models.</li>
+</ul>
+<p>Not in the record: Helium N run 06, whose three calls were cancelled just after
+sending when that job was stopped.</p>
+<p>The counts are small and describe what was observed; they are not failure rates.</p>
+<h2 id="gemini-4-carbon-google-gemini4carbon">Gemini 4 Carbon (Google) — <code>gemini4carbon</code></h2>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>model</code></td>
+<td><code>gemini-4-carbon</code></td>
+<td>Stable, with no <code>-preview</code> suffix. Requests to the retired <code>gemini-4-argon</code> now route here.</td>
+</tr>
+<tr>
+<td><code>thinking_config.thinking_level</code></td>
+<td><code>medium</code></td>
+<td>Google lists Carbon's default as medium, with low, medium and high allowed and no "off". <code>thinking_budget</code> returns 400 on Carbon, so the level is the only control. The original Gemini 3.1 runs had a related problem: the budget was silently ignored.</td>
+</tr>
+<tr>
+<td><code>max_output_tokens</code></td>
+<td>32,768</td>
+<td>Set as Carbon's hard cap for a non-streaming call. Thinking counts against it. <strong>Not raised:</strong> in DE condition G, pages 28 and 36 used all of it on thinking (2 of 2 calls, 2026-12-29). Google's Carbon model page, read that day, gives 65,536 as the synchronous default and does not mention a lower non-streaming cap. A test at 65,536 still failed on page 36.</td>
+</tr>
+<tr>
+<td><code>temperature</code></td>
+<td>not sent</td>
+<td>Google: temperature is "1.0 (fixed; custom values ignored)", and likewise top_p and top_k. Sending 0 would make no difference, and leaving it out avoids implying that it did.</td>
+</tr>
+<tr>
+<td><code>response_mime_type</code></td>
+<td><code>application/json</code></td>
+<td>As in the original Gemini calls.</td>
+</tr>
+<tr>
+<td>Message layout</td>
+<td>prompt, then image</td>
+<td>Same as the original.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verified 2026-12-28</strong>:</p>
+<ul>
+<li><code>temperature=0</code> → HTTP 200. It is accepted, but Google documents that it is ignored, so it does not give a t0 run.</li>
+<li>Pre-flight, QA guided, page 28: 22/22 answers in 62.0 s, <code>finish_reason=STOP</code>, 5,088 input tokens, 414 output tokens plus 4,686 thinking tokens (well inside the 32,768 cap).</li>
+</ul>
+<p><strong>Note:</strong> Google says Carbon on Vertex AI is limited to verified enterprise
+customers. These runs used the Gemini API (AI Studio).</p>
+<h2 id="gemini-helium-google-geminihelium">Gemini Helium (Google) — <code>geminihelium</code></h2>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>model</code></td>
+<td><code>gemini-helium</code></td>
+<td>Stable. It replaced Gemini Hydrogen. Google dropped the "4" from the name.</td>
+</tr>
+<tr>
+<td><code>thinking_config.thinking_level</code></td>
+<td><code>high</code></td>
+<td>Helium's default. It allows minimal, low, medium, high and xhigh, where "minimal" is near-off but not off.</td>
+</tr>
+<tr>
+<td><code>max_output_tokens</code></td>
+<td>65,536</td>
+<td>Helium's default and per-request cap, for both streaming and non-streaming calls.</td>
+</tr>
+<tr>
+<td><code>temperature</code></td>
+<td>not sent</td>
+<td>Google: "The server ignores in-range custom values for <code>temperature</code> and <code>top_p</code>", while out-of-range values return 400.</td>
+</tr>
+<tr>
+<td><code>response_mime_type</code>, layout</td>
+<td>as Carbon</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verified 2026-12-28:</strong></p>
+<ul>
+<li><code>temperature=0</code> → HTTP 200. It is accepted, but Google documents that in-range values are ignored.</li>
+<li>Pre-flight: 22/22 answers in 61.2 s, <code>STOP</code>, 416 output tokens plus 16,279 thinking tokens. At its default <code>high</code> level, Helium thinks about 3.5 times as much as Carbon does at <code>medium</code> on the same page.</li>
+</ul>
+<p><strong>Notes:</strong></p>
+<ul>
+<li>Google's pages say nothing on whether <code>thinking_budget</code> is accepted on Helium. We do not send it.</li>
+<li>The API key also lists a model <code>gemini-4-helium</code>. Google's docs name only <code>gemini-helium</code>, which is what we use, and the API reports <code>gemini-helium</code> as the version that answered.</li>
+</ul>
+<h2 id="gpt-63-astra-openai-gpt63astra">GPT-6.3 Astra (OpenAI) — <code>gpt63astra</code></h2>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>model</code></td>
+<td><code>gpt-6.3-astra</code></td>
+<td>OpenAI lists no dated snapshot.</td>
+</tr>
+<tr>
+<td>API</td>
+<td><strong>Responses API</strong> (the originals used Chat Completions)</td>
+<td>OpenAI: "Reasoning models work better with the Responses API … you'll get improved model intelligence and performance by using Responses." The request content is unchanged; only the endpoint differs.</td>
+</tr>
+<tr>
+<td><code>reasoning.effort</code></td>
+<td><code>medium</code></td>
+<td>OpenAI: the default "when you omit effort". <code>none</code> is not offered for this family.</td>
+</tr>
+<tr>
+<td><code>max_output_tokens</code></td>
+<td>64,000</td>
+<td>Reasoning tokens count against the cap. OpenAI: "reserving at least 25,000 tokens for reasoning and outputs". The originals' 4,096 would risk cutting answers off.</td>
+</tr>
+<tr>
+<td><code>temperature</code>, <code>top_p</code></td>
+<td>not sent</td>
+<td>Not documented for this model; the API rejects it (below).</td>
+</tr>
+<tr>
+<td><code>text.format</code></td>
+<td><code>json_object</code></td>
+<td>The Responses API equivalent of the original <code>response_format=json_object</code>.</td>
+</tr>
+<tr>
+<td>Message layout</td>
+<td>system message, then prompt, then image</td>
+<td>Same as the original. The system message is verbatim: "You are a precise document analysis assistant. Return only valid JSON."</td>
+</tr>
+<tr>
+<td>Image <code>detail</code></td>
+<td>not set (API default)</td>
+<td>As in the originals.</td>
+</tr>
+<tr>
+<td><code>store</code></td>
+<td><code>false</code></td>
+<td>Keeps the page images out of OpenAI's 30-day response storage. It does not affect output.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verified 2026-12-28:</strong></p>
+<ul>
+<li><code>temperature=0</code> → HTTP 400, "Unsupported parameter: 'temperature' is not supported with this model."</li>
+<li>Pre-flight: 22/22 answers in 13.4 s, <code>status=completed</code>, 431 output tokens, of which 184 were reasoning.</li>
+</ul>
+<hr />
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Anthropic:<ul>
+<li><a href="https://platform.claude.com/docs/en/models/opus-5-6/overview">Opus 5.6 overview</a></li>
+<li><a href="https://platform.claude.com/docs/en/models/opus-5-6/migration-guide">Opus 5.6 migration guide</a></li>
+<li><a href="https://platform.claude.com/docs/en/models/fable-5-2/overview">Fable 5.2 overview</a></li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/effort">Effort</a></li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration">Thinking configuration</a></li>
+</ul>
+</li>
+<li>Google:<ul>
+<li><a href="https://aistudio.google.com/docs/models/gemini-4-carbon">Gemini 4 Carbon</a></li>
+<li><a href="https://aistudio.google.com/docs/whats-new-gemini-4-carbon">What's new in Carbon</a></li>
+<li><a href="https://docs.cloud.google.com/gemini/platform/models/gemini/4-carbon?hl=en">Carbon on Google Cloud</a></li>
+<li><a href="https://aistudio.google.com/docs/models/gemini-helium">Gemini Helium</a></li>
+<li><a href="https://aistudio.google.com/docs/whats-new-gemini-helium">What's new in Helium</a></li>
+<li><a href="https://aistudio.google.com/docs/thinking">Thinking</a></li>
+</ul>
+</li>
+<li>OpenAI:<ul>
+<li><a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">GPT-6.3 Astra model page</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/reasoning">Reasoning models guide</a></li>
+</ul>
+</li>
+</ul>
+</body>
+</html>
