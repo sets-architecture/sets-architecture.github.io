@@ -1,0 +1,570 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1332 474" width="1332" height="474" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1332" height="474" fill="#ffffff"/>
+<text x="470.0" y="18" text-anchor="middle" font-size="14" font-weight="600">Exact-match accuracy</text>
+<text x="254.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude Opus 5.6</text>
+<text x="227.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="281.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="362.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude Fable 5.2</text>
+<text x="335.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="389.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="470.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini 4 Carbon</text>
+<text x="443.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="497.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="578.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini Helium</text>
+<text x="551.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="605.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="686.0" y="44" text-anchor="middle" font-size="11" font-weight="600">GPT-6.3 Astra</text>
+<text x="659.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="713.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="6" y="91.0" font-size="12" font-weight="600">Counting</text>
+<text x="14" y="113.0" font-size="11.5">Q7 Archivist marks</text>
+<rect x="200" y="98" width="54" height="22" fill="#f5cdcd" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q7: rho -0.23, p 0.153</title></rect>
+<text x="227.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.23</text>
+<rect x="254" y="98" width="54" height="22" fill="#f5cdcd" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q7: rho -0.23, p 0.153</title></rect>
+<text x="281.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.23</text>
+<rect x="308" y="98" width="54" height="22" fill="#f0f6fa" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q7: rho +0.07, p 0.687</title></rect>
+<text x="335.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.07</text>
+<rect x="362" y="98" width="54" height="22" fill="#fceeee" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q7: rho -0.08, p 0.634</title></rect>
+<text x="389.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<rect x="416" y="98" width="54" height="22" fill="#f5caca" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q7: rho -0.25, p 0.131</title></rect>
+<text x="443.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.25</text>
+<rect x="470" y="98" width="54" height="22" fill="#f1b7b7" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q7: rho -0.33, p 0.038</title></rect>
+<text x="497.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.33</text>
+<rect x="524" y="98" width="54" height="22" fill="#eb9797" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q7: rho -0.48, p 0.002</title></rect>
+<text x="551.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.48</text>
+<rect x="578" y="98" width="54" height="22" fill="#f2b9b9" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q7: rho -0.33, p 0.043</title></rect>
+<text x="605.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.33</text>
+<rect x="632" y="98" width="54" height="22" fill="#e3eef6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q7: rho +0.13, p 0.444</title></rect>
+<text x="659.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.13</text>
+<rect x="686" y="98" width="54" height="22" fill="#fdf5f5" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q7: rho -0.05, p 0.779</title></rect>
+<text x="713.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.05</text>
+<text x="14" y="135.0" font-size="11.5">Q8 Quondam count</text>
+<rect x="200" y="120" width="54" height="22" fill="#d6e6f1" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q8: rho +0.18, p 0.270</title></rect>
+<text x="227.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.18</text>
+<rect x="254" y="120" width="54" height="22" fill="#d0e2ef" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q8: rho +0.21, p 0.195</title></rect>
+<text x="281.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.21</text>
+<rect x="308" y="120" width="54" height="22" fill="#f8d8d9" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q8: rho -0.18, p 0.277</title></rect>
+<text x="335.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.18</text>
+<rect x="362" y="120" width="54" height="22" fill="#fcf1f1" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q8: rho -0.06, p 0.699</title></rect>
+<text x="389.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.06</text>
+<rect x="416" y="120" width="54" height="22" fill="#f0b0b0" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q8: rho -0.37, p 0.022</title></rect>
+<text x="443.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.37</text>
+<rect x="470" y="120" width="54" height="22" fill="#f7d6d6" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q8: rho -0.19, p 0.249</title></rect>
+<text x="497.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.19</text>
+<rect x="524" y="120" width="54" height="22" fill="#fae2e2" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q8: rho -0.13, p 0.421</title></rect>
+<text x="551.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.13</text>
+<rect x="578" y="120" width="54" height="22" fill="#f5cbcb" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q8: rho -0.24, p 0.139</title></rect>
+<text x="605.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.24</text>
+<rect x="632" y="120" width="54" height="22" fill="#f3c1c2" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q8: rho -0.29, p 0.079</title></rect>
+<text x="659.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.29</text>
+<rect x="686" y="120" width="54" height="22" fill="#f1b7b8" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q8: rho -0.33, p 0.039</title></rect>
+<text x="713.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.33</text>
+<text x="14" y="157.0" font-size="11.5">Q9 Con count</text>
+<rect x="200" y="142" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q9: rho –, p 1.000</title></rect>
+<text x="227.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="254" y="142" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q9: rho –, p 1.000</title></rect>
+<text x="281.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="308" y="142" width="54" height="22" fill="#f9e1e1" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q9: rho -0.14, p 0.403</title></rect>
+<text x="335.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.14</text>
+<rect x="362" y="142" width="54" height="22" fill="#f9e1e1" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q9: rho -0.14, p 0.403</title></rect>
+<text x="389.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.14</text>
+<rect x="416" y="142" width="54" height="22" fill="#ea9292" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q9: rho -0.51, p 0.001</title></rect>
+<text x="443.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.51</text>
+<rect x="470" y="142" width="54" height="22" fill="#e9898a" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q9: rho -0.54, p 0.000</title></rect>
+<text x="497.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.54</text>
+<rect x="524" y="142" width="54" height="22" fill="#cbdfee" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q9: rho +0.23, p 0.155</title></rect>
+<text x="551.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="578" y="142" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q9: rho –, p 1.000</title></rect>
+<text x="605.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="632" y="142" width="54" height="22" fill="#f4c5c6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q9: rho -0.27, p 0.100</title></rect>
+<text x="659.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.27</text>
+<rect x="686" y="142" width="54" height="22" fill="#f9dfdf" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q9: rho -0.15, p 0.373</title></rect>
+<text x="713.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.15</text>
+<text x="14" y="179.0" font-size="11.5">Q11 E conjunction count</text>
+<rect x="200" y="164" width="54" height="22" fill="#fbecec" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q11: rho -0.09, p 0.588</title></rect>
+<text x="227.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.09</text>
+<rect x="254" y="164" width="54" height="22" fill="#f5caca" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q11: rho -0.24, p 0.133</title></rect>
+<text x="281.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.24</text>
+<rect x="308" y="164" width="54" height="22" fill="#f4c4c4" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q11: rho -0.28, p 0.090</title></rect>
+<text x="335.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="362" y="164" width="54" height="22" fill="#f2babb" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q11: rho -0.32, p 0.048</title></rect>
+<text x="389.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.32</text>
+<rect x="416" y="164" width="54" height="22" fill="#ea9091" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q11: rho -0.51, p 0.001</title></rect>
+<text x="443.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.51</text>
+<rect x="470" y="164" width="54" height="22" fill="#f2bbbc" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q11: rho -0.31, p 0.052</title></rect>
+<text x="497.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.31</text>
+<rect x="524" y="164" width="54" height="22" fill="#f4c3c3" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q11: rho -0.28, p 0.087</title></rect>
+<text x="551.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="578" y="164" width="54" height="22" fill="#f2bbbc" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q11: rho -0.31, p 0.053</title></rect>
+<text x="605.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.31</text>
+<rect x="632" y="164" width="54" height="22" fill="#e88586" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q11: rho -0.56, p 0.000</title></rect>
+<text x="659.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.56</text>
+<rect x="686" y="164" width="54" height="22" fill="#eea6a6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q11: rho -0.41, p 0.009</title></rect>
+<text x="713.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.41</text>
+<text x="14" y="201.0" font-size="11.5">Q13 Named travelers</text>
+<rect x="200" y="186" width="54" height="22" fill="#f7d6d6" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q13: rho -0.19, p 0.246</title></rect>
+<text x="227.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.19</text>
+<rect x="254" y="186" width="54" height="22" fill="#f3bebe" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q13: rho -0.30, p 0.063</title></rect>
+<text x="281.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.30</text>
+<rect x="308" y="186" width="54" height="22" fill="#f4c4c5" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q13: rho -0.27, p 0.094</title></rect>
+<text x="335.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.27</text>
+<rect x="362" y="186" width="54" height="22" fill="#f3bebf" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q13: rho -0.30, p 0.064</title></rect>
+<text x="389.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.30</text>
+<rect x="416" y="186" width="54" height="22" fill="#e36d6e" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q13: rho -0.68, p 0.000</title></rect>
+<text x="443.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.68</text>
+<rect x="470" y="186" width="54" height="22" fill="#e67d7e" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q13: rho -0.60, p 0.000</title></rect>
+<text x="497.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.60</text>
+<rect x="524" y="186" width="54" height="22" fill="#fae2e3" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q13: rho -0.13, p 0.423</title></rect>
+<text x="551.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.13</text>
+<rect x="578" y="186" width="54" height="22" fill="#eb9797" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q13: rho -0.48, p 0.002</title></rect>
+<text x="605.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.48</text>
+<rect x="632" y="186" width="54" height="22" fill="#e88788" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q13: rho -0.55, p 0.000</title></rect>
+<text x="659.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.55</text>
+<rect x="686" y="186" width="54" height="22" fill="#eea8a8" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q13: rho -0.40, p 0.011</title></rect>
+<text x="713.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.40</text>
+<text x="14" y="223.0" font-size="11.5">Q14 Unnamed travelers</text>
+<rect x="200" y="208" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q14: rho –, p 1.000</title></rect>
+<text x="227.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="254" y="208" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q14: rho –, p 1.000</title></rect>
+<text x="281.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="308" y="208" width="54" height="22" fill="#f8dbdb" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q14: rho -0.17, p 0.307</title></rect>
+<text x="335.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.17</text>
+<rect x="362" y="208" width="54" height="22" fill="#f5f9fb" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q14: rho +0.05, p 0.777</title></rect>
+<text x="389.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.05</text>
+<rect x="416" y="208" width="54" height="22" fill="#e57676" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q14: rho -0.64, p 0.000</title></rect>
+<text x="443.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.64</text>
+<rect x="470" y="208" width="54" height="22" fill="#f0b1b1" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q14: rho -0.36, p 0.023</title></rect>
+<text x="497.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.36</text>
+<rect x="524" y="208" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q14: rho -0.10, p 0.535</title></rect>
+<text x="551.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.10</text>
+<rect x="578" y="208" width="54" height="22" fill="#fceeee" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q14: rho -0.08, p 0.631</title></rect>
+<text x="605.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<rect x="632" y="208" width="54" height="22" fill="#f9e0e0" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q14: rho -0.15, p 0.378</title></rect>
+<text x="659.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.15</text>
+<rect x="686" y="208" width="54" height="22" fill="#eef5f9" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q14: rho +0.08, p 0.641</title></rect>
+<text x="713.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<text x="14" y="245.0" font-size="11.5">Q15 Places of origin</text>
+<rect x="200" y="230" width="54" height="22" fill="#f3bfbf" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q15: rho -0.30, p 0.067</title></rect>
+<text x="227.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.30</text>
+<rect x="254" y="230" width="54" height="22" fill="#f4c7c7" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q15: rho -0.26, p 0.109</title></rect>
+<text x="281.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.26</text>
+<rect x="308" y="230" width="54" height="22" fill="#ed9e9f" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q15: rho -0.45, p 0.004</title></rect>
+<text x="335.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.45</text>
+<rect x="362" y="230" width="54" height="22" fill="#ec9a9b" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q15: rho -0.47, p 0.003</title></rect>
+<text x="389.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.47</text>
+<rect x="416" y="230" width="54" height="22" fill="#ea8e8f" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q15: rho -0.52, p 0.001</title></rect>
+<text x="443.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.52</text>
+<rect x="470" y="230" width="54" height="22" fill="#eea7a8" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q15: rho -0.41, p 0.010</title></rect>
+<text x="497.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.41</text>
+<rect x="524" y="230" width="54" height="22" fill="#e9898a" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q15: rho -0.54, p 0.000</title></rect>
+<text x="551.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.54</text>
+<rect x="578" y="230" width="54" height="22" fill="#e98c8d" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q15: rho -0.53, p 0.000</title></rect>
+<text x="605.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.53</text>
+<rect x="632" y="230" width="54" height="22" fill="#f0b2b3" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q15: rho -0.36, p 0.027</title></rect>
+<text x="659.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.36</text>
+<rect x="686" y="230" width="54" height="22" fill="#f3bebe" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q15: rho -0.30, p 0.061</title></rect>
+<text x="713.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.30</text>
+<text x="14" y="267.0" font-size="11.5">Q16 Unique places of stay</text>
+<rect x="200" y="252" width="54" height="22" fill="#fbebeb" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q16: rho -0.09, p 0.567</title></rect>
+<text x="227.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.09</text>
+<rect x="254" y="252" width="54" height="22" fill="#fbebeb" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q16: rho -0.09, p 0.567</title></rect>
+<text x="281.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.09</text>
+<rect x="308" y="252" width="54" height="22" fill="#f6cfcf" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q16: rho -0.22, p 0.175</title></rect>
+<text x="335.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.22</text>
+<rect x="362" y="252" width="54" height="22" fill="#fcf0f0" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q16: rho -0.07, p 0.674</title></rect>
+<text x="389.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.07</text>
+<rect x="416" y="252" width="54" height="22" fill="#eb9494" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q16: rho -0.50, p 0.001</title></rect>
+<text x="443.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.50</text>
+<rect x="470" y="252" width="54" height="22" fill="#f0aeaf" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q16: rho -0.37, p 0.019</title></rect>
+<text x="497.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.37</text>
+<rect x="524" y="252" width="54" height="22" fill="#fae3e3" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q16: rho -0.13, p 0.435</title></rect>
+<text x="551.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.13</text>
+<rect x="578" y="252" width="54" height="22" fill="#fae3e3" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q16: rho -0.13, p 0.435</title></rect>
+<text x="605.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.13</text>
+<rect x="632" y="252" width="54" height="22" fill="#f7d6d6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q16: rho -0.19, p 0.248</title></rect>
+<text x="659.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.19</text>
+<rect x="686" y="252" width="54" height="22" fill="#f5cbcb" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q16: rho -0.24, p 0.137</title></rect>
+<text x="713.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.24</text>
+<text x="14" y="289.0" font-size="11.5">Q18 Stay w/ person name</text>
+<rect x="200" y="274" width="54" height="22" fill="#ecf3f9" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q18: rho +0.09, p 0.606</title></rect>
+<text x="227.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.09</text>
+<rect x="254" y="274" width="54" height="22" fill="#fbfdfe" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q18: rho +0.02, p 0.917</title></rect>
+<text x="281.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.02</text>
+<rect x="308" y="274" width="54" height="22" fill="#fcf1f1" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q18: rho -0.07, p 0.687</title></rect>
+<text x="335.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.07</text>
+<rect x="362" y="274" width="54" height="22" fill="#fceded" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q18: rho -0.08, p 0.614</title></rect>
+<text x="389.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<rect x="416" y="274" width="54" height="22" fill="#fceff0" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q18: rho -0.07, p 0.663</title></rect>
+<text x="443.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.07</text>
+<rect x="470" y="274" width="54" height="22" fill="#fae5e5" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q18: rho -0.12, p 0.471</title></rect>
+<text x="497.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.12</text>
+<rect x="524" y="274" width="54" height="22" fill="#f7fafc" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q18: rho +0.04, p 0.827</title></rect>
+<text x="551.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.04</text>
+<rect x="578" y="274" width="54" height="22" fill="#f3f7fb" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q18: rho +0.06, p 0.736</title></rect>
+<text x="605.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.06</text>
+<rect x="632" y="274" width="54" height="22" fill="#fffefe" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q18: rho -0.00, p 0.989</title></rect>
+<text x="659.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.00</text>
+<rect x="686" y="274" width="54" height="22" fill="#fceded" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q18: rho -0.08, p 0.622</title></rect>
+<text x="713.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<text x="14" y="311.0" font-size="11.5">Q19 Bracket total</text>
+<rect x="200" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q19: rho –, p 1.000</title></rect>
+<text x="227.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="254" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q19: rho –, p 1.000</title></rect>
+<text x="281.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="308" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q19: rho –, p 1.000</title></rect>
+<text x="335.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="362" y="296" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q19: rho -0.28, p 0.089</title></rect>
+<text x="389.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="416" y="296" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q19: rho -0.28, p 0.089</title></rect>
+<text x="443.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="470" y="296" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q19: rho -0.28, p 0.089</title></rect>
+<text x="497.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="524" y="296" width="54" height="22" fill="#f6cdcd" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q19: rho -0.23, p 0.156</title></rect>
+<text x="551.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.23</text>
+<rect x="578" y="296" width="54" height="22" fill="#f2b9b9" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q19: rho -0.32, p 0.044</title></rect>
+<text x="605.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.32</text>
+<rect x="632" y="296" width="54" height="22" fill="#f1b6b6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q19: rho -0.34, p 0.036</title></rect>
+<text x="659.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.34</text>
+<rect x="686" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q19: rho –, p 1.000</title></rect>
+<text x="713.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<text x="6" y="333.0" font-size="12" font-weight="600">Counting + Spatial location</text>
+<text x="14" y="355.0" font-size="11.5">Q17 Stay per column</text>
+<rect x="200" y="340" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q17: rho –, p 1.000</title></rect>
+<text x="227.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="254" y="340" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q17: rho –, p 1.000</title></rect>
+<text x="281.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="308" y="340" width="54" height="22" fill="#eef4f9" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q17: rho +0.08, p 0.637</title></rect>
+<text x="335.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<rect x="362" y="340" width="54" height="22" fill="#edf4f9" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q17: rho +0.08, p 0.631</title></rect>
+<text x="389.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<rect x="416" y="340" width="54" height="22" fill="#eea5a5" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q17: rho -0.42, p 0.008</title></rect>
+<text x="443.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.42</text>
+<rect x="470" y="340" width="54" height="22" fill="#fdf4f4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q17: rho -0.05, p 0.758</title></rect>
+<text x="497.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.05</text>
+<rect x="524" y="340" width="54" height="22" fill="#fafcfd" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q17: rho +0.02, p 0.900</title></rect>
+<text x="551.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.02</text>
+<rect x="578" y="340" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q17: rho –, p 1.000</title></rect>
+<text x="605.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="632" y="340" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q17: rho -0.10, p 0.539</title></rect>
+<text x="659.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.10</text>
+<rect x="686" y="340" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q17: rho -0.10, p 0.539</title></rect>
+<text x="713.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.10</text>
+<text x="14" y="377.0" font-size="11.5">Q20 Brackets per column</text>
+<rect x="200" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q20: rho –, p 1.000</title></rect>
+<text x="227.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="254" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q20: rho –, p 1.000</title></rect>
+<text x="281.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="308" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q20: rho –, p 1.000</title></rect>
+<text x="335.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="362" y="362" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q20: rho -0.28, p 0.089</title></rect>
+<text x="389.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="416" y="362" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q20: rho -0.28, p 0.089</title></rect>
+<text x="443.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="470" y="362" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q20: rho -0.28, p 0.089</title></rect>
+<text x="497.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="524" y="362" width="54" height="22" fill="#f6cdcd" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q20: rho -0.23, p 0.156</title></rect>
+<text x="551.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.23</text>
+<rect x="578" y="362" width="54" height="22" fill="#f2b9b9" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q20: rho -0.32, p 0.044</title></rect>
+<text x="605.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.32</text>
+<rect x="632" y="362" width="54" height="22" fill="#f1b6b6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q20: rho -0.34, p 0.036</title></rect>
+<text x="659.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.34</text>
+<rect x="686" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q20: rho –, p 1.000</title></rect>
+<text x="713.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<line x1="308" y1="30" x2="308" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="416" y1="30" x2="416" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="524" y1="30" x2="524" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="632" y1="30" x2="632" y2="384" stroke="#444444" stroke-width="1"/>
+<text x="1046.0" y="18" text-anchor="middle" font-size="14" font-weight="600">Relative error</text>
+<text x="830.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude Opus 5.6</text>
+<text x="803.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="857.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="938.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude Fable 5.2</text>
+<text x="911.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="965.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="1046.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini 4 Carbon</text>
+<text x="1019.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="1073.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="1154.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini Helium</text>
+<text x="1127.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="1181.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="1262.0" y="44" text-anchor="middle" font-size="11" font-weight="600">GPT-6.3 Astra</text>
+<text x="1235.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="1289.0" y="64" text-anchor="middle" font-size="11">G</text>
+<rect x="776" y="98" width="54" height="22" fill="#f5cdcd" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q7: rho +0.23, p 0.153</title></rect>
+<text x="803.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="830" y="98" width="54" height="22" fill="#f5cdcd" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q7: rho +0.23, p 0.153</title></rect>
+<text x="857.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="884" y="98" width="54" height="22" fill="#e9f2f8" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q7: rho -0.10, p 0.553</title></rect>
+<text x="911.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.10</text>
+<rect x="938" y="98" width="54" height="22" fill="#fcefef" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q7: rho +0.07, p 0.661</title></rect>
+<text x="965.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.07</text>
+<rect x="992" y="98" width="54" height="22" fill="#f6cece" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q7: rho +0.23, p 0.161</title></rect>
+<text x="1019.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="1046" y="98" width="54" height="22" fill="#f1b7b7" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q7: rho +0.33, p 0.038</title></rect>
+<text x="1073.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.33</text>
+<rect x="1100" y="98" width="54" height="22" fill="#ec9c9c" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q7: rho +0.46, p 0.003</title></rect>
+<text x="1127.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.46</text>
+<rect x="1154" y="98" width="54" height="22" fill="#f2bbbb" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q7: rho +0.31, p 0.051</title></rect>
+<text x="1181.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.31</text>
+<rect x="1208" y="98" width="54" height="22" fill="#deebf4" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q7: rho -0.15, p 0.369</title></rect>
+<text x="1235.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.15</text>
+<rect x="1262" y="98" width="54" height="22" fill="#fdf5f5" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q7: rho +0.05, p 0.779</title></rect>
+<text x="1289.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.05</text>
+<rect x="776" y="120" width="54" height="22" fill="#d6e6f1" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q8: rho -0.18, p 0.270</title></rect>
+<text x="803.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.18</text>
+<rect x="830" y="120" width="54" height="22" fill="#d0e2ef" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q8: rho -0.21, p 0.195</title></rect>
+<text x="857.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.21</text>
+<rect x="884" y="120" width="54" height="22" fill="#f8dbdb" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q8: rho +0.17, p 0.310</title></rect>
+<text x="911.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.17</text>
+<rect x="938" y="120" width="54" height="22" fill="#fdf7f7" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q8: rho +0.04, p 0.813</title></rect>
+<text x="965.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.04</text>
+<rect x="992" y="120" width="54" height="22" fill="#f4c3c3" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q8: rho +0.28, p 0.087</title></rect>
+<text x="1019.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1046" y="120" width="54" height="22" fill="#fae2e2" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q8: rho +0.13, p 0.421</title></rect>
+<text x="1073.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.13</text>
+<rect x="1100" y="120" width="54" height="22" fill="#fae6e6" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q8: rho +0.12, p 0.475</title></rect>
+<text x="1127.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.12</text>
+<rect x="1154" y="120" width="54" height="22" fill="#f5cbcb" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q8: rho +0.24, p 0.139</title></rect>
+<text x="1181.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.24</text>
+<rect x="1208" y="120" width="54" height="22" fill="#f4c3c3" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q8: rho +0.28, p 0.087</title></rect>
+<text x="1235.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1262" y="120" width="54" height="22" fill="#f1b8b8" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q8: rho +0.33, p 0.041</title></rect>
+<text x="1289.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.33</text>
+<rect x="776" y="142" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q9: rho –, p 1.000</title></rect>
+<text x="803.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="830" y="142" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q9: rho –, p 1.000</title></rect>
+<text x="857.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="884" y="142" width="54" height="22" fill="#f9e1e1" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q9: rho +0.14, p 0.403</title></rect>
+<text x="911.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.14</text>
+<rect x="938" y="142" width="54" height="22" fill="#f9e1e1" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q9: rho +0.14, p 0.403</title></rect>
+<text x="965.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.14</text>
+<rect x="992" y="142" width="54" height="22" fill="#ea9293" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q9: rho +0.50, p 0.001</title></rect>
+<text x="1019.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.50</text>
+<rect x="1046" y="142" width="54" height="22" fill="#e98a8a" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q9: rho +0.54, p 0.000</title></rect>
+<text x="1073.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.54</text>
+<rect x="1100" y="142" width="54" height="22" fill="#cbdfee" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q9: rho -0.23, p 0.155</title></rect>
+<text x="1127.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.23</text>
+<rect x="1154" y="142" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q9: rho –, p 1.000</title></rect>
+<text x="1181.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="1208" y="142" width="54" height="22" fill="#f4c8c8" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q9: rho +0.26, p 0.115</title></rect>
+<text x="1235.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.26</text>
+<rect x="1262" y="142" width="54" height="22" fill="#fae2e2" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q9: rho +0.13, p 0.417</title></rect>
+<text x="1289.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.13</text>
+<rect x="776" y="164" width="54" height="22" fill="#fceeee" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q11: rho +0.08, p 0.637</title></rect>
+<text x="803.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<rect x="830" y="164" width="54" height="22" fill="#f5caca" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q11: rho +0.24, p 0.133</title></rect>
+<text x="857.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.24</text>
+<rect x="884" y="164" width="54" height="22" fill="#f6cece" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q11: rho +0.23, p 0.166</title></rect>
+<text x="911.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="938" y="164" width="54" height="22" fill="#f3c2c2" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q11: rho +0.28, p 0.080</title></rect>
+<text x="965.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="992" y="164" width="54" height="22" fill="#ea9192" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q11: rho +0.51, p 0.001</title></rect>
+<text x="1019.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.51</text>
+<rect x="1046" y="164" width="54" height="22" fill="#f4c4c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q11: rho +0.28, p 0.090</title></rect>
+<text x="1073.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1100" y="164" width="54" height="22" fill="#f6d0d0" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q11: rho +0.22, p 0.183</title></rect>
+<text x="1127.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.22</text>
+<rect x="1154" y="164" width="54" height="22" fill="#f3c0c0" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q11: rho +0.29, p 0.071</title></rect>
+<text x="1181.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.29</text>
+<rect x="1208" y="164" width="54" height="22" fill="#e98b8c" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q11: rho +0.54, p 0.000</title></rect>
+<text x="1235.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.54</text>
+<rect x="1262" y="164" width="54" height="22" fill="#efa8a9" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q11: rho +0.40, p 0.011</title></rect>
+<text x="1289.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.40</text>
+<rect x="776" y="186" width="54" height="22" fill="#f9dede" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q13: rho +0.15, p 0.349</title></rect>
+<text x="803.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.15</text>
+<rect x="830" y="186" width="54" height="22" fill="#f3c1c1" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q13: rho +0.29, p 0.077</title></rect>
+<text x="857.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.29</text>
+<rect x="884" y="186" width="54" height="22" fill="#f4c6c6" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q13: rho +0.26, p 0.105</title></rect>
+<text x="911.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.26</text>
+<rect x="938" y="186" width="54" height="22" fill="#f3c0c0" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q13: rho +0.29, p 0.072</title></rect>
+<text x="965.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.29</text>
+<rect x="992" y="186" width="54" height="22" fill="#e36b6c" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q13: rho +0.68, p 0.000</title></rect>
+<text x="1019.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.68</text>
+<rect x="1046" y="186" width="54" height="22" fill="#e78181" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q13: rho +0.58, p 0.000</title></rect>
+<text x="1073.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.58</text>
+<rect x="1100" y="186" width="54" height="22" fill="#fcedee" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q13: rho +0.08, p 0.623</title></rect>
+<text x="1127.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<rect x="1154" y="186" width="54" height="22" fill="#ec9999" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q13: rho +0.47, p 0.002</title></rect>
+<text x="1181.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.47</text>
+<rect x="1208" y="186" width="54" height="22" fill="#e9898a" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q13: rho +0.55, p 0.000</title></rect>
+<text x="1235.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.55</text>
+<rect x="1262" y="186" width="54" height="22" fill="#efacad" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q13: rho +0.38, p 0.016</title></rect>
+<text x="1289.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.38</text>
+<rect x="776" y="208" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q14: rho –, p 1.000</title></rect>
+<text x="803.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="830" y="208" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q14: rho –, p 1.000</title></rect>
+<text x="857.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="884" y="208" width="54" height="22" fill="#f8dcdc" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q14: rho +0.16, p 0.322</title></rect>
+<text x="911.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.16</text>
+<rect x="938" y="208" width="54" height="22" fill="#f5f9fb" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q14: rho -0.05, p 0.777</title></rect>
+<text x="965.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.05</text>
+<rect x="992" y="208" width="54" height="22" fill="#e78182" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q14: rho +0.58, p 0.000</title></rect>
+<text x="1019.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.58</text>
+<rect x="1046" y="208" width="54" height="22" fill="#f1b6b6" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q14: rho +0.34, p 0.035</title></rect>
+<text x="1073.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.34</text>
+<rect x="1100" y="208" width="54" height="22" fill="#fceded" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q14: rho +0.08, p 0.610</title></rect>
+<text x="1127.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<rect x="1154" y="208" width="54" height="22" fill="#fcf0f0" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q14: rho +0.07, p 0.676</title></rect>
+<text x="1181.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.07</text>
+<rect x="1208" y="208" width="54" height="22" fill="#fae4e4" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q14: rho +0.12, p 0.451</title></rect>
+<text x="1235.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.12</text>
+<rect x="1262" y="208" width="54" height="22" fill="#ebf3f8" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q14: rho -0.09, p 0.585</title></rect>
+<text x="1289.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.09</text>
+<rect x="776" y="230" width="54" height="22" fill="#f7d6d6" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q15: rho +0.19, p 0.242</title></rect>
+<text x="803.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.19</text>
+<rect x="830" y="230" width="54" height="22" fill="#f7d6d6" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q15: rho +0.19, p 0.247</title></rect>
+<text x="857.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.19</text>
+<rect x="884" y="230" width="54" height="22" fill="#f1b6b6" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q15: rho +0.34, p 0.035</title></rect>
+<text x="911.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.34</text>
+<rect x="938" y="230" width="54" height="22" fill="#efaaaa" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q15: rho +0.39, p 0.013</title></rect>
+<text x="965.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.39</text>
+<rect x="992" y="230" width="54" height="22" fill="#f0b1b1" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q15: rho +0.36, p 0.023</title></rect>
+<text x="1019.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.36</text>
+<rect x="1046" y="230" width="54" height="22" fill="#f2baba" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q15: rho +0.32, p 0.046</title></rect>
+<text x="1073.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.32</text>
+<rect x="1100" y="230" width="54" height="22" fill="#ec9999" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q15: rho +0.47, p 0.002</title></rect>
+<text x="1127.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.47</text>
+<rect x="1154" y="230" width="54" height="22" fill="#ec9c9d" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q15: rho +0.46, p 0.003</title></rect>
+<text x="1181.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.46</text>
+<rect x="1208" y="230" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q15: rho +0.28, p 0.090</title></rect>
+<text x="1235.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1262" y="230" width="54" height="22" fill="#f5c8c8" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q15: rho +0.26, p 0.116</title></rect>
+<text x="1289.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.26</text>
+<rect x="776" y="252" width="54" height="22" fill="#fbebeb" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q16: rho +0.09, p 0.567</title></rect>
+<text x="803.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.09</text>
+<rect x="830" y="252" width="54" height="22" fill="#fbebeb" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q16: rho +0.09, p 0.567</title></rect>
+<text x="857.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.09</text>
+<rect x="884" y="252" width="54" height="22" fill="#f6cfcf" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q16: rho +0.22, p 0.175</title></rect>
+<text x="911.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.22</text>
+<rect x="938" y="252" width="54" height="22" fill="#fcf0f0" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q16: rho +0.07, p 0.674</title></rect>
+<text x="965.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.07</text>
+<rect x="992" y="252" width="54" height="22" fill="#ec9999" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q16: rho +0.47, p 0.002</title></rect>
+<text x="1019.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.47</text>
+<rect x="1046" y="252" width="54" height="22" fill="#f0afaf" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q16: rho +0.37, p 0.020</title></rect>
+<text x="1073.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.37</text>
+<rect x="1100" y="252" width="54" height="22" fill="#fae6e6" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q16: rho +0.12, p 0.485</title></rect>
+<text x="1127.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.12</text>
+<rect x="1154" y="252" width="54" height="22" fill="#fae3e3" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q16: rho +0.13, p 0.435</title></rect>
+<text x="1181.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.13</text>
+<rect x="1208" y="252" width="54" height="22" fill="#f7d7d7" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q16: rho +0.19, p 0.258</title></rect>
+<text x="1235.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.19</text>
+<rect x="1262" y="252" width="54" height="22" fill="#f5cbcb" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q16: rho +0.24, p 0.137</title></rect>
+<text x="1289.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.24</text>
+<rect x="776" y="274" width="54" height="22" fill="#e7f0f7" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q18: rho -0.11, p 0.517</title></rect>
+<text x="803.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.11</text>
+<rect x="830" y="274" width="54" height="22" fill="#f8fbfd" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q18: rho -0.03, p 0.858</title></rect>
+<text x="857.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.03</text>
+<rect x="884" y="274" width="54" height="22" fill="#fdf4f4" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q18: rho +0.05, p 0.761</title></rect>
+<text x="911.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.05</text>
+<rect x="938" y="274" width="54" height="22" fill="#fcefef" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q18: rho +0.08, p 0.647</title></rect>
+<text x="965.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<rect x="992" y="274" width="54" height="22" fill="#fdf7f7" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q18: rho +0.04, p 0.813</title></rect>
+<text x="1019.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.04</text>
+<rect x="1046" y="274" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q18: rho +0.10, p 0.533</title></rect>
+<text x="1073.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.10</text>
+<rect x="1100" y="274" width="54" height="22" fill="#e9f2f8" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q18: rho -0.10, p 0.552</title></rect>
+<text x="1127.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.10</text>
+<rect x="1154" y="274" width="54" height="22" fill="#dceaf3" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q18: rho -0.16, p 0.339</title></rect>
+<text x="1181.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.16</text>
+<rect x="1208" y="274" width="54" height="22" fill="#fafcfd" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q18: rho -0.02, p 0.893</title></rect>
+<text x="1235.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.02</text>
+<rect x="1262" y="274" width="54" height="22" fill="#fdf2f2" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q18: rho +0.06, p 0.713</title></rect>
+<text x="1289.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.06</text>
+<rect x="776" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q19: rho –, p 1.000</title></rect>
+<text x="803.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="830" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q19: rho –, p 1.000</title></rect>
+<text x="857.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="884" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q19: rho –, p 1.000</title></rect>
+<text x="911.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="938" y="296" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q19: rho +0.28, p 0.089</title></rect>
+<text x="965.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="992" y="296" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q19: rho +0.28, p 0.089</title></rect>
+<text x="1019.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1046" y="296" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q19: rho +0.28, p 0.089</title></rect>
+<text x="1073.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1100" y="296" width="54" height="22" fill="#f6d0d1" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q19: rho +0.22, p 0.186</title></rect>
+<text x="1127.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.22</text>
+<rect x="1154" y="296" width="54" height="22" fill="#f2b9b9" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q19: rho +0.32, p 0.044</title></rect>
+<text x="1181.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.32</text>
+<rect x="1208" y="296" width="54" height="22" fill="#f1b6b6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q19: rho +0.34, p 0.036</title></rect>
+<text x="1235.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.34</text>
+<rect x="1262" y="296" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q19: rho –, p 1.000</title></rect>
+<text x="1289.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="776" y="340" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q17: rho –, p 1.000</title></rect>
+<text x="803.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="830" y="340" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q17: rho –, p 1.000</title></rect>
+<text x="857.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="884" y="340" width="54" height="22" fill="#edf4f9" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q17: rho -0.08, p 0.631</title></rect>
+<text x="911.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<rect x="938" y="340" width="54" height="22" fill="#edf4f9" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q17: rho -0.08, p 0.631</title></rect>
+<text x="965.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<rect x="992" y="340" width="54" height="22" fill="#eea6a7" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q17: rho +0.41, p 0.010</title></rect>
+<text x="1019.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.41</text>
+<rect x="1046" y="340" width="54" height="22" fill="#fdf4f4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q17: rho +0.05, p 0.758</title></rect>
+<text x="1073.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.05</text>
+<rect x="1100" y="340" width="54" height="22" fill="#fafcfd" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q17: rho -0.02, p 0.900</title></rect>
+<text x="1127.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.02</text>
+<rect x="1154" y="340" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q17: rho –, p 1.000</title></rect>
+<text x="1181.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="1208" y="340" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q17: rho +0.10, p 0.539</title></rect>
+<text x="1235.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.10</text>
+<rect x="1262" y="340" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q17: rho +0.10, p 0.539</title></rect>
+<text x="1289.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.10</text>
+<rect x="776" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Naive Q20: rho –, p 1.000</title></rect>
+<text x="803.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="830" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Opus 5.6 Guided Q20: rho –, p 1.000</title></rect>
+<text x="857.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="884" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Naive Q20: rho –, p 1.000</title></rect>
+<text x="911.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<rect x="938" y="362" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Claude Fable 5.2 Guided Q20: rho +0.28, p 0.089</title></rect>
+<text x="965.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="992" y="362" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Naive Q20: rho +0.28, p 0.089</title></rect>
+<text x="1019.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1046" y="362" width="54" height="22" fill="#f4c3c4" stroke="#ffffff" stroke-width="1"><title>Gemini 4 Carbon Guided Q20: rho +0.28, p 0.089</title></rect>
+<text x="1073.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.28</text>
+<rect x="1100" y="362" width="54" height="22" fill="#f6d0d1" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Naive Q20: rho +0.22, p 0.186</title></rect>
+<text x="1127.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.22</text>
+<rect x="1154" y="362" width="54" height="22" fill="#f2b9b9" stroke="#ffffff" stroke-width="1"><title>Gemini Helium Guided Q20: rho +0.32, p 0.044</title></rect>
+<text x="1181.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.32</text>
+<rect x="1208" y="362" width="54" height="22" fill="#f1b6b6" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Naive Q20: rho +0.34, p 0.036</title></rect>
+<text x="1235.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.34</text>
+<rect x="1262" y="362" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>GPT-6.3 Astra Guided Q20: rho –, p 1.000</title></rect>
+<text x="1289.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">–</text>
+<line x1="884" y1="30" x2="884" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="992" y1="30" x2="992" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="1100" y1="30" x2="1100" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="1208" y1="30" x2="1208" y2="384" stroke="#444444" stroke-width="1"/>
+<rect x="608.0" y="414" width="10.5" height="12" fill="#267cb6"/>
+<rect x="618.0" y="414" width="10.5" height="12" fill="#3585bc"/>
+<rect x="628.0" y="414" width="10.5" height="12" fill="#448ec0"/>
+<rect x="638.0" y="414" width="10.5" height="12" fill="#5397c6"/>
+<rect x="648.0" y="414" width="10.5" height="12" fill="#62a0ca"/>
+<rect x="658.0" y="414" width="10.5" height="12" fill="#71a9d0"/>
+<rect x="668.0" y="414" width="10.5" height="12" fill="#80b2d4"/>
+<rect x="678.0" y="414" width="10.5" height="12" fill="#8fbbda"/>
+<rect x="688.0" y="414" width="10.5" height="12" fill="#9ec4de"/>
+<rect x="698.0" y="414" width="10.5" height="12" fill="#adcde4"/>
+<rect x="708.0" y="414" width="10.5" height="12" fill="#bcd6e8"/>
+<rect x="718.0" y="414" width="10.5" height="12" fill="#cbdfee"/>
+<rect x="728.0" y="414" width="10.5" height="12" fill="#dae8f2"/>
+<rect x="738.0" y="414" width="10.5" height="12" fill="#e9f1f8"/>
+<rect x="748.0" y="414" width="10.5" height="12" fill="#f8fafc"/>
+<rect x="758.0" y="414" width="10.5" height="12" fill="#fef8f8"/>
+<rect x="768.0" y="414" width="10.5" height="12" fill="#fbe9e9"/>
+<rect x="778.0" y="414" width="10.5" height="12" fill="#f8dbdb"/>
+<rect x="788.0" y="414" width="10.5" height="12" fill="#f5cdcd"/>
+<rect x="798.0" y="414" width="10.5" height="12" fill="#f3bebe"/>
+<rect x="808.0" y="414" width="10.5" height="12" fill="#f0b0b0"/>
+<rect x="818.0" y="414" width="10.5" height="12" fill="#eda1a2"/>
+<rect x="828.0" y="414" width="10.5" height="12" fill="#ea9394"/>
+<rect x="838.0" y="414" width="10.5" height="12" fill="#e88585"/>
+<rect x="848.0" y="414" width="10.5" height="12" fill="#e57677"/>
+<rect x="858.0" y="414" width="10.5" height="12" fill="#e26868"/>
+<rect x="868.0" y="414" width="10.5" height="12" fill="#e0595a"/>
+<rect x="878.0" y="414" width="10.5" height="12" fill="#dd4b4c"/>
+<rect x="888.0" y="414" width="10.5" height="12" fill="#da3d3e"/>
+<rect x="898.0" y="414" width="10.5" height="12" fill="#d72e2f"/>
+<text x="600.0" y="424" text-anchor="end" font-size="11">better as count rises</text>
+<text x="916.0" y="424" font-size="11">worse as count rises</text>
+<text x="758.0" y="444" text-anchor="middle" font-size="11">Cell value: Spearman rho across 39 pages · bold = p &lt; 0.05 · N = naive, G = guided</text>
+</svg>

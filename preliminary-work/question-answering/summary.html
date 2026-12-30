@@ -12,8 +12,8 @@ a { color: #1858a7; }
 .back { font-size: 0.82rem; margin-bottom: 1.5rem; }
 .dates { font-size: 0.8rem; color: #666; margin: 0.25rem 0 1.25rem; line-height: 1.45; }.scope { font-size: 0.85rem; color: #222; background: #f4f6f8; border-left: 3px solid #5a7ea8; padding: 0.5rem 0.8rem; margin: 0.4rem 0 0.9rem; line-height: 1.55; max-width: 900px; }</style></head><body>
 <p class="scope"><b>Condition:</b> Naive vs Guided — both conditions, scored identically<br><b>Figures shown:</b> mean accuracy across all 10 runs, naive and guided side by side</p>
-<p class="dates">Page generated: 2026-11-15<br>Data (model runs) generated: 2026-04-11<br>Scoring inputs: ground truth <code>cc2ed8f5</code>, evaluate.py <code>f9b1413b</code></p>
-<!-- provenance: ckpt=2026-04-11 gt=cc2ed8f5 eval=f9b1413b gen=2026-11-15 -->
+<p class="dates">Page generated: 2026-12-30<br>Data collected: 2026-03-13 to 2026-04-11<br>Ground truth version: 2026-12-30<br>Scoring inputs: ground truth <code>2059e71a</code>, evaluate.py <code>f9b1413b</code> with the spellings added 2026-12-30</p>
+
 
 <p class="back"><a href="/preliminary-work/question-answering/">&larr; Question Answering</a></p>
 <h1>Part I: Question Answering — Summary</h1>
@@ -48,33 +48,33 @@ a { color: #1858a7; }
 <tbody>
 <tr>
 <td>Claude</td>
-<td>55.9%</td>
+<td>56.2%</td>
 <td>54.9%</td>
-<td>-1.0</td>
+<td>-1.3</td>
 </tr>
 <tr>
 <td>GPT</td>
-<td>48.1%</td>
+<td>48.3%</td>
 <td>51.4%</td>
-<td>+3.3</td>
+<td>+3.1</td>
 </tr>
 <tr>
 <td>Gemini 2.5</td>
-<td>63.9%</td>
-<td>67.9%</td>
-<td>+4.0</td>
+<td>64.5%</td>
+<td>68.6%</td>
+<td>+4.1</td>
 </tr>
 <tr>
 <td>Gemini 3.1</td>
-<td>70.8%</td>
-<td>72.0%</td>
-<td>+1.2</td>
+<td>71.5%</td>
+<td>72.8%</td>
+<td>+1.3</td>
 </tr>
 <tr>
 <td>Claude (thinking)</td>
-<td>63.0%</td>
-<td>66.5%</td>
-<td>+3.5</td>
+<td>63.4%</td>
+<td>66.8%</td>
+<td>+3.4</td>
 </tr>
 </tbody>
 </table>
@@ -92,32 +92,32 @@ a { color: #1858a7; }
 <tbody>
 <tr>
 <td>Claude</td>
-<td>61.5%</td>
+<td>61.8%</td>
 <td>61.2%</td>
-<td>-0.3</td>
+<td>-0.5</td>
 </tr>
 <tr>
 <td>GPT</td>
-<td>56.4%</td>
+<td>56.5%</td>
 <td>61.4%</td>
-<td>+5.1</td>
+<td>+4.8</td>
 </tr>
 <tr>
 <td>Gemini 2.5</td>
-<td>69.5%</td>
-<td>74.1%</td>
-<td>+4.6</td>
+<td>70.1%</td>
+<td>74.8%</td>
+<td>+4.7</td>
 </tr>
 <tr>
 <td>Gemini 3.1</td>
-<td>77.1%</td>
-<td>77.8%</td>
+<td>77.9%</td>
+<td>78.6%</td>
 <td>+0.7</td>
 </tr>
 <tr>
 <td>Claude (thinking)</td>
-<td>65.5%</td>
-<td>69.3%</td>
+<td>65.7%</td>
+<td>69.5%</td>
 <td>+3.8</td>
 </tr>
 </tbody>
@@ -159,29 +159,29 @@ a { color: #1858a7; }
 <tr>
 <td>Counting</td>
 <td>Q7, Q8, Q9, Q11, Q13, Q14, Q15, Q16, Q18, Q19</td>
-<td>36.6% → 34.2% (-2.4)</td>
-<td>25.3% → 28.2% (+2.8)</td>
-<td>48.1% → 52.5% (+4.5)</td>
-<td>53.5% → 55.6% (+2.1)</td>
-<td>49.4% → 52.3% (+2.9)</td>
+<td>37.0% → 34.1% (-2.9)</td>
+<td>25.6% → 28.3% (+2.7)</td>
+<td>48.8% → 53.4% (+4.6)</td>
+<td>54.2% → 56.6% (+2.4)</td>
+<td>50.1% → 52.8% (+2.7)</td>
 </tr>
 <tr>
 <td>Transcription</td>
 <td>Q10, Q12, Q22</td>
-<td>70.7% → 69.9% (-0.8)</td>
-<td>57.9% → 58.5% (+0.6)</td>
-<td>70.2% → 73.6% (+3.4)</td>
-<td>85.0% → 85.4% (+0.4)</td>
-<td>74.9% → 76.0% (+1.1)</td>
+<td>71.4% → 70.6% (-0.8)</td>
+<td>58.2% → 58.1% (±0.0)</td>
+<td>70.7% → 74.3% (+3.6)</td>
+<td>86.4% → 86.8% (+0.4)</td>
+<td>75.5% → 76.8% (+1.2)</td>
 </tr>
 <tr>
 <td>Counting + Spatial location</td>
 <td>Q17, Q20</td>
-<td>28.3% → 27.7% (-0.6)</td>
-<td>37.2% → 31.5% (-5.6)</td>
-<td>55.6% → 51.8% (-3.8)</td>
-<td>61.4% → 62.3% (+0.9)</td>
-<td>35.0% → 41.5% (+6.5)</td>
+<td>28.8% → 27.7% (-1.1)</td>
+<td>37.7% → 31.4% (-6.3)</td>
+<td>58.2% → 54.1% (-4.1)</td>
+<td>64.0% → 64.2% (+0.3)</td>
+<td>35.0% → 41.7% (+6.7)</td>
 </tr>
 <tr>
 <td>Transcription + Rule-based resolution</td>
@@ -305,81 +305,81 @@ a { color: #1858a7; }
 <td>Q10</td>
 <td>Words after con</td>
 <td>Transcription</td>
-<td>84.7% → 83.7% (-1.0)</td>
-<td>66.3% → 68.9% (+2.6)</td>
-<td>88.8% → 90.8% (+2.0)</td>
-<td>93.0% → 92.4% (-0.7)</td>
-<td>87.5% → 87.9% (+0.3)</td>
+<td>84.8% → 83.8% (-1.0)</td>
+<td>66.3% → 69.1% (+2.8)</td>
+<td>89.0% → 90.9% (+2.0)</td>
+<td>93.1% → 92.6% (-0.5)</td>
+<td>87.6% → 88.0% (+0.4)</td>
 </tr>
 <tr>
 <td>Q11</td>
 <td>E conjunction count</td>
 <td>Counting</td>
-<td>22.6% → 24.4% (+1.8)</td>
-<td>28.5% → 32.6% (+4.1)</td>
-<td>17.7% → 32.0% (+14.3)</td>
-<td>45.4% → 47.2% (+1.8)</td>
-<td>39.2% → 45.6% (+6.4)</td>
+<td>22.6% → 22.5% (±0.0)</td>
+<td>29.2% → 31.3% (+2.1)</td>
+<td>19.2% → 34.4% (+15.1)</td>
+<td>50.5% → 52.1% (+1.5)</td>
+<td>40.3% → 47.9% (+7.7)</td>
 </tr>
 <tr>
 <td>Q12</td>
 <td>Words after e</td>
 <td>Transcription</td>
-<td>53.2% → 49.3% (-3.8)</td>
-<td>41.4% → 45.2% (+3.8)</td>
-<td>43.8% → 52.4% (+8.6)</td>
-<td>72.8% → 74.7% (+1.9)</td>
-<td>60.1% → 60.8% (+0.7)</td>
+<td>55.0% → 51.1% (-3.9)</td>
+<td>41.9% → 43.8% (+1.9)</td>
+<td>44.8% → 54.2% (+9.3)</td>
+<td>76.9% → 78.5% (+1.6)</td>
+<td>61.9% → 63.0% (+1.1)</td>
 </tr>
 <tr>
 <td>Q13</td>
 <td>Named travelers</td>
 <td>Counting</td>
-<td>13.6% → 4.7% (-8.9)</td>
-<td>10.0% → 15.4% (+5.4)</td>
-<td>40.5% → 37.2% (-3.3)</td>
-<td>20.0% → 31.3% (+11.3)</td>
-<td>44.9% → 50.3% (+5.4)</td>
+<td>12.3% → 7.3% (-5.1)</td>
+<td>11.0% → 16.2% (+5.1)</td>
+<td>42.6% → 37.0% (-5.6)</td>
+<td>22.8% → 33.8% (+11.0)</td>
+<td>45.4% → 48.5% (+3.1)</td>
 </tr>
 <tr>
 <td>Q14</td>
 <td>Unnamed travelers</td>
 <td>Counting</td>
-<td>35.4% → 35.2% (±0.0)</td>
-<td>15.6% → 16.2% (+0.5)</td>
-<td>48.2% → 53.7% (+5.5)</td>
-<td>47.9% → 53.1% (+5.1)</td>
-<td>47.2% → 50.8% (+3.6)</td>
+<td>40.5% → 36.3% (-4.2)</td>
+<td>14.9% → 15.4% (+0.5)</td>
+<td>52.6% → 54.8% (+2.2)</td>
+<td>45.4% → 52.8% (+7.4)</td>
+<td>49.2% → 53.1% (+3.8)</td>
 </tr>
 <tr>
 <td>Q15</td>
 <td>Places of origin</td>
 <td>Counting</td>
-<td>30.3% → 37.6% (+7.3)</td>
-<td>2.6% → 5.9% (+3.3)</td>
-<td>33.6% → 33.3% (-0.3)</td>
-<td>34.4% → 22.1% (-12.3)</td>
-<td>31.0% → 34.4% (+3.3)</td>
+<td>26.9% → 35.0% (+8.1)</td>
+<td>4.1% → 8.5% (+4.4)</td>
+<td>30.8% → 36.7% (+5.9)</td>
+<td>35.9% → 21.3% (-14.6)</td>
+<td>33.1% → 34.1% (+1.0)</td>
 </tr>
 <tr>
 <td>Q16</td>
 <td>Unique places of stay</td>
 <td>Counting</td>
-<td>37.9% → 18.4% (-19.6)</td>
-<td>29.7% → 32.1% (+2.3)</td>
-<td>45.4% → 51.7% (+6.3)</td>
-<td>52.6% → 50.0% (-2.6)</td>
-<td>47.7% → 49.0% (+1.3)</td>
+<td>41.5% → 18.4% (-23.1)</td>
+<td>30.0% → 32.3% (+2.3)</td>
+<td>47.4% → 54.3% (+6.8)</td>
+<td>52.6% → 54.1% (+1.5)</td>
+<td>49.2% → 51.3% (+2.1)</td>
 </tr>
 <tr>
 <td>Q17</td>
 <td>Stay per column</td>
 <td>Counting + Spatial location</td>
-<td>31.0% → 31.6% (+0.6)</td>
-<td>22.3% → 15.4% (-6.9)</td>
-<td>60.3% → 64.1% (+3.8)</td>
-<td>50.0% → 47.2% (-2.8)</td>
-<td>34.4% → 40.3% (+5.9)</td>
+<td>32.1% → 31.6% (-0.4)</td>
+<td>23.3% → 15.1% (-8.2)</td>
+<td>65.4% → 68.7% (+3.3)</td>
+<td>55.1% → 51.0% (-4.1)</td>
+<td>34.4% → 40.5% (+6.2)</td>
 </tr>
 <tr>
 <td>Q18</td>
@@ -425,11 +425,11 @@ a { color: #1858a7; }
 <td>Q22</td>
 <td>Annotation text</td>
 <td>Transcription</td>
-<td>74.4% → 76.7% (+2.4)</td>
-<td>66.1% → 61.4% (-4.6)</td>
-<td>78.0% → 77.7% (-0.3)</td>
-<td>89.2% → 89.3% (±0.0)</td>
-<td>77.0% → 79.3% (+2.3)</td>
+<td>74.5% → 76.9% (+2.3)</td>
+<td>66.2% → 61.4% (-4.8)</td>
+<td>78.2% → 77.8% (-0.4)</td>
+<td>89.4% → 89.4% (±0.0)</td>
+<td>77.1% → 79.4% (+2.2)</td>
 </tr>
 </tbody>
 </table>
@@ -447,28 +447,28 @@ a { color: #1858a7; }
 <tbody>
 <tr>
 <td>Claude</td>
-<td>55.9% (range 55.1%–56.7%, σ 0.5)</td>
-<td>54.9% (range 54.0%–55.8%, σ 0.7)</td>
+<td>56.2% (range 55.4%–56.6%, σ 0.4)</td>
+<td>54.9% (range 53.9%–56.0%, σ 0.7)</td>
 </tr>
 <tr>
 <td>GPT</td>
-<td>48.1% (range 47.3%–48.8%, σ 0.5)</td>
-<td>51.4% (range 50.3%–52.1%, σ 0.6)</td>
+<td>48.3% (range 47.2%–49.2%, σ 0.6)</td>
+<td>51.4% (range 50.2%–52.1%, σ 0.7)</td>
 </tr>
 <tr>
 <td>Gemini 2.5</td>
-<td>63.9% (range 62.9%–65.2%, σ 0.9)</td>
-<td>67.9% (range 66.6%–69.6%, σ 1.0)</td>
+<td>64.5% (range 62.9%–66.0%, σ 0.9)</td>
+<td>68.6% (range 67.6%–70.4%, σ 0.9)</td>
 </tr>
 <tr>
 <td>Gemini 3.1</td>
-<td>70.8% (range 69.7%–71.3%, σ 0.5)</td>
-<td>72.0% (range 70.0%–74.1%, σ 1.1)</td>
+<td>71.5% (range 70.5%–72.0%, σ 0.5)</td>
+<td>72.8% (range 70.7%–74.7%, σ 1.1)</td>
 </tr>
 <tr>
 <td>Claude (thinking)</td>
-<td>63.0% (range 61.9%–64.5%, σ 0.8)</td>
-<td>66.5% (range 64.6%–69.1%, σ 1.3)</td>
+<td>63.4% (range 62.2%–65.3%, σ 0.9)</td>
+<td>66.8% (range 65.4%–69.0%, σ 1.1)</td>
 </tr>
 </tbody>
 </table>
@@ -529,9 +529,9 @@ a { color: #1858a7; }
 <tr>
 <td>2</td>
 <td>1767/8 02 01 n1</td>
-<td>45.0%</td>
-<td>46.4%</td>
-<td>+1.4</td>
+<td>45.7%</td>
+<td>46.2%</td>
+<td>+0.5</td>
 </tr>
 <tr>
 <td>4</td>
@@ -543,16 +543,9 @@ a { color: #1858a7; }
 <tr>
 <td>11</td>
 <td>1768 05 08 n4</td>
-<td>42.9%</td>
-<td>51.0%</td>
-<td>+8.1</td>
-</tr>
-<tr>
-<td>37</td>
-<td>1770 05 28 n2</td>
-<td>46.3%</td>
-<td>48.8%</td>
-<td>+2.5</td>
+<td>42.5%</td>
+<td>51.1%</td>
+<td>+8.6</td>
 </tr>
 <tr>
 <td>23</td>
@@ -560,6 +553,13 @@ a { color: #1858a7; }
 <td>46.7%</td>
 <td>48.4%</td>
 <td>+1.7</td>
+</tr>
+<tr>
+<td>37</td>
+<td>1770 05 28 n2</td>
+<td>46.3%</td>
+<td>48.8%</td>
+<td>+2.5</td>
 </tr>
 </tbody>
 </table>
@@ -599,16 +599,16 @@ a { color: #1858a7; }
 <tr>
 <td>15</td>
 <td>1768 05 09 n3</td>
-<td>81.3%</td>
-<td>83.5%</td>
-<td>+2.2</td>
+<td>80.5%</td>
+<td>83.3%</td>
+<td>+2.7</td>
 </tr>
 <tr>
 <td>18</td>
 <td>1768 09 12</td>
 <td>81.7%</td>
-<td>81.9%</td>
-<td>±0.0</td>
+<td>82.0%</td>
+<td>+0.2</td>
 </tr>
 </tbody>
 </table>
@@ -620,7 +620,7 @@ a { color: #1858a7; }
 <li><strong>Collection dates</strong>: naive and guided runs were collected weeks apart (Section 8).</li>
 <li><strong>The <code>?</code> convention</strong>: only the guided prompt asks for <code>?</code> in place of unreadable characters. The scoring is the same in both conditions; how <code>?</code> is scored, and how often each condition used it, is in <a href="eval_guidelines.html#naive-vs-guided-prompt-differences">Section 6 of the evaluation guidelines</a>.</li>
 <li><strong>Not-applicable questions</strong>: a correctly blank Q5, Q10, Q12 or Q22 scores 1.0 and counts in the mean, while a correctly blank Q2 or Q21 is left out of the mean. A model that answers a question that does not apply scores 0.</li>
-<li><strong>Scoring changes</strong>: on 2026-08-16 a year given for a page with no date became wrong (it had been left unscored); on 2026-11-15 Q10, Q12 and Q22 changed from recall to F1, so extra entries now lower the score. Every figure here uses the current scoring.</li>
+<li><strong>Scoring changes</strong>: on 2026-08-16 a year given for a page with no date became wrong (it had been left unscored); on 2026-11-15 Q10, Q12 and Q22 changed from recall to F1, so extra entries now lower the score; on 2026-12-30 24 ground-truth values on 14 pages were corrected, curly and straight apostrophes became the same, and four spellings were added to the <a href="eval_guidelines.html">accepted equivalents</a>. Every figure here uses the current scoring.</li>
 <li><strong>Guidance revision</strong>: the guided runs here used the revised expert guidance. Earlier runs under the original guidance are compared with them on <a href="guidance_revision.html">Guidance Revision: Before vs After</a>, with both sets scored under the current rules.</li>
 </ul>
 <hr />

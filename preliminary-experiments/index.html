@@ -47,7 +47,8 @@ description: Two experiments on 18th-century Venetian archival records, rerun wi
 <p class="sub">Claude Opus 5.6 &middot; Claude Fable 5.2 &middot; Gemini 4 Carbon &middot; Gemini Helium &middot; GPT-6.3 Astra</p>
 <p class="intro">
   The two experiments from our <a href="{{ '/preliminary-work/' | relative_url }}">preliminary work</a>,
-  run again on five newer models with the same prompts and the same scoring.
+  run again on five newer models with the same prompts and scoring rules.
+  The Part I ground truth was corrected on 2026-12-30; the <a href="{{ '/preliminary-experiments/compare-old-new.html' | relative_url }}#scoring-changes">comparison page</a> explains the changes.
   Each results page gives the date it was generated and the date its data was collected.
 </p>
 <ul class="report-list">
@@ -131,6 +132,12 @@ description: Two experiments on 18th-century Venetian archival records, rerun wi
     <div class="report-main">
       <div class="report-title"><a href="{{ '/preliminary-experiments/Q10.html' | relative_url }}">Q10: The Two Words after &ldquo;con&rdquo;, Claude Opus 5.6</a></div>
       <div class="desc">Every phrase Claude Opus 5.6 returned on each page, naive and guided beside the ground truth, with the runs that differed and the score.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/transcription_runs.html' | relative_url }}">Transcription Answers: Best and Worst Runs, All Ten Models</a></div>
+      <div class="desc">Every answer to Q10, Q12 and Q22 in each model&rsquo;s best and worst run, naive and guided, beside the ground truth. Includes the original models.</div>
     </div>
   </li>
   <li>

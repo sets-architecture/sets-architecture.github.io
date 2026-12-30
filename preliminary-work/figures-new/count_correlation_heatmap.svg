@@ -1,0 +1,570 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1332 474" width="1332" height="474" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1332" height="474" fill="#ffffff"/>
+<text x="470.0" y="18" text-anchor="middle" font-size="14" font-weight="600">Exact-match accuracy</text>
+<text x="254.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude</text>
+<text x="227.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="281.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="362.0" y="44" text-anchor="middle" font-size="11" font-weight="600">GPT</text>
+<text x="335.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="389.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="470.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini 2.5</text>
+<text x="443.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="497.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="578.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini 3.1</text>
+<text x="551.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="605.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="686.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude (thinking)</text>
+<text x="659.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="713.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="6" y="91.0" font-size="12" font-weight="600">Counting</text>
+<text x="14" y="113.0" font-size="11.5">Q7 Archivist marks</text>
+<rect x="200" y="98" width="54" height="22" fill="#de5354" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q7: rho -0.80, p 0.000</title></rect>
+<text x="227.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.80</text>
+<rect x="254" y="98" width="54" height="22" fill="#e88384" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q7: rho -0.57, p 0.000</title></rect>
+<text x="281.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.57</text>
+<rect x="308" y="98" width="54" height="22" fill="#e26666" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q7: rho -0.71, p 0.000</title></rect>
+<text x="335.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.71</text>
+<rect x="362" y="98" width="54" height="22" fill="#de5353" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q7: rho -0.80, p 0.000</title></rect>
+<text x="389.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.80</text>
+<rect x="416" y="98" width="54" height="22" fill="#fbe8e8" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q7: rho -0.11, p 0.510</title></rect>
+<text x="443.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.11</text>
+<rect x="470" y="98" width="54" height="22" fill="#f5c9ca" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q7: rho -0.25, p 0.128</title></rect>
+<text x="497.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.25</text>
+<rect x="524" y="98" width="54" height="22" fill="#ec9d9e" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q7: rho -0.45, p 0.004</title></rect>
+<text x="551.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.45</text>
+<rect x="578" y="98" width="54" height="22" fill="#e67c7d" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q7: rho -0.61, p 0.000</title></rect>
+<text x="605.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.61</text>
+<rect x="632" y="98" width="54" height="22" fill="#e78081" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q7: rho -0.59, p 0.000</title></rect>
+<text x="659.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.59</text>
+<rect x="686" y="98" width="54" height="22" fill="#e26768" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q7: rho -0.70, p 0.000</title></rect>
+<text x="713.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.70</text>
+<text x="14" y="135.0" font-size="11.5">Q8 Quondam count</text>
+<rect x="200" y="120" width="54" height="22" fill="#e67979" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q8: rho -0.62, p 0.000</title></rect>
+<text x="227.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.62</text>
+<rect x="254" y="120" width="54" height="22" fill="#e05b5c" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q8: rho -0.76, p 0.000</title></rect>
+<text x="281.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.76</text>
+<rect x="308" y="120" width="54" height="22" fill="#e26868" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q8: rho -0.70, p 0.000</title></rect>
+<text x="335.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.70</text>
+<rect x="362" y="120" width="54" height="22" fill="#e36a6a" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q8: rho -0.69, p 0.000</title></rect>
+<text x="389.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.69</text>
+<rect x="416" y="120" width="54" height="22" fill="#e47273" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q8: rho -0.65, p 0.000</title></rect>
+<text x="443.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.65</text>
+<rect x="470" y="120" width="54" height="22" fill="#e67d7d" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q8: rho -0.60, p 0.000</title></rect>
+<text x="497.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.60</text>
+<rect x="524" y="120" width="54" height="22" fill="#f2baba" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q8: rho -0.32, p 0.046</title></rect>
+<text x="551.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.32</text>
+<rect x="578" y="120" width="54" height="22" fill="#ed9e9f" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q8: rho -0.45, p 0.004</title></rect>
+<text x="605.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.45</text>
+<rect x="632" y="120" width="54" height="22" fill="#e57778" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q8: rho -0.63, p 0.000</title></rect>
+<text x="659.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.63</text>
+<rect x="686" y="120" width="54" height="22" fill="#e05c5c" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q8: rho -0.76, p 0.000</title></rect>
+<text x="713.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.76</text>
+<text x="14" y="157.0" font-size="11.5">Q9 Con count</text>
+<rect x="200" y="142" width="54" height="22" fill="#ed9fa0" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q9: rho -0.44, p 0.005</title></rect>
+<text x="227.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.44</text>
+<rect x="254" y="142" width="54" height="22" fill="#e05c5d" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q9: rho -0.76, p 0.000</title></rect>
+<text x="281.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.76</text>
+<rect x="308" y="142" width="54" height="22" fill="#e57475" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q9: rho -0.64, p 0.000</title></rect>
+<text x="335.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.64</text>
+<rect x="362" y="142" width="54" height="22" fill="#e78182" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q9: rho -0.58, p 0.000</title></rect>
+<text x="389.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.58</text>
+<rect x="416" y="142" width="54" height="22" fill="#f4c6c7" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q9: rho -0.26, p 0.108</title></rect>
+<text x="443.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.26</text>
+<rect x="470" y="142" width="54" height="22" fill="#f4c6c6" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q9: rho -0.27, p 0.102</title></rect>
+<text x="497.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.27</text>
+<rect x="524" y="142" width="54" height="22" fill="#e57576" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q9: rho -0.64, p 0.000</title></rect>
+<text x="551.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.64</text>
+<rect x="578" y="142" width="54" height="22" fill="#dd4d4e" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q9: rho -0.83, p 0.000</title></rect>
+<text x="605.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.83</text>
+<rect x="632" y="142" width="54" height="22" fill="#eb9898" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q9: rho -0.48, p 0.002</title></rect>
+<text x="659.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.48</text>
+<rect x="686" y="142" width="54" height="22" fill="#e78282" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q9: rho -0.58, p 0.000</title></rect>
+<text x="713.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.58</text>
+<text x="14" y="179.0" font-size="11.5">Q11 E conjunction count</text>
+<rect x="200" y="164" width="54" height="22" fill="#f2babb" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q11: rho -0.32, p 0.049</title></rect>
+<text x="227.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.32</text>
+<rect x="254" y="164" width="54" height="22" fill="#efabac" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q11: rho -0.39, p 0.015</title></rect>
+<text x="281.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.39</text>
+<rect x="308" y="164" width="54" height="22" fill="#df5556" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q11: rho -0.79, p 0.000</title></rect>
+<text x="335.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.79</text>
+<rect x="362" y="164" width="54" height="22" fill="#df5555" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q11: rho -0.79, p 0.000</title></rect>
+<text x="389.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.79</text>
+<rect x="416" y="164" width="54" height="22" fill="#fcf2f2" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q11: rho -0.06, p 0.712</title></rect>
+<text x="443.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.06</text>
+<rect x="470" y="164" width="54" height="22" fill="#fcf1f1" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q11: rho -0.06, p 0.700</title></rect>
+<text x="497.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.06</text>
+<rect x="524" y="164" width="54" height="22" fill="#e47071" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q11: rho -0.66, p 0.000</title></rect>
+<text x="551.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.66</text>
+<rect x="578" y="164" width="54" height="22" fill="#e16061" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q11: rho -0.74, p 0.000</title></rect>
+<text x="605.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.74</text>
+<rect x="632" y="164" width="54" height="22" fill="#e88889" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q11: rho -0.55, p 0.000</title></rect>
+<text x="659.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.55</text>
+<rect x="686" y="164" width="54" height="22" fill="#ec9999" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q11: rho -0.47, p 0.002</title></rect>
+<text x="713.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.47</text>
+<text x="14" y="201.0" font-size="11.5">Q13 Named travelers</text>
+<rect x="200" y="186" width="54" height="22" fill="#efadae" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q13: rho -0.38, p 0.018</title></rect>
+<text x="227.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.38</text>
+<rect x="254" y="186" width="54" height="22" fill="#fdf2f2" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q13: rho -0.06, p 0.722</title></rect>
+<text x="281.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.06</text>
+<rect x="308" y="186" width="54" height="22" fill="#ea9192" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q13: rho -0.51, p 0.001</title></rect>
+<text x="335.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.51</text>
+<rect x="362" y="186" width="54" height="22" fill="#ed9fa0" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q13: rho -0.44, p 0.005</title></rect>
+<text x="389.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.44</text>
+<rect x="416" y="186" width="54" height="22" fill="#f5cccc" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q13: rho -0.24, p 0.148</title></rect>
+<text x="443.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.24</text>
+<rect x="470" y="186" width="54" height="22" fill="#f1b5b6" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q13: rho -0.34, p 0.034</title></rect>
+<text x="497.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.34</text>
+<rect x="524" y="186" width="54" height="22" fill="#eda1a2" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q13: rho -0.43, p 0.006</title></rect>
+<text x="551.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.43</text>
+<rect x="578" y="186" width="54" height="22" fill="#efa8a9" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q13: rho -0.40, p 0.011</title></rect>
+<text x="605.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.40</text>
+<rect x="632" y="186" width="54" height="22" fill="#dd4a4b" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q13: rho -0.84, p 0.000</title></rect>
+<text x="659.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.84</text>
+<rect x="686" y="186" width="54" height="22" fill="#de4f50" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q13: rho -0.81, p 0.000</title></rect>
+<text x="713.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.81</text>
+<text x="14" y="223.0" font-size="11.5">Q14 Unnamed travelers</text>
+<rect x="200" y="208" width="54" height="22" fill="#f5c9c9" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q14: rho -0.25, p 0.122</title></rect>
+<text x="227.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.25</text>
+<rect x="254" y="208" width="54" height="22" fill="#f3c1c2" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q14: rho -0.29, p 0.078</title></rect>
+<text x="281.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.29</text>
+<rect x="308" y="208" width="54" height="22" fill="#eb9596" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q14: rho -0.49, p 0.002</title></rect>
+<text x="335.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.49</text>
+<rect x="362" y="208" width="54" height="22" fill="#eb9797" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q14: rho -0.48, p 0.002</title></rect>
+<text x="389.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.48</text>
+<rect x="416" y="208" width="54" height="22" fill="#f0b1b1" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q14: rho -0.36, p 0.023</title></rect>
+<text x="443.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.36</text>
+<rect x="470" y="208" width="54" height="22" fill="#eea6a6" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q14: rho -0.41, p 0.009</title></rect>
+<text x="497.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.41</text>
+<rect x="524" y="208" width="54" height="22" fill="#e57475" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q14: rho -0.64, p 0.000</title></rect>
+<text x="551.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.64</text>
+<rect x="578" y="208" width="54" height="22" fill="#e9898a" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q14: rho -0.54, p 0.000</title></rect>
+<text x="605.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.54</text>
+<rect x="632" y="208" width="54" height="22" fill="#e57979" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q14: rho -0.62, p 0.000</title></rect>
+<text x="659.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.62</text>
+<rect x="686" y="208" width="54" height="22" fill="#e78080" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q14: rho -0.59, p 0.000</title></rect>
+<text x="713.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.59</text>
+<text x="14" y="245.0" font-size="11.5">Q15 Places of origin</text>
+<rect x="200" y="230" width="54" height="22" fill="#ed9f9f" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q15: rho -0.45, p 0.004</title></rect>
+<text x="227.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.45</text>
+<rect x="254" y="230" width="54" height="22" fill="#eea5a6" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q15: rho -0.42, p 0.008</title></rect>
+<text x="281.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.42</text>
+<rect x="308" y="230" width="54" height="22" fill="#eb9495" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q15: rho -0.49, p 0.001</title></rect>
+<text x="335.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.49</text>
+<rect x="362" y="230" width="54" height="22" fill="#e98a8a" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q15: rho -0.54, p 0.000</title></rect>
+<text x="389.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.54</text>
+<rect x="416" y="230" width="54" height="22" fill="#eea7a7" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q15: rho -0.41, p 0.010</title></rect>
+<text x="443.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.41</text>
+<rect x="470" y="230" width="54" height="22" fill="#fae6e6" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q15: rho -0.12, p 0.474</title></rect>
+<text x="497.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.12</text>
+<rect x="524" y="230" width="54" height="22" fill="#f6cdcd" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q15: rho -0.23, p 0.157</title></rect>
+<text x="551.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.23</text>
+<rect x="578" y="230" width="54" height="22" fill="#eea4a4" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q15: rho -0.42, p 0.007</title></rect>
+<text x="605.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.42</text>
+<rect x="632" y="230" width="54" height="22" fill="#db4243" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q15: rho -0.87, p 0.000</title></rect>
+<text x="659.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.87</text>
+<rect x="686" y="230" width="54" height="22" fill="#e15f60" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q15: rho -0.74, p 0.000</title></rect>
+<text x="713.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.74</text>
+<text x="14" y="267.0" font-size="11.5">Q16 Unique places of stay</text>
+<rect x="200" y="252" width="54" height="22" fill="#eea5a6" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q16: rho -0.42, p 0.009</title></rect>
+<text x="227.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.42</text>
+<rect x="254" y="252" width="54" height="22" fill="#f1b5b5" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q16: rho -0.34, p 0.032</title></rect>
+<text x="281.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.34</text>
+<rect x="308" y="252" width="54" height="22" fill="#e67a7b" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q16: rho -0.62, p 0.000</title></rect>
+<text x="335.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.62</text>
+<rect x="362" y="252" width="54" height="22" fill="#efa8a9" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q16: rho -0.40, p 0.011</title></rect>
+<text x="389.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.40</text>
+<rect x="416" y="252" width="54" height="22" fill="#f9dede" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q16: rho -0.15, p 0.353</title></rect>
+<text x="443.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.15</text>
+<rect x="470" y="252" width="54" height="22" fill="#f6d2d2" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q16: rho -0.21, p 0.203</title></rect>
+<text x="497.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.21</text>
+<rect x="524" y="252" width="54" height="22" fill="#f1b3b4" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q16: rho -0.35, p 0.028</title></rect>
+<text x="551.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.35</text>
+<rect x="578" y="252" width="54" height="22" fill="#f2babb" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q16: rho -0.32, p 0.048</title></rect>
+<text x="605.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.32</text>
+<rect x="632" y="252" width="54" height="22" fill="#e05e5f" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q16: rho -0.75, p 0.000</title></rect>
+<text x="659.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.75</text>
+<rect x="686" y="252" width="54" height="22" fill="#eda1a2" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q16: rho -0.43, p 0.006</title></rect>
+<text x="713.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.43</text>
+<text x="14" y="289.0" font-size="11.5">Q18 Stay w/ person name</text>
+<rect x="200" y="274" width="54" height="22" fill="#e78383" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q18: rho -0.58, p 0.000</title></rect>
+<text x="227.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.58</text>
+<rect x="254" y="274" width="54" height="22" fill="#fcf1f2" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q18: rho -0.06, p 0.704</title></rect>
+<text x="281.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.06</text>
+<rect x="308" y="274" width="54" height="22" fill="#adcde4" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q18: rho +0.36, p 0.023</title></rect>
+<text x="335.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.36</text>
+<rect x="362" y="274" width="54" height="22" fill="#fffefe" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q18: rho -0.00, p 0.986</title></rect>
+<text x="389.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.00</text>
+<rect x="416" y="274" width="54" height="22" fill="#fbeaea" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q18: rho -0.10, p 0.551</title></rect>
+<text x="443.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.10</text>
+<rect x="470" y="274" width="54" height="22" fill="#f9e0e0" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q18: rho -0.14, p 0.384</title></rect>
+<text x="497.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.14</text>
+<rect x="524" y="274" width="54" height="22" fill="#eda1a2" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q18: rho -0.43, p 0.006</title></rect>
+<text x="551.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.43</text>
+<rect x="578" y="274" width="54" height="22" fill="#ea9090" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q18: rho -0.52, p 0.001</title></rect>
+<text x="605.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.52</text>
+<rect x="632" y="274" width="54" height="22" fill="#e88586" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q18: rho -0.56, p 0.000</title></rect>
+<text x="659.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.56</text>
+<rect x="686" y="274" width="54" height="22" fill="#f0b2b2" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q18: rho -0.36, p 0.026</title></rect>
+<text x="713.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.36</text>
+<text x="14" y="311.0" font-size="11.5">Q19 Bracket total</text>
+<rect x="200" y="296" width="54" height="22" fill="#f3c2c2" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q19: rho -0.28, p 0.080</title></rect>
+<text x="227.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.28</text>
+<rect x="254" y="296" width="54" height="22" fill="#ea8f8f" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q19: rho -0.52, p 0.001</title></rect>
+<text x="281.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.52</text>
+<rect x="308" y="296" width="54" height="22" fill="#df5757" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q19: rho -0.78, p 0.000</title></rect>
+<text x="335.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.78</text>
+<rect x="362" y="296" width="54" height="22" fill="#e47070" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q19: rho -0.66, p 0.000</title></rect>
+<text x="389.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.66</text>
+<rect x="416" y="296" width="54" height="22" fill="#f4f8fb" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q19: rho +0.05, p 0.770</title></rect>
+<text x="443.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.05</text>
+<rect x="470" y="296" width="54" height="22" fill="#fefafa" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q19: rho -0.02, p 0.898</title></rect>
+<text x="497.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.02</text>
+<rect x="524" y="296" width="54" height="22" fill="#f4c4c4" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q19: rho -0.27, p 0.093</title></rect>
+<text x="551.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.27</text>
+<rect x="578" y="296" width="54" height="22" fill="#f4c4c4" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q19: rho -0.27, p 0.092</title></rect>
+<text x="605.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.27</text>
+<rect x="632" y="296" width="54" height="22" fill="#ec9c9c" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q19: rho -0.46, p 0.003</title></rect>
+<text x="659.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.46</text>
+<rect x="686" y="296" width="54" height="22" fill="#e98d8d" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q19: rho -0.53, p 0.001</title></rect>
+<text x="713.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.53</text>
+<text x="6" y="333.0" font-size="12" font-weight="600">Counting + Spatial location</text>
+<text x="14" y="355.0" font-size="11.5">Q17 Stay per column</text>
+<rect x="200" y="340" width="54" height="22" fill="#ea8f90" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q17: rho -0.52, p 0.001</title></rect>
+<text x="227.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.52</text>
+<rect x="254" y="340" width="54" height="22" fill="#eb9697" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q17: rho -0.48, p 0.002</title></rect>
+<text x="281.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.48</text>
+<rect x="308" y="340" width="54" height="22" fill="#efaaaa" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q17: rho -0.39, p 0.013</title></rect>
+<text x="335.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.39</text>
+<rect x="362" y="340" width="54" height="22" fill="#eb9494" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q17: rho -0.50, p 0.001</title></rect>
+<text x="389.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.50</text>
+<rect x="416" y="340" width="54" height="22" fill="#fceeee" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q17: rho -0.08, p 0.626</title></rect>
+<text x="443.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<rect x="470" y="340" width="54" height="22" fill="#fdf5f5" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q17: rho -0.05, p 0.778</title></rect>
+<text x="497.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.05</text>
+<rect x="524" y="340" width="54" height="22" fill="#f5cbcc" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q17: rho -0.24, p 0.142</title></rect>
+<text x="551.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.24</text>
+<rect x="578" y="340" width="54" height="22" fill="#efabab" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q17: rho -0.39, p 0.014</title></rect>
+<text x="605.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.39</text>
+<rect x="632" y="340" width="54" height="22" fill="#ea8f8f" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q17: rho -0.52, p 0.001</title></rect>
+<text x="659.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.52</text>
+<rect x="686" y="340" width="54" height="22" fill="#ea9091" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q17: rho -0.51, p 0.001</title></rect>
+<text x="713.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.51</text>
+<text x="14" y="377.0" font-size="11.5">Q20 Brackets per column</text>
+<rect x="200" y="362" width="54" height="22" fill="#eea6a6" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q20: rho -0.41, p 0.009</title></rect>
+<text x="227.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.41</text>
+<rect x="254" y="362" width="54" height="22" fill="#e57475" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q20: rho -0.64, p 0.000</title></rect>
+<text x="281.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.64</text>
+<rect x="308" y="362" width="54" height="22" fill="#de5252" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q20: rho -0.80, p 0.000</title></rect>
+<text x="335.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.80</text>
+<rect x="362" y="362" width="54" height="22" fill="#e16262" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q20: rho -0.73, p 0.000</title></rect>
+<text x="389.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.73</text>
+<rect x="416" y="362" width="54" height="22" fill="#fefafa" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q20: rho -0.02, p 0.893</title></rect>
+<text x="443.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.02</text>
+<rect x="470" y="362" width="54" height="22" fill="#fdf7f7" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q20: rho -0.04, p 0.825</title></rect>
+<text x="497.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.04</text>
+<rect x="524" y="362" width="54" height="22" fill="#f4c4c4" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q20: rho -0.27, p 0.093</title></rect>
+<text x="551.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.27</text>
+<rect x="578" y="362" width="54" height="22" fill="#f4c4c4" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q20: rho -0.27, p 0.092</title></rect>
+<text x="605.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.27</text>
+<rect x="632" y="362" width="54" height="22" fill="#ea9191" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q20: rho -0.51, p 0.001</title></rect>
+<text x="659.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.51</text>
+<rect x="686" y="362" width="54" height="22" fill="#e57474" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q20: rho -0.64, p 0.000</title></rect>
+<text x="713.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.64</text>
+<line x1="308" y1="30" x2="308" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="416" y1="30" x2="416" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="524" y1="30" x2="524" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="632" y1="30" x2="632" y2="384" stroke="#444444" stroke-width="1"/>
+<text x="1046.0" y="18" text-anchor="middle" font-size="14" font-weight="600">Relative error</text>
+<text x="830.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude</text>
+<text x="803.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="857.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="938.0" y="44" text-anchor="middle" font-size="11" font-weight="600">GPT</text>
+<text x="911.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="965.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="1046.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini 2.5</text>
+<text x="1019.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="1073.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="1154.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Gemini 3.1</text>
+<text x="1127.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="1181.0" y="64" text-anchor="middle" font-size="11">G</text>
+<text x="1262.0" y="44" text-anchor="middle" font-size="11" font-weight="600">Claude (thinking)</text>
+<text x="1235.0" y="64" text-anchor="middle" font-size="11">N</text>
+<text x="1289.0" y="64" text-anchor="middle" font-size="11">G</text>
+<rect x="776" y="98" width="54" height="22" fill="#e15e5f" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q7: rho +0.74, p 0.000</title></rect>
+<text x="803.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.74</text>
+<rect x="830" y="98" width="54" height="22" fill="#e98c8c" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q7: rho +0.53, p 0.000</title></rect>
+<text x="857.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.53</text>
+<rect x="884" y="98" width="54" height="22" fill="#e57575" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q7: rho +0.64, p 0.000</title></rect>
+<text x="911.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.64</text>
+<rect x="938" y="98" width="54" height="22" fill="#e26566" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q7: rho +0.71, p 0.000</title></rect>
+<text x="965.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.71</text>
+<rect x="992" y="98" width="54" height="22" fill="#e2edf5" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q7: rho -0.13, p 0.430</title></rect>
+<text x="1019.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.13</text>
+<rect x="1046" y="98" width="54" height="22" fill="#f8dada" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q7: rho +0.17, p 0.294</title></rect>
+<text x="1073.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.17</text>
+<rect x="1100" y="98" width="54" height="22" fill="#f0b0b0" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q7: rho +0.37, p 0.022</title></rect>
+<text x="1127.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.37</text>
+<rect x="1154" y="98" width="54" height="22" fill="#e88787" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q7: rho +0.56, p 0.000</title></rect>
+<text x="1181.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.56</text>
+<rect x="1208" y="98" width="54" height="22" fill="#efa9aa" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q7: rho +0.40, p 0.012</title></rect>
+<text x="1235.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.40</text>
+<rect x="1262" y="98" width="54" height="22" fill="#e78282" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q7: rho +0.58, p 0.000</title></rect>
+<text x="1289.0" y="113.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.58</text>
+<rect x="776" y="120" width="54" height="22" fill="#f1b3b3" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q8: rho +0.35, p 0.028</title></rect>
+<text x="803.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.35</text>
+<rect x="830" y="120" width="54" height="22" fill="#eb9798" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q8: rho +0.48, p 0.002</title></rect>
+<text x="857.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.48</text>
+<rect x="884" y="120" width="54" height="22" fill="#efa8a9" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q8: rho +0.40, p 0.011</title></rect>
+<text x="911.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.40</text>
+<rect x="938" y="120" width="54" height="22" fill="#e36a6a" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q8: rho +0.69, p 0.000</title></rect>
+<text x="965.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.69</text>
+<rect x="992" y="120" width="54" height="22" fill="#f2bbbc" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q8: rho +0.31, p 0.052</title></rect>
+<text x="1019.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.31</text>
+<rect x="1046" y="120" width="54" height="22" fill="#efacac" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q8: rho +0.39, p 0.015</title></rect>
+<text x="1073.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.39</text>
+<rect x="1100" y="120" width="54" height="22" fill="#f6cece" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q8: rho +0.23, p 0.161</title></rect>
+<text x="1127.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="1154" y="120" width="54" height="22" fill="#f8d8d8" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q8: rho +0.18, p 0.267</title></rect>
+<text x="1181.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.18</text>
+<rect x="1208" y="120" width="54" height="22" fill="#fefafa" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q8: rho +0.02, p 0.888</title></rect>
+<text x="1235.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.02</text>
+<rect x="1262" y="120" width="54" height="22" fill="#ea9393" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q8: rho +0.50, p 0.001</title></rect>
+<text x="1289.0" y="135.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.50</text>
+<rect x="776" y="142" width="54" height="22" fill="#f7d4d4" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q9: rho +0.20, p 0.224</title></rect>
+<text x="803.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.20</text>
+<rect x="830" y="142" width="54" height="22" fill="#e36d6d" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q9: rho +0.68, p 0.000</title></rect>
+<text x="857.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.68</text>
+<rect x="884" y="142" width="54" height="22" fill="#fceeef" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q9: rho +0.08, p 0.644</title></rect>
+<text x="911.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.08</text>
+<rect x="938" y="142" width="54" height="22" fill="#f5c9c9" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q9: rho +0.25, p 0.123</title></rect>
+<text x="965.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.25</text>
+<rect x="992" y="142" width="54" height="22" fill="#fbe8e8" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q9: rho +0.11, p 0.510</title></rect>
+<text x="1019.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.11</text>
+<rect x="1046" y="142" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q9: rho +0.10, p 0.545</title></rect>
+<text x="1073.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.10</text>
+<rect x="1100" y="142" width="54" height="22" fill="#e57677" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q9: rho +0.63, p 0.000</title></rect>
+<text x="1127.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.63</text>
+<rect x="1154" y="142" width="54" height="22" fill="#dd4d4e" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q9: rho +0.82, p 0.000</title></rect>
+<text x="1181.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.82</text>
+<rect x="1208" y="142" width="54" height="22" fill="#f1b6b7" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q9: rho +0.34, p 0.036</title></rect>
+<text x="1235.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.34</text>
+<rect x="1262" y="142" width="54" height="22" fill="#ed9e9e" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q9: rho +0.45, p 0.004</title></rect>
+<text x="1289.0" y="157.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.45</text>
+<rect x="776" y="164" width="54" height="22" fill="#cadfed" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q11: rho -0.24, p 0.144</title></rect>
+<text x="803.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.24</text>
+<rect x="830" y="164" width="54" height="22" fill="#e1edf5" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q11: rho -0.13, p 0.417</title></rect>
+<text x="857.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.13</text>
+<rect x="884" y="164" width="54" height="22" fill="#f4c5c5" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q11: rho +0.27, p 0.100</title></rect>
+<text x="911.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.27</text>
+<rect x="938" y="164" width="54" height="22" fill="#eb9797" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q11: rho +0.48, p 0.002</title></rect>
+<text x="965.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.48</text>
+<rect x="992" y="164" width="54" height="22" fill="#a1c6e0" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q11: rho -0.42, p 0.008</title></rect>
+<text x="1019.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.42</text>
+<rect x="1046" y="164" width="54" height="22" fill="#c9deed" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q11: rho -0.24, p 0.138</title></rect>
+<text x="1073.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.24</text>
+<rect x="1100" y="164" width="54" height="22" fill="#e67b7c" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q11: rho +0.61, p 0.000</title></rect>
+<text x="1127.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.61</text>
+<rect x="1154" y="164" width="54" height="22" fill="#e57475" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q11: rho +0.64, p 0.000</title></rect>
+<text x="1181.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.64</text>
+<rect x="1208" y="164" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q11: rho +0.10, p 0.536</title></rect>
+<text x="1235.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.10</text>
+<rect x="1262" y="164" width="54" height="22" fill="#fef7f7" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q11: rho +0.04, p 0.830</title></rect>
+<text x="1289.0" y="179.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.04</text>
+<rect x="776" y="186" width="54" height="22" fill="#e7f0f7" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q13: rho -0.11, p 0.512</title></rect>
+<text x="803.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.11</text>
+<rect x="830" y="186" width="54" height="22" fill="#8bb9d8" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q13: rho -0.52, p 0.001</title></rect>
+<text x="857.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.52</text>
+<rect x="884" y="186" width="54" height="22" fill="#e88788" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q13: rho +0.56, p 0.000</title></rect>
+<text x="911.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.56</text>
+<rect x="938" y="186" width="54" height="22" fill="#fbe8e8" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q13: rho +0.11, p 0.517</title></rect>
+<text x="965.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.11</text>
+<rect x="992" y="186" width="54" height="22" fill="#fdfefe" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q13: rho -0.01, p 0.948</title></rect>
+<text x="1019.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.01</text>
+<rect x="1046" y="186" width="54" height="22" fill="#fffefe" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q13: rho +0.00, p 0.983</title></rect>
+<text x="1073.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.00</text>
+<rect x="1100" y="186" width="54" height="22" fill="#e67e7e" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q13: rho +0.60, p 0.000</title></rect>
+<text x="1127.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.60</text>
+<rect x="1154" y="186" width="54" height="22" fill="#e88485" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q13: rho +0.57, p 0.000</title></rect>
+<text x="1181.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.57</text>
+<rect x="1208" y="186" width="54" height="22" fill="#e05d5e" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q13: rho +0.75, p 0.000</title></rect>
+<text x="1235.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.75</text>
+<rect x="1262" y="186" width="54" height="22" fill="#e36c6d" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q13: rho +0.68, p 0.000</title></rect>
+<text x="1289.0" y="201.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.68</text>
+<rect x="776" y="208" width="54" height="22" fill="#fbeaea" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q14: rho +0.10, p 0.561</title></rect>
+<text x="803.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.10</text>
+<rect x="830" y="208" width="54" height="22" fill="#fefeff" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q14: rho -0.00, p 0.980</title></rect>
+<text x="857.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.00</text>
+<rect x="884" y="208" width="54" height="22" fill="#fcefef" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q14: rho +0.07, p 0.660</title></rect>
+<text x="911.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.07</text>
+<rect x="938" y="208" width="54" height="22" fill="#f4c6c7" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q14: rho +0.26, p 0.106</title></rect>
+<text x="965.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.26</text>
+<rect x="992" y="208" width="54" height="22" fill="#fdf2f2" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q14: rho +0.06, p 0.725</title></rect>
+<text x="1019.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.06</text>
+<rect x="1046" y="208" width="54" height="22" fill="#f6cdce" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q14: rho +0.23, p 0.160</title></rect>
+<text x="1073.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="1100" y="208" width="54" height="22" fill="#ed9f9f" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q14: rho +0.45, p 0.004</title></rect>
+<text x="1127.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.45</text>
+<rect x="1154" y="208" width="54" height="22" fill="#eea7a7" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q14: rho +0.41, p 0.010</title></rect>
+<text x="1181.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.41</text>
+<rect x="1208" y="208" width="54" height="22" fill="#eb9394" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q14: rho +0.50, p 0.001</title></rect>
+<text x="1235.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.50</text>
+<rect x="1262" y="208" width="54" height="22" fill="#eda0a0" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q14: rho +0.44, p 0.005</title></rect>
+<text x="1289.0" y="223.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.44</text>
+<rect x="776" y="230" width="54" height="22" fill="#f6d0d0" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q15: rho +0.22, p 0.180</title></rect>
+<text x="803.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.22</text>
+<rect x="830" y="230" width="54" height="22" fill="#fbe9e9" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q15: rho +0.10, p 0.528</title></rect>
+<text x="857.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.10</text>
+<rect x="884" y="230" width="54" height="22" fill="#ea9293" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q15: rho +0.50, p 0.001</title></rect>
+<text x="911.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.50</text>
+<rect x="938" y="230" width="54" height="22" fill="#eda2a2" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q15: rho +0.43, p 0.006</title></rect>
+<text x="965.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.43</text>
+<rect x="992" y="230" width="54" height="22" fill="#fefcfc" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q15: rho +0.01, p 0.930</title></rect>
+<text x="1019.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.01</text>
+<rect x="1046" y="230" width="54" height="22" fill="#dbe9f3" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q15: rho -0.16, p 0.322</title></rect>
+<text x="1073.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.16</text>
+<rect x="1100" y="230" width="54" height="22" fill="#fcfdfe" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q15: rho -0.01, p 0.944</title></rect>
+<text x="1127.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.01</text>
+<rect x="1154" y="230" width="54" height="22" fill="#cfe2ef" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q15: rho -0.21, p 0.192</title></rect>
+<text x="1181.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.21</text>
+<rect x="1208" y="230" width="54" height="22" fill="#de5051" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q15: rho +0.81, p 0.000</title></rect>
+<text x="1235.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.81</text>
+<rect x="1262" y="230" width="54" height="22" fill="#ea9091" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q15: rho +0.51, p 0.001</title></rect>
+<text x="1289.0" y="245.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.51</text>
+<rect x="776" y="252" width="54" height="22" fill="#f7d5d5" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q16: rho +0.19, p 0.239</title></rect>
+<text x="803.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.19</text>
+<rect x="830" y="252" width="54" height="22" fill="#fafcfd" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q16: rho -0.02, p 0.901</title></rect>
+<text x="857.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.02</text>
+<rect x="884" y="252" width="54" height="22" fill="#ea8f90" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q16: rho +0.52, p 0.001</title></rect>
+<text x="911.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.52</text>
+<rect x="938" y="252" width="54" height="22" fill="#f9dfdf" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q16: rho +0.15, p 0.366</title></rect>
+<text x="965.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.15</text>
+<rect x="992" y="252" width="54" height="22" fill="#fbfcfe" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q16: rho -0.02, p 0.909</title></rect>
+<text x="1019.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.02</text>
+<rect x="1046" y="252" width="54" height="22" fill="#fbecec" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q16: rho +0.09, p 0.588</title></rect>
+<text x="1073.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.09</text>
+<rect x="1100" y="252" width="54" height="22" fill="#f5cbcb" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q16: rho +0.24, p 0.138</title></rect>
+<text x="1127.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.24</text>
+<rect x="1154" y="252" width="54" height="22" fill="#f7d4d5" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q16: rho +0.20, p 0.228</title></rect>
+<text x="1181.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.20</text>
+<rect x="1208" y="252" width="54" height="22" fill="#e78080" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q16: rho +0.59, p 0.000</title></rect>
+<text x="1235.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.59</text>
+<rect x="1262" y="252" width="54" height="22" fill="#f6cece" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q16: rho +0.23, p 0.161</title></rect>
+<text x="1289.0" y="267.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.23</text>
+<rect x="776" y="274" width="54" height="22" fill="#f8dbdb" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q18: rho +0.17, p 0.311</title></rect>
+<text x="803.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.17</text>
+<rect x="830" y="274" width="54" height="22" fill="#bdd7e9" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q18: rho -0.29, p 0.070</title></rect>
+<text x="857.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.29</text>
+<rect x="884" y="274" width="54" height="22" fill="#5195c5" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q18: rho -0.78, p 0.000</title></rect>
+<text x="911.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.78</text>
+<rect x="938" y="274" width="54" height="22" fill="#66a2cc" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q18: rho -0.68, p 0.000</title></rect>
+<text x="965.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">-0.68</text>
+<rect x="992" y="274" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q18: rho -0.00, p 0.996</title></rect>
+<text x="1019.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.00</text>
+<rect x="1046" y="274" width="54" height="22" fill="#fbebeb" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q18: rho +0.09, p 0.577</title></rect>
+<text x="1073.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.09</text>
+<rect x="1100" y="274" width="54" height="22" fill="#f2baba" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q18: rho +0.32, p 0.047</title></rect>
+<text x="1127.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.32</text>
+<rect x="1154" y="274" width="54" height="22" fill="#efa8a9" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q18: rho +0.40, p 0.012</title></rect>
+<text x="1181.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.40</text>
+<rect x="1208" y="274" width="54" height="22" fill="#f4c6c6" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q18: rho +0.26, p 0.105</title></rect>
+<text x="1235.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.26</text>
+<rect x="1262" y="274" width="54" height="22" fill="#e6f0f7" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q18: rho -0.11, p 0.503</title></rect>
+<text x="1289.0" y="289.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.11</text>
+<rect x="776" y="296" width="54" height="22" fill="#edf4f9" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q19: rho -0.08, p 0.635</title></rect>
+<text x="803.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.08</text>
+<rect x="830" y="296" width="54" height="22" fill="#fef8f8" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q19: rho +0.03, p 0.849</title></rect>
+<text x="857.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.03</text>
+<rect x="884" y="296" width="54" height="22" fill="#e78080" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q19: rho +0.59, p 0.000</title></rect>
+<text x="911.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.59</text>
+<rect x="938" y="296" width="54" height="22" fill="#f2bcbd" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q19: rho +0.31, p 0.056</title></rect>
+<text x="965.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.31</text>
+<rect x="992" y="296" width="54" height="22" fill="#b1d0e5" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q19: rho -0.35, p 0.031</title></rect>
+<text x="1019.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.35</text>
+<rect x="1046" y="296" width="54" height="22" fill="#bdd7e9" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q19: rho -0.29, p 0.070</title></rect>
+<text x="1073.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.29</text>
+<rect x="1100" y="296" width="54" height="22" fill="#fae7e7" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q19: rho +0.11, p 0.500</title></rect>
+<text x="1127.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.11</text>
+<rect x="1154" y="296" width="54" height="22" fill="#f9e0e0" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q19: rho +0.14, p 0.386</title></rect>
+<text x="1181.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.14</text>
+<rect x="1208" y="296" width="54" height="22" fill="#fdfefe" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q19: rho -0.01, p 0.954</title></rect>
+<text x="1235.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.01</text>
+<rect x="1262" y="296" width="54" height="22" fill="#f6d0d1" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q19: rho +0.22, p 0.187</title></rect>
+<text x="1289.0" y="311.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.22</text>
+<rect x="776" y="340" width="54" height="22" fill="#f0afaf" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q17: rho +0.37, p 0.020</title></rect>
+<text x="803.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.37</text>
+<rect x="830" y="340" width="54" height="22" fill="#f6d2d2" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q17: rho +0.21, p 0.203</title></rect>
+<text x="857.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.21</text>
+<rect x="884" y="340" width="54" height="22" fill="#f8d8d8" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q17: rho +0.18, p 0.267</title></rect>
+<text x="911.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.18</text>
+<rect x="938" y="340" width="54" height="22" fill="#f0b0b0" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q17: rho +0.37, p 0.021</title></rect>
+<text x="965.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.37</text>
+<rect x="992" y="340" width="54" height="22" fill="#f5f9fc" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q17: rho -0.04, p 0.791</title></rect>
+<text x="1019.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.04</text>
+<rect x="1046" y="340" width="54" height="22" fill="#ffffff" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q17: rho -0.00, p 0.999</title></rect>
+<text x="1073.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.00</text>
+<rect x="1100" y="340" width="54" height="22" fill="#f9dede" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q17: rho +0.15, p 0.357</title></rect>
+<text x="1127.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.15</text>
+<rect x="1154" y="340" width="54" height="22" fill="#f2babb" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q17: rho +0.32, p 0.048</title></rect>
+<text x="1181.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.32</text>
+<rect x="1208" y="340" width="54" height="22" fill="#f5cccc" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q17: rho +0.24, p 0.145</title></rect>
+<text x="1235.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.24</text>
+<rect x="1262" y="340" width="54" height="22" fill="#f3c0c1" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q17: rho +0.29, p 0.074</title></rect>
+<text x="1289.0" y="355.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.29</text>
+<rect x="776" y="362" width="54" height="22" fill="#f1f7fa" stroke="#ffffff" stroke-width="1"><title>Claude Naive Q20: rho -0.06, p 0.708</title></rect>
+<text x="803.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.06</text>
+<rect x="830" y="362" width="54" height="22" fill="#fdf4f4" stroke="#ffffff" stroke-width="1"><title>Claude Guided Q20: rho +0.05, p 0.748</title></rect>
+<text x="857.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.05</text>
+<rect x="884" y="362" width="54" height="22" fill="#e57475" stroke="#ffffff" stroke-width="1"><title>GPT Naive Q20: rho +0.64, p 0.000</title></rect>
+<text x="911.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">+0.64</text>
+<rect x="938" y="362" width="54" height="22" fill="#f1b3b3" stroke="#ffffff" stroke-width="1"><title>GPT Guided Q20: rho +0.35, p 0.027</title></rect>
+<text x="965.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">+0.35</text>
+<rect x="992" y="362" width="54" height="22" fill="#b6d2e6" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Naive Q20: rho -0.33, p 0.042</title></rect>
+<text x="1019.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#444444" font-weight="700">-0.33</text>
+<rect x="1046" y="362" width="54" height="22" fill="#bed7e9" stroke="#ffffff" stroke-width="1"><title>Gemini 2.5 Guided Q20: rho -0.29, p 0.072</title></rect>
+<text x="1073.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">-0.29</text>
+<rect x="1100" y="362" width="54" height="22" fill="#fae7e7" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Naive Q20: rho +0.11, p 0.500</title></rect>
+<text x="1127.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.11</text>
+<rect x="1154" y="362" width="54" height="22" fill="#f9e0e0" stroke="#ffffff" stroke-width="1"><title>Gemini 3.1 Guided Q20: rho +0.14, p 0.386</title></rect>
+<text x="1181.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.14</text>
+<rect x="1208" y="362" width="54" height="22" fill="#fdf4f4" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Naive Q20: rho +0.05, p 0.752</title></rect>
+<text x="1235.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.05</text>
+<rect x="1262" y="362" width="54" height="22" fill="#f3c1c2" stroke="#ffffff" stroke-width="1"><title>Claude (thinking) Guided Q20: rho +0.29, p 0.078</title></rect>
+<text x="1289.0" y="377.0" text-anchor="middle" font-size="10.5" fill="#999999">+0.29</text>
+<line x1="884" y1="30" x2="884" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="992" y1="30" x2="992" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="1100" y1="30" x2="1100" y2="384" stroke="#444444" stroke-width="1"/>
+<line x1="1208" y1="30" x2="1208" y2="384" stroke="#444444" stroke-width="1"/>
+<rect x="608.0" y="414" width="10.5" height="12" fill="#267cb6"/>
+<rect x="618.0" y="414" width="10.5" height="12" fill="#3585bc"/>
+<rect x="628.0" y="414" width="10.5" height="12" fill="#448ec0"/>
+<rect x="638.0" y="414" width="10.5" height="12" fill="#5397c6"/>
+<rect x="648.0" y="414" width="10.5" height="12" fill="#62a0ca"/>
+<rect x="658.0" y="414" width="10.5" height="12" fill="#71a9d0"/>
+<rect x="668.0" y="414" width="10.5" height="12" fill="#80b2d4"/>
+<rect x="678.0" y="414" width="10.5" height="12" fill="#8fbbda"/>
+<rect x="688.0" y="414" width="10.5" height="12" fill="#9ec4de"/>
+<rect x="698.0" y="414" width="10.5" height="12" fill="#adcde4"/>
+<rect x="708.0" y="414" width="10.5" height="12" fill="#bcd6e8"/>
+<rect x="718.0" y="414" width="10.5" height="12" fill="#cbdfee"/>
+<rect x="728.0" y="414" width="10.5" height="12" fill="#dae8f2"/>
+<rect x="738.0" y="414" width="10.5" height="12" fill="#e9f1f8"/>
+<rect x="748.0" y="414" width="10.5" height="12" fill="#f8fafc"/>
+<rect x="758.0" y="414" width="10.5" height="12" fill="#fef8f8"/>
+<rect x="768.0" y="414" width="10.5" height="12" fill="#fbe9e9"/>
+<rect x="778.0" y="414" width="10.5" height="12" fill="#f8dbdb"/>
+<rect x="788.0" y="414" width="10.5" height="12" fill="#f5cdcd"/>
+<rect x="798.0" y="414" width="10.5" height="12" fill="#f3bebe"/>
+<rect x="808.0" y="414" width="10.5" height="12" fill="#f0b0b0"/>
+<rect x="818.0" y="414" width="10.5" height="12" fill="#eda1a2"/>
+<rect x="828.0" y="414" width="10.5" height="12" fill="#ea9394"/>
+<rect x="838.0" y="414" width="10.5" height="12" fill="#e88585"/>
+<rect x="848.0" y="414" width="10.5" height="12" fill="#e57677"/>
+<rect x="858.0" y="414" width="10.5" height="12" fill="#e26868"/>
+<rect x="868.0" y="414" width="10.5" height="12" fill="#e0595a"/>
+<rect x="878.0" y="414" width="10.5" height="12" fill="#dd4b4c"/>
+<rect x="888.0" y="414" width="10.5" height="12" fill="#da3d3e"/>
+<rect x="898.0" y="414" width="10.5" height="12" fill="#d72e2f"/>
+<text x="600.0" y="424" text-anchor="end" font-size="11">better as count rises</text>
+<text x="916.0" y="424" font-size="11">worse as count rises</text>
+<text x="758.0" y="444" text-anchor="middle" font-size="11">Cell value: Spearman rho across 39 pages · bold = p &lt; 0.05 · N = naive, G = guided</text>
+</svg>

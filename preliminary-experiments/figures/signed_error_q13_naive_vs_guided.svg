@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 617" width="1080" height="617" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1080" height="617" fill="#ffffff"/>
+<text x="56" y="39.8" text-anchor="end" font-size="9">p1</text>
+<text x="56" y="52.8" text-anchor="end" font-size="9">p2</text>
+<text x="56" y="65.8" text-anchor="end" font-size="9">p3</text>
+<text x="56" y="78.8" text-anchor="end" font-size="9">p4</text>
+<text x="56" y="91.8" text-anchor="end" font-size="9">p5</text>
+<text x="56" y="104.8" text-anchor="end" font-size="9">p6</text>
+<text x="56" y="117.8" text-anchor="end" font-size="9">p7</text>
+<text x="56" y="130.8" text-anchor="end" font-size="9">p8</text>
+<text x="56" y="143.8" text-anchor="end" font-size="9">p9</text>
+<text x="56" y="156.8" text-anchor="end" font-size="9">p10</text>
+<text x="56" y="169.8" text-anchor="end" font-size="9">p11</text>
+<text x="56" y="182.8" text-anchor="end" font-size="9">p12</text>
+<text x="56" y="195.8" text-anchor="end" font-size="9">p13</text>
+<text x="56" y="208.8" text-anchor="end" font-size="9">p14</text>
+<text x="56" y="221.8" text-anchor="end" font-size="9">p15</text>
+<text x="56" y="234.8" text-anchor="end" font-size="9">p16</text>
+<text x="56" y="247.8" text-anchor="end" font-size="9">p17</text>
+<text x="56" y="260.8" text-anchor="end" font-size="9">p18</text>
+<text x="56" y="273.8" text-anchor="end" font-size="9">p19</text>
+<text x="56" y="286.8" text-anchor="end" font-size="9">p20</text>
+<text x="56" y="299.8" text-anchor="end" font-size="9">p21</text>
+<text x="56" y="312.8" text-anchor="end" font-size="9">p22</text>
+<text x="56" y="325.8" text-anchor="end" font-size="9">p23</text>
+<text x="56" y="338.8" text-anchor="end" font-size="9">p24</text>
+<text x="56" y="351.8" text-anchor="end" font-size="9">p25</text>
+<text x="56" y="364.8" text-anchor="end" font-size="9">p26</text>
+<text x="56" y="377.8" text-anchor="end" font-size="9">p27</text>
+<text x="56" y="390.8" text-anchor="end" font-size="9">p28</text>
+<text x="56" y="403.8" text-anchor="end" font-size="9">p29</text>
+<text x="56" y="416.8" text-anchor="end" font-size="9">p30</text>
+<text x="56" y="429.8" text-anchor="end" font-size="9">p31</text>
+<text x="56" y="442.8" text-anchor="end" font-size="9">p32</text>
+<text x="56" y="455.8" text-anchor="end" font-size="9">p33</text>
+<text x="56" y="468.8" text-anchor="end" font-size="9">p34</text>
+<text x="56" y="481.8" text-anchor="end" font-size="9">p35</text>
+<text x="56" y="494.8" text-anchor="end" font-size="9">p36</text>
+<text x="56" y="507.8" text-anchor="end" font-size="9">p37</text>
+<text x="56" y="520.8" text-anchor="end" font-size="9">p38</text>
+<text x="56" y="533.8" text-anchor="end" font-size="9">p39</text>
+<text transform="translate(18,283.5) rotate(-90)" text-anchor="middle" font-size="14">Page ID</text>
+<text x="157.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude Opus 5.6</text>
+<line x1="62.0" y1="30" x2="62.0" y2="537" stroke="#eeeeee"/>
+<line x1="77.8" y1="30" x2="77.8" y2="537" stroke="#eeeeee"/>
+<line x1="93.7" y1="30" x2="93.7" y2="537" stroke="#eeeeee"/>
+<text x="93.7" y="550" text-anchor="middle" font-size="10">−12</text>
+<line x1="109.5" y1="30" x2="109.5" y2="537" stroke="#eeeeee"/>
+<line x1="125.3" y1="30" x2="125.3" y2="537" stroke="#eeeeee"/>
+<text x="125.3" y="550" text-anchor="middle" font-size="10">−6</text>
+<line x1="141.2" y1="30" x2="141.2" y2="537" stroke="#eeeeee"/>
+<text x="157.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="172.8" y1="30" x2="172.8" y2="537" stroke="#eeeeee"/>
+<line x1="188.7" y1="30" x2="188.7" y2="537" stroke="#eeeeee"/>
+<text x="188.7" y="550" text-anchor="middle" font-size="10">6</text>
+<line x1="204.5" y1="30" x2="204.5" y2="537" stroke="#eeeeee"/>
+<line x1="220.3" y1="30" x2="220.3" y2="537" stroke="#eeeeee"/>
+<text x="220.3" y="550" text-anchor="middle" font-size="10">12</text>
+<line x1="236.2" y1="30" x2="236.2" y2="537" stroke="#eeeeee"/>
+<line x1="252.0" y1="30" x2="252.0" y2="537" stroke="#eeeeee"/>
+<rect x="151.72" y="31.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p1 Naive: -1</title></rect>
+<rect x="157.00" y="148.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p10 Naive: +1</title></rect>
+<rect x="151.72" y="174.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p12 Naive: -1</title></rect>
+<rect x="155.94" y="226.30" width="1.06" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p16 Naive: -0.2</title></rect>
+<rect x="157.00" y="330.30" width="15.83" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p24 Naive: +3</title></rect>
+<rect x="144.33" y="421.30" width="12.67" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p31 Naive: -2.4</title></rect>
+<rect x="151.72" y="31.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p1 Guided: -1</title></rect>
+<rect x="157.00" y="148.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p10 Guided: +1</title></rect>
+<rect x="151.72" y="174.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p12 Guided: -1</title></rect>
+<rect x="157.00" y="330.30" width="15.83" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p24 Guided: +3</title></rect>
+<line x1="62" y1="537" x2="252" y2="537" stroke="#444444"/>
+<line x1="157.0" y1="30" x2="157.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="361.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude Fable 5.2</text>
+<line x1="266.0" y1="30" x2="266.0" y2="537" stroke="#eeeeee"/>
+<line x1="281.8" y1="30" x2="281.8" y2="537" stroke="#eeeeee"/>
+<line x1="297.7" y1="30" x2="297.7" y2="537" stroke="#eeeeee"/>
+<text x="297.7" y="550" text-anchor="middle" font-size="10">−12</text>
+<line x1="313.5" y1="30" x2="313.5" y2="537" stroke="#eeeeee"/>
+<line x1="329.3" y1="30" x2="329.3" y2="537" stroke="#eeeeee"/>
+<text x="329.3" y="550" text-anchor="middle" font-size="10">−6</text>
+<line x1="345.2" y1="30" x2="345.2" y2="537" stroke="#eeeeee"/>
+<text x="361.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="376.8" y1="30" x2="376.8" y2="537" stroke="#eeeeee"/>
+<line x1="392.7" y1="30" x2="392.7" y2="537" stroke="#eeeeee"/>
+<text x="392.7" y="550" text-anchor="middle" font-size="10">6</text>
+<line x1="408.5" y1="30" x2="408.5" y2="537" stroke="#eeeeee"/>
+<line x1="424.3" y1="30" x2="424.3" y2="537" stroke="#eeeeee"/>
+<text x="424.3" y="550" text-anchor="middle" font-size="10">12</text>
+<line x1="440.2" y1="30" x2="440.2" y2="537" stroke="#eeeeee"/>
+<line x1="456.0" y1="30" x2="456.0" y2="537" stroke="#eeeeee"/>
+<rect x="361.00" y="148.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p10 Naive: +1</title></rect>
+<rect x="355.72" y="174.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p12 Naive: -1</title></rect>
+<rect x="361.00" y="330.30" width="15.83" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p24 Naive: +3</title></rect>
+<rect x="361.00" y="460.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p34 Naive: +0.1</title></rect>
+<rect x="360.47" y="31.30" width="0.53" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p1 Guided: -0.1</title></rect>
+<rect x="361.00" y="148.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p10 Guided: +1</title></rect>
+<rect x="355.72" y="174.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p12 Guided: -1</title></rect>
+<rect x="361.00" y="330.30" width="15.83" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p24 Guided: +3</title></rect>
+<line x1="266" y1="537" x2="456" y2="537" stroke="#444444"/>
+<line x1="361.0" y1="30" x2="361.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="565.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini 4 Carbon</text>
+<line x1="470.0" y1="30" x2="470.0" y2="537" stroke="#eeeeee"/>
+<line x1="485.8" y1="30" x2="485.8" y2="537" stroke="#eeeeee"/>
+<line x1="501.7" y1="30" x2="501.7" y2="537" stroke="#eeeeee"/>
+<text x="501.7" y="550" text-anchor="middle" font-size="10">−12</text>
+<line x1="517.5" y1="30" x2="517.5" y2="537" stroke="#eeeeee"/>
+<line x1="533.3" y1="30" x2="533.3" y2="537" stroke="#eeeeee"/>
+<text x="533.3" y="550" text-anchor="middle" font-size="10">−6</text>
+<line x1="549.2" y1="30" x2="549.2" y2="537" stroke="#eeeeee"/>
+<text x="565.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="580.8" y1="30" x2="580.8" y2="537" stroke="#eeeeee"/>
+<line x1="596.7" y1="30" x2="596.7" y2="537" stroke="#eeeeee"/>
+<text x="596.7" y="550" text-anchor="middle" font-size="10">6</text>
+<line x1="612.5" y1="30" x2="612.5" y2="537" stroke="#eeeeee"/>
+<line x1="628.3" y1="30" x2="628.3" y2="537" stroke="#eeeeee"/>
+<text x="628.3" y="550" text-anchor="middle" font-size="10">12</text>
+<line x1="644.2" y1="30" x2="644.2" y2="537" stroke="#eeeeee"/>
+<line x1="660.0" y1="30" x2="660.0" y2="537" stroke="#eeeeee"/>
+<rect x="564.47" y="44.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p2 Naive: -0.1</title></rect>
+<rect x="563.42" y="96.30" width="1.58" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p6 Naive: -0.3</title></rect>
+<rect x="565.00" y="122.30" width="11.08" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p8 Naive: +2.1</title></rect>
+<rect x="565.00" y="135.30" width="3.69" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p9 Naive: +0.7</title></rect>
+<rect x="565.00" y="148.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p10 Naive: +1</title></rect>
+<rect x="562.36" y="161.30" width="2.64" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p11 Naive: -0.5</title></rect>
+<rect x="559.19" y="174.30" width="5.81" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p12 Naive: -1.1</title></rect>
+<rect x="565.00" y="200.30" width="3.17" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p14 Naive: +0.6</title></rect>
+<rect x="565.00" y="265.30" width="1.06" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p19 Naive: +0.2</title></rect>
+<rect x="565.00" y="278.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p20 Naive: +0.1</title></rect>
+<rect x="565.00" y="291.30" width="1.58" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p21 Naive: +0.3</title></rect>
+<rect x="565.00" y="304.30" width="2.11" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p22 Naive: +0.4</title></rect>
+<rect x="562.89" y="317.30" width="2.11" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p23 Naive: -0.4</title></rect>
+<rect x="565.00" y="330.30" width="16.36" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p24 Naive: +3.1</title></rect>
+<rect x="564.47" y="356.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p26 Naive: -0.1</title></rect>
+<rect x="564.47" y="369.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p27 Naive: -0.1</title></rect>
+<rect x="565.00" y="408.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p30 Naive: +0.1</title></rect>
+<rect x="565.00" y="460.30" width="3.69" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p34 Naive: +0.7</title></rect>
+<rect x="558.14" y="499.30" width="6.86" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p37 Naive: -1.3</title></rect>
+<rect x="559.72" y="31.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p1 Guided: -1</title></rect>
+<rect x="564.47" y="70.30" width="0.53" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p4 Guided: -0.1</title></rect>
+<rect x="565.00" y="135.30" width="3.17" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p9 Guided: +0.6</title></rect>
+<rect x="565.00" y="148.30" width="6.86" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p10 Guided: +1.3</title></rect>
+<rect x="562.89" y="161.30" width="2.11" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p11 Guided: -0.4</title></rect>
+<rect x="560.25" y="174.30" width="4.75" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p12 Guided: -0.9</title></rect>
+<rect x="565.00" y="265.30" width="0.53" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p19 Guided: +0.1</title></rect>
+<rect x="565.00" y="291.30" width="1.58" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p21 Guided: +0.3</title></rect>
+<rect x="565.00" y="330.30" width="15.83" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p24 Guided: +3</title></rect>
+<rect x="563.94" y="434.30" width="1.06" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p32 Guided: -0.2</title></rect>
+<rect x="563.42" y="460.30" width="1.58" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p34 Guided: -0.3</title></rect>
+<rect x="564.47" y="486.30" width="0.53" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p36 Guided: -0.1</title></rect>
+<rect x="565.00" y="499.30" width="4.75" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p37 Guided: +0.9</title></rect>
+<rect x="565.00" y="512.30" width="1.58" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p38 Guided: +0.3</title></rect>
+<line x1="470" y1="537" x2="660" y2="537" stroke="#444444"/>
+<line x1="565.0" y1="30" x2="565.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="769.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini Helium</text>
+<line x1="674.0" y1="30" x2="674.0" y2="537" stroke="#eeeeee"/>
+<line x1="689.8" y1="30" x2="689.8" y2="537" stroke="#eeeeee"/>
+<line x1="705.7" y1="30" x2="705.7" y2="537" stroke="#eeeeee"/>
+<text x="705.7" y="550" text-anchor="middle" font-size="10">−12</text>
+<line x1="721.5" y1="30" x2="721.5" y2="537" stroke="#eeeeee"/>
+<line x1="737.3" y1="30" x2="737.3" y2="537" stroke="#eeeeee"/>
+<text x="737.3" y="550" text-anchor="middle" font-size="10">−6</text>
+<line x1="753.2" y1="30" x2="753.2" y2="537" stroke="#eeeeee"/>
+<text x="769.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="784.8" y1="30" x2="784.8" y2="537" stroke="#eeeeee"/>
+<line x1="800.7" y1="30" x2="800.7" y2="537" stroke="#eeeeee"/>
+<text x="800.7" y="550" text-anchor="middle" font-size="10">6</text>
+<line x1="816.5" y1="30" x2="816.5" y2="537" stroke="#eeeeee"/>
+<line x1="832.3" y1="30" x2="832.3" y2="537" stroke="#eeeeee"/>
+<text x="832.3" y="550" text-anchor="middle" font-size="10">12</text>
+<line x1="848.2" y1="30" x2="848.2" y2="537" stroke="#eeeeee"/>
+<line x1="864.0" y1="30" x2="864.0" y2="537" stroke="#eeeeee"/>
+<rect x="769.00" y="148.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p10 Naive: +0.1</title></rect>
+<rect x="763.72" y="174.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p12 Naive: -1</title></rect>
+<rect x="769.00" y="252.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p18 Naive: +0.1</title></rect>
+<rect x="766.36" y="317.30" width="2.64" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p23 Naive: -0.5</title></rect>
+<rect x="769.00" y="330.30" width="15.83" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p24 Naive: +3</title></rect>
+<rect x="768.47" y="382.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p28 Naive: -0.1</title></rect>
+<rect x="764.78" y="421.30" width="4.22" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p31 Naive: -0.8</title></rect>
+<rect x="767.94" y="434.30" width="1.06" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p32 Naive: -0.2</title></rect>
+<rect x="769.00" y="447.30" width="1.58" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p33 Naive: +0.3</title></rect>
+<rect x="766.89" y="486.30" width="2.11" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p36 Naive: -0.4</title></rect>
+<rect x="769.00" y="512.30" width="3.69" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p38 Naive: +0.7</title></rect>
+<rect x="767.94" y="31.30" width="1.06" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p1 Guided: -0.2</title></rect>
+<rect x="769.00" y="148.30" width="2.64" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p10 Guided: +0.5</title></rect>
+<rect x="763.72" y="174.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p12 Guided: -1</title></rect>
+<rect x="766.89" y="317.30" width="2.11" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p23 Guided: -0.4</title></rect>
+<rect x="769.00" y="330.30" width="15.83" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p24 Guided: +3</title></rect>
+<rect x="766.89" y="486.30" width="2.11" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p36 Guided: -0.4</title></rect>
+<rect x="768.47" y="499.30" width="0.53" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p37 Guided: -0.1</title></rect>
+<rect x="769.00" y="512.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p38 Guided: +1</title></rect>
+<line x1="674" y1="537" x2="864" y2="537" stroke="#444444"/>
+<line x1="769.0" y1="30" x2="769.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="973.0" y="20" text-anchor="middle" font-size="13" font-weight="600">GPT-6.3 Astra</text>
+<line x1="878.0" y1="30" x2="878.0" y2="537" stroke="#eeeeee"/>
+<line x1="893.8" y1="30" x2="893.8" y2="537" stroke="#eeeeee"/>
+<line x1="909.7" y1="30" x2="909.7" y2="537" stroke="#eeeeee"/>
+<text x="909.7" y="550" text-anchor="middle" font-size="10">−12</text>
+<line x1="925.5" y1="30" x2="925.5" y2="537" stroke="#eeeeee"/>
+<line x1="941.3" y1="30" x2="941.3" y2="537" stroke="#eeeeee"/>
+<text x="941.3" y="550" text-anchor="middle" font-size="10">−6</text>
+<line x1="957.2" y1="30" x2="957.2" y2="537" stroke="#eeeeee"/>
+<text x="973.0" y="550" text-anchor="middle" font-size="10">0</text>
+<line x1="988.8" y1="30" x2="988.8" y2="537" stroke="#eeeeee"/>
+<line x1="1004.7" y1="30" x2="1004.7" y2="537" stroke="#eeeeee"/>
+<text x="1004.7" y="550" text-anchor="middle" font-size="10">6</text>
+<line x1="1020.5" y1="30" x2="1020.5" y2="537" stroke="#eeeeee"/>
+<line x1="1036.3" y1="30" x2="1036.3" y2="537" stroke="#eeeeee"/>
+<text x="1036.3" y="550" text-anchor="middle" font-size="10">12</text>
+<line x1="1052.2" y1="30" x2="1052.2" y2="537" stroke="#eeeeee"/>
+<line x1="1068.0" y1="30" x2="1068.0" y2="537" stroke="#eeeeee"/>
+<rect x="968.25" y="31.30" width="4.75" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p1 Naive: -0.9</title></rect>
+<rect x="973.00" y="148.30" width="2.64" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p10 Naive: +0.5</title></rect>
+<rect x="973.00" y="161.30" width="0.53" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p11 Naive: +0.1</title></rect>
+<rect x="967.72" y="174.30" width="5.28" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p12 Naive: -1</title></rect>
+<rect x="969.31" y="317.30" width="3.69" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p23 Naive: -0.7</title></rect>
+<rect x="973.00" y="330.30" width="17.94" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p24 Naive: +3.4</title></rect>
+<rect x="970.89" y="460.30" width="2.11" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p34 Naive: -0.4</title></rect>
+<rect x="968.25" y="486.30" width="4.75" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p36 Naive: -0.9</title></rect>
+<rect x="969.31" y="499.30" width="3.69" height="10.40" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"><title>p37 Naive: -0.7</title></rect>
+<rect x="967.72" y="31.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p1 Guided: -1</title></rect>
+<rect x="967.72" y="174.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p12 Guided: -1</title></rect>
+<rect x="970.36" y="317.30" width="2.64" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p23 Guided: -0.5</title></rect>
+<rect x="973.00" y="330.30" width="16.89" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p24 Guided: +3.2</title></rect>
+<rect x="969.83" y="356.30" width="3.17" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p26 Guided: -0.6</title></rect>
+<rect x="968.78" y="460.30" width="4.22" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p34 Guided: -0.8</title></rect>
+<rect x="971.94" y="486.30" width="1.06" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p36 Guided: -0.2</title></rect>
+<rect x="967.72" y="499.30" width="5.28" height="10.40" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"><title>p37 Guided: -1</title></rect>
+<line x1="878" y1="537" x2="1068" y2="537" stroke="#444444"/>
+<line x1="973.0" y1="30" x2="973.0" y2="537" stroke="#000000" stroke-width="2"/>
+<text x="565.0" y="571" text-anchor="middle" font-size="14">Error (mean response over 10 runs − ground truth)</text>
+<rect x="486.5" y="589" width="12" height="12" fill="rgba(31,119,180,0.5)" stroke="rgba(31,119,180,0.9)" stroke-width="1"/>
+<text x="504.5" y="599" font-size="12">Naive</text>
+<rect x="561.5" y="589" width="12" height="12" fill="rgba(255,127,14,0.5)" stroke="rgba(204,85,0,0.9)" stroke-width="1"/>
+<text x="579.5" y="599" font-size="12">Guided</text>
+</svg>

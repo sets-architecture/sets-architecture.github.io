@@ -23,8 +23,8 @@
 
 <h1>Evaluation Guidelines</h1>
 <p>This document defines the rules for scoring model responses against ground truth. It is <strong>not</strong> shown to models during testing. Rules here encode answer-key logic and acceptable equivalences.</p>
-<p>The rules are implemented in <code>evaluate.py</code>. One copy of that file scores both the naive and the guided condition (<code>venice-39-naive/evaluate.py</code> is a link to it), so both conditions are scored by exactly the same rules; the prompt is the only difference between them (see Section 6).</p>
-<hr>
+<p>The rules are implemented in <code>evaluate.py</code>. One copy of that file, with the additions dated 2026-12-30 below, scores every model in both the naive and the guided condition, against one ground truth. The two conditions are therefore scored by exactly the same rules; the prompt is the only difference between them (see Section 6).</p>
+<hr />
 <h2>1. Pre-processing (applied to both GT and model response before comparison)</h2>
 <p>These transformations apply to the text questions: the string question (Q5) and the text array questions (Q10, Q12, Q22). Boolean answers are compared after trimming, ignoring case; integer answers are read as whole numbers.</p>
 <ol>
@@ -33,8 +33,9 @@
 <li><strong>Strip <code>?</code> from GT values</strong>: the <code>?</code> character in ground truth indicates annotator uncertainty about a reading, not a character in the document. Remove trailing <code>?</code> from GT tokens before comparison (e.g., GT <code>Caltran?</code> → <code>Caltran</code>). Model responses are compared as transcribed: a <code>?</code> in a model response is kept and compared as an ordinary character (see Section 6).</li>
 <li><strong>Case-insensitive comparison</strong>: all text comparisons are case-insensitive (e.g., <code>fratelli</code> = <code>Fratelli</code> = <code>FRATELLI</code>).</li>
 <li><strong>Apply equivalence dictionary</strong>: normalize each token using the active equivalences in Section 5.1. Abbreviated forms are expanded to their canonical full forms on both GT and model response sides before any comparison.</li>
+<li><strong>Treat curly and straight apostrophes as the same character</strong> (<code>dell’</code> = <code>dell'</code>). Added 2026-12-30.</li>
 </ol>
-<hr>
+<hr />
 <h2>2. Illegible Responses</h2>
 <p>The response token <code>illegible</code> is only valid for <strong>boolean questions</strong> (Q1, Q3, Q4, Q6, Q21). It means the model attempted to read the relevant part of the document and could not determine whether the answer is Y or N.</p>
 <p>This is distinct from not-applicable cases (blank responses), which indicate the question does not apply given a prior answer (e.g., Q2 blank when Q1=N).</p>
@@ -51,7 +52,7 @@
 <li><strong>Accuracy</strong>: correct / (correct + incorrect + illegibility claims). An illegibility claim counts as a failure to answer. This is the accuracy figure used on every results page.</li>
 <li><strong>Illegibility claim rate</strong>: illegibility claims / scored answers for that question, reported per question and per model.</li>
 </ol>
-<hr>
+<hr />
 <h2>3. Scoring by Question Type</h2>
 <p><strong>Character accuracy</strong>, used for Q5, Q10, Q12 and Q22 (and for Q2 answers containing <code>?</code>), is 1 − (edit distance ÷ number of GT characters), floored at 0. The edit distance is the Levenshtein distance: the fewest single-character insertions, deletions and substitutions that turn the response into the GT.</p>
 <p><strong>Conditional questions</strong> (Q2, Q5, Q10, Q12, Q21, Q22) are triggered by the <strong>GT</strong> value of the prerequisite question, not by the model's own answer to it.</p>
@@ -108,7 +109,7 @@
 </ul>
 <p><strong>Q10, Q12 and Q22 — order-independent optimal matching:</strong> Entries may appear in any order in the model response. The optimal one-to-one matching between GT entries and model entries is found using the <strong>Hungarian algorithm</strong>, maximising total character accuracy. For Q10 and Q12, take only the first two words of each entry before character-level comparison; Q22 entries are compared in full.</p>
 <p><strong>Q22 — order not enforced:</strong> Although bracket annotations are requested in document order, Q22 uses the same order-independent matching as Q10 and Q12; an annotation listed out of order is not penalised for its position. <strong>Decided 2026-11-15</strong> (PI's call): an earlier version of this section specified order-dependent sequence alignment (Needleman-Wunsch) for Q22, but the scorer has always matched Q22 order-independently, and that is retained.</p>
-<hr>
+<hr />
 <h2>4. Scoring Summary</h2>
 <table>
 <thead>
@@ -238,13 +239,13 @@
 <li>Consistency is the standard deviation of the 10 per-run mean accuracies.</li>
 <li>Overall and category figures are defined on each results page; the question-weighted and category-weighted overall figures differ.</li>
 </ul>
-<hr>
+<hr />
 <h2>5. Equivalence Dictionary</h2>
 <p>Used in pre-processing step 5 for the string question (Q5) and the text array questions (Q10, Q12, Q22). Both GT tokens and model response tokens are normalized to the canonical form before comparison. All comparisons are already case-insensitive (see Section 1.4), so case variants are not listed here.</p>
 <p><strong>Governing principle</strong>: Transcriptions must reflect what is written on the page. Modernized standard spellings or expanded full forms of clipped place names are <strong>not</strong> accepted equivalents. However, <strong>abbreviations</strong> are treated differently: a model may return either the abbreviated form as written or the correctly expanded full form, and both are accepted. Before scoring, both GT and model response tokens are normalized to the expanded canonical form. This means character-level scoring (Q10, Q12, Q22) always compares expanded forms on both sides.</p>
 <p><strong>Abbreviations — scoring rule</strong>: For any abbreviated token (including superscript-marked abbreviations indicating gender and number, e.g. singular masculine, singular feminine, plural masculine, plural feminine), the model response is correct if it matches the abbreviated form as written <strong>or</strong> the correctly expanded full form with matching gender and number. A wrong gender or number (e.g. returning the masculine form when the page has the feminine) is scored as incorrect. Normalization expands both sides to the canonical full form before character comparison.</p>
 <p>Populated by systematic scan of all <code>text_after_con</code>, <code>text_after_e</code>, and <code>bracket_annotation_text</code> values across the 39-document corpus. The equivalence dictionary is expected to grow iteratively: after each evaluation run, entries with unexpectedly low character accuracy should be reviewed. Cases where a model correctly returned an abbreviated form that appears in expanded form in the GT (or vice versa) — for example, <code>d.co</code> / <code>domestico</code>, <code>fig.lo</code> / <code>figliuolo</code> — should be added to Section 5.1 as confirmed pairs.</p>
-<hr>
+<hr />
 <h3>5.1 Active equivalences</h3>
 <p>Both sides are normalized to the canonical (expanded) form before comparison.</p>
 <h4>Abbreviations</h4>
@@ -260,12 +261,37 @@
 <tr>
 <td><code>Flli</code></td>
 <td><code>Fratelli</code></td>
-<td>IDs 4, 5, 23, 24, 36, 37. GT has both forms; both are accepted.</td>
+<td>IDs 2, 4, 5, 23, 24, 26, 28. GT has both forms; both are accepted.</td>
 </tr>
 <tr>
 <td><code>S.</code></td>
 <td><code>San</code></td>
 <td>ID 38 — <code>ambedue di S. Polo</code>.</td>
+</tr>
+<tr>
+<td><code>Gio Batta</code> (also <code>Gio: Batta</code>, <code>Gio. Batta</code>)</td>
+<td><code>Giovan Battista</code></td>
+<td>Added 2026-12-30. <code>Gio Battista</code> is not included.</td>
+</tr>
+</tbody>
+</table>
+<h4>Spellings</h4>
+<p>Added 2026-12-30. Either form is accepted.</p>
+<table>
+<thead>
+<tr>
+<th>Accepted form</th>
+<th>Canonical form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>suonator</code></td>
+<td><code>suonatore</code></td>
+</tr>
+<tr>
+<td><code>Maurizij</code></td>
+<td><code>Maurizii</code></td>
 </tr>
 </tbody>
 </table>
@@ -281,7 +307,7 @@
 </thead>
 <tbody>
 <tr>
-<td><code>figlio</code>, <code>fig.lo</code>, <code>figl.o</code></td>
+<td><code>figlio</code>, <code>figliolo</code>, <code>fig.lo</code>, <code>figl.o</code></td>
 <td><code>figliuolo</code></td>
 <td>masc. sing.</td>
 </tr>
@@ -337,7 +363,7 @@
 </tbody>
 </table>
 <p>Truncated forms <code>domesti</code> and <code>domest</code> (with or without trailing period) are <strong>not</strong> accepted equivalences. These occur when the model fails to recognize that the word is hyphenated across a line break (<code>domest-</code> / <code>ico</code>) and reads only the first half. They are ambiguous as to gender/number and are scored by character accuracy.</p>
-<hr>
+<hr />
 <h3>5.2 Forms documented but NOT accepted as equivalences</h3>
 <p>The following pairs were identified during corpus scan. They are recorded here to explain scoring decisions, not to define accepted equivalences.</p>
 <h4>Clipped place names</h4>
@@ -400,7 +426,7 @@
 </tr>
 </tbody>
 </table>
-<hr>
+<hr />
 <h3>5.3 Uncertain Readings (GT <code>?</code> words)</h3>
 <p>These words carry <code>?</code> in the GT, indicating annotator uncertainty. The <code>?</code> is stripped in pre-processing (Section 1.3). The "probable referent" column shows the likely modern or standard form; per the governing principle, these are <strong>not</strong> accepted as equivalents.</p>
 <table>
@@ -464,7 +490,7 @@
 </tr>
 </tbody>
 </table>
-<hr>
+<hr />
 <h2 id="naive-vs-guided-prompt-differences">6. Note on the ANSWER RULES across the Naive and Guided conditions</h2>
 <p>The ANSWER RULES in the two prompts differ, deliberately, in how models should handle unreadable characters in the transcription questions. The scoring does not differ: both conditions are scored by the rules above.</p>
 <table>
@@ -494,7 +520,7 @@
 <li><strong>Q10, Q12, Q22</strong>: a <code>?</code> is compared as an ordinary character. It earns no credit for the character it replaces, but the rest of the entry still scores by character accuracy.</li>
 </ul>
 <p>In practice (all runs, as of 2026-11-15), only guided GPT used <code>?</code> on Q2: 16 of 390 responses. The partial credit contributes 1.3 percentage points to GPT's guided Q2 accuracy of 59.1% (naive: 39.1%). No naive response used <code>?</code> on Q2. On Q10, Q12 and Q22, <code>?</code> appears in 11 naive responses (all GPT) and 392 guided responses (all five models).</p>
-<hr>
+<hr />
 <h2>7. What This Document Does Not Cover</h2>
 <ul>
 <li>The model prompt and question list: see <code>questions.md</code></li>

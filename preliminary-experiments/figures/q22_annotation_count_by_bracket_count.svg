@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1164 350" width="1164" height="350" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1164" height="350" fill="#ffffff"/>
+<text x="54" y="258.0" text-anchor="end" font-size="11">0</text>
+<text x="54" y="214.0" text-anchor="end" font-size="11">2</text>
+<text x="54" y="170.0" text-anchor="end" font-size="11">4</text>
+<text x="54" y="126.0" text-anchor="end" font-size="11">6</text>
+<text x="54" y="82.0" text-anchor="end" font-size="11">8</text>
+<text x="54" y="38.0" text-anchor="end" font-size="11">10</text>
+<text transform="translate(22,144.0) rotate(-90)" text-anchor="middle" font-size="13">Annotations per page (mean)</text>
+<text x="162.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude Opus 5.6</text>
+<line x1="62" y1="254.0" x2="262" y2="254.0" stroke="#eeeeee"/>
+<line x1="62" y1="210.0" x2="262" y2="210.0" stroke="#eeeeee"/>
+<line x1="62" y1="166.0" x2="262" y2="166.0" stroke="#eeeeee"/>
+<line x1="62" y1="122.0" x2="262" y2="122.0" stroke="#eeeeee"/>
+<line x1="62" y1="78.0" x2="262" y2="78.0" stroke="#eeeeee"/>
+<line x1="62" y1="34.0" x2="262" y2="34.0" stroke="#eeeeee"/>
+<line x1="62" y1="254" x2="262" y2="254" stroke="#444444"/>
+<path d="M82.0,254.0 L122.0,232.0 L162.0,210.0 L202.0,177.0 L242.0,89.8" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="82.0" cy="254.0" r="3" fill="#000000"><title>Claude Opus 5.6 GT 0: 0.00</title></circle>
+<circle cx="122.0" cy="232.0" r="3" fill="#000000"><title>Claude Opus 5.6 GT 1: 1.00</title></circle>
+<circle cx="162.0" cy="210.0" r="3" fill="#000000"><title>Claude Opus 5.6 GT 2: 2.00</title></circle>
+<circle cx="202.0" cy="177.0" r="3" fill="#000000"><title>Claude Opus 5.6 GT 3–4: 3.50</title></circle>
+<circle cx="242.0" cy="89.8" r="3" fill="#000000"><title>Claude Opus 5.6 GT 5+: 7.46</title></circle>
+<path d="M82.0,254.0 L122.0,232.0 L162.0,210.0 L202.0,177.0 L242.0,91.5" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="82.0" cy="254.0" r="3" fill="#1f77b4"><title>Claude Opus 5.6 Naive 0: 0.00</title></circle>
+<circle cx="122.0" cy="232.0" r="3" fill="#1f77b4"><title>Claude Opus 5.6 Naive 1: 1.00</title></circle>
+<circle cx="162.0" cy="210.0" r="3" fill="#1f77b4"><title>Claude Opus 5.6 Naive 2: 2.00</title></circle>
+<circle cx="202.0" cy="177.0" r="3" fill="#1f77b4"><title>Claude Opus 5.6 Naive 3–4: 3.50</title></circle>
+<circle cx="242.0" cy="91.5" r="3" fill="#1f77b4"><title>Claude Opus 5.6 Naive 5+: 7.38</title></circle>
+<path d="M82.0,254.0 L122.0,232.0 L162.0,210.0 L202.0,177.0 L242.0,91.5" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="82.0" cy="254.0" r="3" fill="#ff7f0e"><title>Claude Opus 5.6 Guided 0: 0.00</title></circle>
+<circle cx="122.0" cy="232.0" r="3" fill="#ff7f0e"><title>Claude Opus 5.6 Guided 1: 1.00</title></circle>
+<circle cx="162.0" cy="210.0" r="3" fill="#ff7f0e"><title>Claude Opus 5.6 Guided 2: 2.00</title></circle>
+<circle cx="202.0" cy="177.0" r="3" fill="#ff7f0e"><title>Claude Opus 5.6 Guided 3–4: 3.50</title></circle>
+<circle cx="242.0" cy="91.5" r="3" fill="#ff7f0e"><title>Claude Opus 5.6 Guided 5+: 7.38</title></circle>
+<text x="82.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="82.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="122.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="122.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="162.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="162.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="202.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="202.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="242.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="242.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="384.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude Fable 5.2</text>
+<line x1="284" y1="254.0" x2="484" y2="254.0" stroke="#eeeeee"/>
+<line x1="284" y1="210.0" x2="484" y2="210.0" stroke="#eeeeee"/>
+<line x1="284" y1="166.0" x2="484" y2="166.0" stroke="#eeeeee"/>
+<line x1="284" y1="122.0" x2="484" y2="122.0" stroke="#eeeeee"/>
+<line x1="284" y1="78.0" x2="484" y2="78.0" stroke="#eeeeee"/>
+<line x1="284" y1="34.0" x2="484" y2="34.0" stroke="#eeeeee"/>
+<line x1="284" y1="254" x2="484" y2="254" stroke="#444444"/>
+<path d="M304.0,254.0 L344.0,232.0 L384.0,210.0 L424.0,177.0 L464.0,89.8" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="304.0" cy="254.0" r="3" fill="#000000"><title>Claude Fable 5.2 GT 0: 0.00</title></circle>
+<circle cx="344.0" cy="232.0" r="3" fill="#000000"><title>Claude Fable 5.2 GT 1: 1.00</title></circle>
+<circle cx="384.0" cy="210.0" r="3" fill="#000000"><title>Claude Fable 5.2 GT 2: 2.00</title></circle>
+<circle cx="424.0" cy="177.0" r="3" fill="#000000"><title>Claude Fable 5.2 GT 3–4: 3.50</title></circle>
+<circle cx="464.0" cy="89.8" r="3" fill="#000000"><title>Claude Fable 5.2 GT 5+: 7.46</title></circle>
+<path d="M304.0,254.0 L344.0,232.0 L384.0,210.0 L424.0,177.0 L464.0,91.5" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="304.0" cy="254.0" r="3" fill="#1f77b4"><title>Claude Fable 5.2 Naive 0: 0.00</title></circle>
+<circle cx="344.0" cy="232.0" r="3" fill="#1f77b4"><title>Claude Fable 5.2 Naive 1: 1.00</title></circle>
+<circle cx="384.0" cy="210.0" r="3" fill="#1f77b4"><title>Claude Fable 5.2 Naive 2: 2.00</title></circle>
+<circle cx="424.0" cy="177.0" r="3" fill="#1f77b4"><title>Claude Fable 5.2 Naive 3–4: 3.50</title></circle>
+<circle cx="464.0" cy="91.5" r="3" fill="#1f77b4"><title>Claude Fable 5.2 Naive 5+: 7.38</title></circle>
+<path d="M304.0,254.0 L344.0,232.0 L384.0,210.0 L424.0,177.0 L464.0,92.2" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="304.0" cy="254.0" r="3" fill="#ff7f0e"><title>Claude Fable 5.2 Guided 0: 0.00</title></circle>
+<circle cx="344.0" cy="232.0" r="3" fill="#ff7f0e"><title>Claude Fable 5.2 Guided 1: 1.00</title></circle>
+<circle cx="384.0" cy="210.0" r="3" fill="#ff7f0e"><title>Claude Fable 5.2 Guided 2: 2.00</title></circle>
+<circle cx="424.0" cy="177.0" r="3" fill="#ff7f0e"><title>Claude Fable 5.2 Guided 3–4: 3.50</title></circle>
+<circle cx="464.0" cy="92.2" r="3" fill="#ff7f0e"><title>Claude Fable 5.2 Guided 5+: 7.35</title></circle>
+<text x="304.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="304.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="344.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="344.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="384.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="384.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="424.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="424.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="464.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="464.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="606.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini 4 Carbon</text>
+<line x1="506" y1="254.0" x2="706" y2="254.0" stroke="#eeeeee"/>
+<line x1="506" y1="210.0" x2="706" y2="210.0" stroke="#eeeeee"/>
+<line x1="506" y1="166.0" x2="706" y2="166.0" stroke="#eeeeee"/>
+<line x1="506" y1="122.0" x2="706" y2="122.0" stroke="#eeeeee"/>
+<line x1="506" y1="78.0" x2="706" y2="78.0" stroke="#eeeeee"/>
+<line x1="506" y1="34.0" x2="706" y2="34.0" stroke="#eeeeee"/>
+<line x1="506" y1="254" x2="706" y2="254" stroke="#444444"/>
+<path d="M526.0,254.0 L566.0,232.0 L606.0,210.0 L646.0,177.0 L686.0,89.8" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="526.0" cy="254.0" r="3" fill="#000000"><title>Gemini 4 Carbon GT 0: 0.00</title></circle>
+<circle cx="566.0" cy="232.0" r="3" fill="#000000"><title>Gemini 4 Carbon GT 1: 1.00</title></circle>
+<circle cx="606.0" cy="210.0" r="3" fill="#000000"><title>Gemini 4 Carbon GT 2: 2.00</title></circle>
+<circle cx="646.0" cy="177.0" r="3" fill="#000000"><title>Gemini 4 Carbon GT 3–4: 3.50</title></circle>
+<circle cx="686.0" cy="89.8" r="3" fill="#000000"><title>Gemini 4 Carbon GT 5+: 7.46</title></circle>
+<path d="M526.0,254.0 L566.0,232.0 L606.0,210.0 L646.0,177.0 L686.0,92.7" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="526.0" cy="254.0" r="3" fill="#1f77b4"><title>Gemini 4 Carbon Naive 0: 0.00</title></circle>
+<circle cx="566.0" cy="232.0" r="3" fill="#1f77b4"><title>Gemini 4 Carbon Naive 1: 1.00</title></circle>
+<circle cx="606.0" cy="210.0" r="3" fill="#1f77b4"><title>Gemini 4 Carbon Naive 2: 2.00</title></circle>
+<circle cx="646.0" cy="177.0" r="3" fill="#1f77b4"><title>Gemini 4 Carbon Naive 3–4: 3.50</title></circle>
+<circle cx="686.0" cy="92.7" r="3" fill="#1f77b4"><title>Gemini 4 Carbon Naive 5+: 7.33</title></circle>
+<path d="M526.0,254.0 L566.0,232.0 L606.0,210.0 L646.0,177.0 L686.0,91.5" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="526.0" cy="254.0" r="3" fill="#ff7f0e"><title>Gemini 4 Carbon Guided 0: 0.00</title></circle>
+<circle cx="566.0" cy="232.0" r="3" fill="#ff7f0e"><title>Gemini 4 Carbon Guided 1: 1.00</title></circle>
+<circle cx="606.0" cy="210.0" r="3" fill="#ff7f0e"><title>Gemini 4 Carbon Guided 2: 2.00</title></circle>
+<circle cx="646.0" cy="177.0" r="3" fill="#ff7f0e"><title>Gemini 4 Carbon Guided 3–4: 3.50</title></circle>
+<circle cx="686.0" cy="91.5" r="3" fill="#ff7f0e"><title>Gemini 4 Carbon Guided 5+: 7.38</title></circle>
+<text x="526.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="526.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="566.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="566.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="606.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="606.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="646.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="646.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="686.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="686.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="828.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini Helium</text>
+<line x1="728" y1="254.0" x2="928" y2="254.0" stroke="#eeeeee"/>
+<line x1="728" y1="210.0" x2="928" y2="210.0" stroke="#eeeeee"/>
+<line x1="728" y1="166.0" x2="928" y2="166.0" stroke="#eeeeee"/>
+<line x1="728" y1="122.0" x2="928" y2="122.0" stroke="#eeeeee"/>
+<line x1="728" y1="78.0" x2="928" y2="78.0" stroke="#eeeeee"/>
+<line x1="728" y1="34.0" x2="928" y2="34.0" stroke="#eeeeee"/>
+<line x1="728" y1="254" x2="928" y2="254" stroke="#444444"/>
+<path d="M748.0,254.0 L788.0,232.0 L828.0,210.0 L868.0,177.0 L908.0,89.8" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="748.0" cy="254.0" r="3" fill="#000000"><title>Gemini Helium GT 0: 0.00</title></circle>
+<circle cx="788.0" cy="232.0" r="3" fill="#000000"><title>Gemini Helium GT 1: 1.00</title></circle>
+<circle cx="828.0" cy="210.0" r="3" fill="#000000"><title>Gemini Helium GT 2: 2.00</title></circle>
+<circle cx="868.0" cy="177.0" r="3" fill="#000000"><title>Gemini Helium GT 3–4: 3.50</title></circle>
+<circle cx="908.0" cy="89.8" r="3" fill="#000000"><title>Gemini Helium GT 5+: 7.46</title></circle>
+<path d="M748.0,254.0 L788.0,232.0 L828.0,210.3 L868.0,177.0 L908.0,90.4" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="748.0" cy="254.0" r="3" fill="#1f77b4"><title>Gemini Helium Naive 0: 0.00</title></circle>
+<circle cx="788.0" cy="232.0" r="3" fill="#1f77b4"><title>Gemini Helium Naive 1: 1.00</title></circle>
+<circle cx="828.0" cy="210.3" r="3" fill="#1f77b4"><title>Gemini Helium Naive 2: 1.99</title></circle>
+<circle cx="868.0" cy="177.0" r="3" fill="#1f77b4"><title>Gemini Helium Naive 3–4: 3.50</title></circle>
+<circle cx="908.0" cy="90.4" r="3" fill="#1f77b4"><title>Gemini Helium Naive 5+: 7.44</title></circle>
+<path d="M748.0,254.0 L788.0,232.0 L828.0,210.0 L868.0,177.0 L908.0,91.4" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="748.0" cy="254.0" r="3" fill="#ff7f0e"><title>Gemini Helium Guided 0: 0.00</title></circle>
+<circle cx="788.0" cy="232.0" r="3" fill="#ff7f0e"><title>Gemini Helium Guided 1: 1.00</title></circle>
+<circle cx="828.0" cy="210.0" r="3" fill="#ff7f0e"><title>Gemini Helium Guided 2: 2.00</title></circle>
+<circle cx="868.0" cy="177.0" r="3" fill="#ff7f0e"><title>Gemini Helium Guided 3–4: 3.50</title></circle>
+<circle cx="908.0" cy="91.4" r="3" fill="#ff7f0e"><title>Gemini Helium Guided 5+: 7.39</title></circle>
+<text x="748.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="748.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="788.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="788.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="828.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="828.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="868.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="868.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="908.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="908.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="1050.0" y="20" text-anchor="middle" font-size="13" font-weight="600">GPT-6.3 Astra</text>
+<line x1="950" y1="254.0" x2="1150" y2="254.0" stroke="#eeeeee"/>
+<line x1="950" y1="210.0" x2="1150" y2="210.0" stroke="#eeeeee"/>
+<line x1="950" y1="166.0" x2="1150" y2="166.0" stroke="#eeeeee"/>
+<line x1="950" y1="122.0" x2="1150" y2="122.0" stroke="#eeeeee"/>
+<line x1="950" y1="78.0" x2="1150" y2="78.0" stroke="#eeeeee"/>
+<line x1="950" y1="34.0" x2="1150" y2="34.0" stroke="#eeeeee"/>
+<line x1="950" y1="254" x2="1150" y2="254" stroke="#444444"/>
+<path d="M970.0,254.0 L1010.0,232.0 L1050.0,210.0 L1090.0,177.0 L1130.0,89.8" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="970.0" cy="254.0" r="3" fill="#000000"><title>GPT-6.3 Astra GT 0: 0.00</title></circle>
+<circle cx="1010.0" cy="232.0" r="3" fill="#000000"><title>GPT-6.3 Astra GT 1: 1.00</title></circle>
+<circle cx="1050.0" cy="210.0" r="3" fill="#000000"><title>GPT-6.3 Astra GT 2: 2.00</title></circle>
+<circle cx="1090.0" cy="177.0" r="3" fill="#000000"><title>GPT-6.3 Astra GT 3–4: 3.50</title></circle>
+<circle cx="1130.0" cy="89.8" r="3" fill="#000000"><title>GPT-6.3 Astra GT 5+: 7.46</title></circle>
+<path d="M970.0,254.0 L1010.0,232.0 L1050.0,210.0 L1090.0,177.0 L1130.0,91.0" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="970.0" cy="254.0" r="3" fill="#1f77b4"><title>GPT-6.3 Astra Naive 0: 0.00</title></circle>
+<circle cx="1010.0" cy="232.0" r="3" fill="#1f77b4"><title>GPT-6.3 Astra Naive 1: 1.00</title></circle>
+<circle cx="1050.0" cy="210.0" r="3" fill="#1f77b4"><title>GPT-6.3 Astra Naive 2: 2.00</title></circle>
+<circle cx="1090.0" cy="177.0" r="3" fill="#1f77b4"><title>GPT-6.3 Astra Naive 3–4: 3.50</title></circle>
+<circle cx="1130.0" cy="91.0" r="3" fill="#1f77b4"><title>GPT-6.3 Astra Naive 5+: 7.41</title></circle>
+<path d="M970.0,254.0 L1010.0,232.0 L1050.0,210.0 L1090.0,177.0 L1130.0,91.5" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="970.0" cy="254.0" r="3" fill="#ff7f0e"><title>GPT-6.3 Astra Guided 0: 0.00</title></circle>
+<circle cx="1010.0" cy="232.0" r="3" fill="#ff7f0e"><title>GPT-6.3 Astra Guided 1: 1.00</title></circle>
+<circle cx="1050.0" cy="210.0" r="3" fill="#ff7f0e"><title>GPT-6.3 Astra Guided 2: 2.00</title></circle>
+<circle cx="1090.0" cy="177.0" r="3" fill="#ff7f0e"><title>GPT-6.3 Astra Guided 3–4: 3.50</title></circle>
+<circle cx="1130.0" cy="91.5" r="3" fill="#ff7f0e"><title>GPT-6.3 Astra Guided 5+: 7.38</title></circle>
+<text x="970.0" y="268" text-anchor="middle" font-size="10">0</text>
+<text x="970.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">5</text>
+<text x="1010.0" y="268" text-anchor="middle" font-size="10">1</text>
+<text x="1010.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="1050.0" y="268" text-anchor="middle" font-size="10">2</text>
+<text x="1050.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="1090.0" y="268" text-anchor="middle" font-size="10">3–4</text>
+<text x="1090.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="1130.0" y="268" text-anchor="middle" font-size="10">5+</text>
+<text x="1130.0" y="281" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="54" y="281" text-anchor="end" font-size="8.5" fill="#888888">pages</text>
+<text x="606.0" y="302" text-anchor="middle" font-size="13">Brackets on the page</text>
+<line x1="456.0" y1="326" x2="478.0" y2="326" stroke="#000000" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="467.0" cy="326" r="3" fill="#000000"/>
+<text x="484.0" y="330" font-size="12">Ground truth</text>
+<line x1="586.0" y1="326" x2="608.0" y2="326" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="597.0" cy="326" r="3" fill="#1f77b4"/>
+<text x="614.0" y="330" font-size="12">Naive</text>
+<line x1="667.0" y1="326" x2="689.0" y2="326" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="678.0" cy="326" r="3" fill="#ff7f0e"/>
+<text x="695.0" y="330" font-size="12">Guided</text>
+</svg>

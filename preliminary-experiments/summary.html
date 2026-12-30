@@ -14,7 +14,7 @@ a { color: #1858a7; }
 
 <p class="back"><a href="/preliminary-experiments/">&larr; Preliminary Experiments</a></p>
 <h1>Part I: Question Answering — Summary</h1>
-<p class="dates">Page generated: 2026-12-29<br>Data collected: 2026-12-28<br>Scoring inputs: ground truth <code>cc2ed8f5</code>, evaluate.py <code>f9b1413b</code></p>
+<p class="dates">Page generated: 2026-12-30<br>Data collected: 2026-12-28<br>Ground truth version: 2026-12-30<br>Scoring inputs: ground truth <code>2059e71a</code>, evaluate.py <code>f9b1413b</code> with the spellings added 2026-12-30</p>
 <p class="scope"><b>Condition:</b> Naive vs Guided, scored identically<br><b>Figures shown:</b> mean accuracy across all 10 runs, naive and guided side by side</p>
 <p>39 page images, 22 questions per page, 5 models, 10 runs each, in two conditions:</p>
 <ul>
@@ -23,7 +23,7 @@ a { color: #1858a7; }
 </ul>
 <hr />
 <h2>How scoring works</h2>
-<p>Scoring is unchanged from the first experiments and is defined in the <a href="/preliminary-work/question-answering/eval_guidelines.html">evaluation guidelines</a>. Both conditions are scored by the same code and the same rules, so the prompt is the only difference between them. In brief:</p>
+<p>Scoring follows the <a href="/preliminary-work/question-answering/eval_guidelines.html">evaluation guidelines</a> of the first experiments, with a corrected ground truth and four more accepted spellings, both from 2026-12-30. The <a href="compare-old-new.html#scoring-changes">comparison of original and newer models</a> lists the changes and shows all ten models side by side. The pages of the first experiments were re-scored in the same way. Both conditions are scored by the same code and the same rules, so the prompt is the only difference between them. In brief:</p>
 <ul>
 <li><strong>Yes/no and counting questions</strong> are right or wrong (1 or 0). An answer of <code>illegible</code> counts as wrong.</li>
 <li><strong>Q2 (the year)</strong> is right or wrong, except that a year written with <code>?</code> for unreadable digits earns partial credit by character accuracy.</li>
@@ -47,32 +47,32 @@ a { color: #1858a7; }
 <tbody>
 <tr>
 <td>Claude Opus 5.6</td>
-<td>93.5%</td>
-<td>93.5%</td>
+<td>95.7%</td>
+<td>95.8%</td>
 <td>±0.0</td>
 </tr>
 <tr>
 <td>Claude Fable 5.2</td>
-<td>91.7%</td>
-<td>91.8%</td>
+<td>93.9%</td>
+<td>94.0%</td>
 <td>±0.0</td>
 </tr>
 <tr>
 <td>Gemini 4 Carbon</td>
-<td>89.8%</td>
-<td>91.4%</td>
-<td>+1.6</td>
+<td>91.7%</td>
+<td>93.5%</td>
+<td>+1.9</td>
 </tr>
 <tr>
 <td>Gemini Helium</td>
-<td>89.1%</td>
-<td>90.5%</td>
+<td>91.3%</td>
+<td>92.7%</td>
 <td>+1.4</td>
 </tr>
 <tr>
 <td>GPT-6.3 Astra</td>
-<td>90.4%</td>
-<td>91.5%</td>
+<td>92.6%</td>
+<td>93.7%</td>
 <td>+1.1</td>
 </tr>
 </tbody>
@@ -91,32 +91,32 @@ a { color: #1858a7; }
 <tbody>
 <tr>
 <td>Claude Opus 5.6</td>
-<td>92.9%</td>
-<td>92.3%</td>
+<td>94.4%</td>
+<td>93.8%</td>
 <td>-0.6</td>
 </tr>
 <tr>
 <td>Claude Fable 5.2</td>
-<td>91.1%</td>
-<td>90.7%</td>
+<td>92.6%</td>
+<td>92.2%</td>
 <td>-0.5</td>
 </tr>
 <tr>
 <td>Gemini 4 Carbon</td>
-<td>90.3%</td>
-<td>91.0%</td>
-<td>+0.7</td>
+<td>91.6%</td>
+<td>92.4%</td>
+<td>+0.9</td>
 </tr>
 <tr>
 <td>Gemini Helium</td>
-<td>88.9%</td>
-<td>89.7%</td>
+<td>90.3%</td>
+<td>91.1%</td>
 <td>+0.8</td>
 </tr>
 <tr>
 <td>GPT-6.3 Astra</td>
-<td>90.5%</td>
-<td>90.6%</td>
+<td>92.0%</td>
+<td>92.0%</td>
 <td>±0.0</td>
 </tr>
 </tbody>
@@ -158,29 +158,29 @@ a { color: #1858a7; }
 <tr>
 <td>Counting</td>
 <td>Q7, Q8, Q9, Q11, Q13, Q14, Q15, Q16, Q18, Q19</td>
-<td>89.5% → 90.3% (+0.8)</td>
-<td>87.1% → 87.9% (+0.8)</td>
-<td>83.4% → 86.6% (+3.2)</td>
-<td>83.6% → 85.9% (+2.3)</td>
-<td>84.2% → 86.7% (+2.5)</td>
+<td>93.2% → 94.0% (+0.8)</td>
+<td>90.8% → 91.6% (+0.8)</td>
+<td>86.2% → 90.0% (+3.8)</td>
+<td>87.3% → 89.5% (+2.2)</td>
+<td>87.9% → 90.3% (+2.3)</td>
 </tr>
 <tr>
 <td>Transcription</td>
 <td>Q10, Q12, Q22</td>
-<td>97.3% → 96.9% (-0.5)</td>
-<td>95.2% → 95.1% (±0.0)</td>
-<td>96.3% → 96.4% (±0.0)</td>
-<td>93.0% → 93.7% (+0.7)</td>
-<td>95.0% → 95.1% (±0.0)</td>
+<td>98.7% → 98.3% (-0.5)</td>
+<td>96.6% → 96.5% (±0.0)</td>
+<td>97.6% → 97.7% (±0.0)</td>
+<td>94.3% → 95.0% (+0.8)</td>
+<td>96.4% → 96.6% (±0.0)</td>
 </tr>
 <tr>
 <td>Counting + Spatial location</td>
 <td>Q17, Q20</td>
-<td>96.2% → 96.2% (±0.0)</td>
-<td>95.9% → 95.3% (-0.6)</td>
-<td>92.4% → 94.6% (+2.2)</td>
-<td>94.0% → 94.6% (+0.6)</td>
-<td>95.0% → 95.4% (+0.4)</td>
+<td>100.0% → 100.0% (±0.0)</td>
+<td>99.7% → 99.0% (-0.8)</td>
+<td>96.0% → 98.5% (+2.4)</td>
+<td>97.7% → 98.5% (+0.8)</td>
+<td>98.8% → 99.2% (+0.4)</td>
 </tr>
 <tr>
 <td>Transcription + Rule-based resolution</td>
@@ -304,81 +304,81 @@ a { color: #1858a7; }
 <td>Q10</td>
 <td>Words after con</td>
 <td>Transcription</td>
-<td>98.9% → 98.1% (-0.7)</td>
-<td>99.1% → 99.1% (±0.0)</td>
-<td>98.8% → 98.4% (-0.3)</td>
-<td>96.9% → 97.1% (±0.0)</td>
-<td>98.5% → 98.8% (+0.3)</td>
+<td>98.9% → 98.2% (-0.7)</td>
+<td>99.2% → 99.1% (±0.0)</td>
+<td>98.8% → 98.5% (-0.3)</td>
+<td>96.9% → 97.2% (+0.3)</td>
+<td>98.6% → 99.0% (+0.4)</td>
 </tr>
 <tr>
 <td>Q11</td>
 <td>E conjunction count</td>
 <td>Counting</td>
-<td>84.4% → 85.1% (+0.8)</td>
-<td>72.8% → 72.1% (-0.8)</td>
-<td>76.9% → 82.1% (+5.1)</td>
-<td>70.8% → 75.4% (+4.6)</td>
-<td>69.2% → 72.1% (+2.8)</td>
+<td>92.1% → 92.8% (+0.8)</td>
+<td>80.5% → 79.7% (-0.8)</td>
+<td>83.8% → 89.7% (+5.9)</td>
+<td>77.9% → 83.1% (+5.1)</td>
+<td>76.9% → 79.2% (+2.3)</td>
 </tr>
 <tr>
 <td>Q12</td>
 <td>Words after e</td>
 <td>Transcription</td>
-<td>93.7% → 93.0% (-0.7)</td>
-<td>87.9% → 87.5% (-0.4)</td>
-<td>91.3% → 92.0% (+0.7)</td>
-<td>84.4% → 86.1% (+1.7)</td>
-<td>87.8% → 87.7% (±0.0)</td>
+<td>97.7% → 97.0% (-0.7)</td>
+<td>92.0% → 91.6% (-0.4)</td>
+<td>95.1% → 95.6% (+0.5)</td>
+<td>87.9% → 89.7% (+1.8)</td>
+<td>91.9% → 91.8% (±0.0)</td>
 </tr>
 <tr>
 <td>Q13</td>
 <td>Named travelers</td>
 <td>Counting</td>
-<td>80.3% → 82.1% (+1.8)</td>
-<td>84.4% → 84.4% (±0.0)</td>
-<td>71.3% → 74.6% (+3.3)</td>
-<td>80.8% → 80.5% (-0.3)</td>
-<td>76.4% → 76.7% (+0.3)</td>
+<td>87.9% → 89.7% (+1.8)</td>
+<td>92.1% → 92.1% (±0.0)</td>
+<td>74.9% → 82.1% (+7.2)</td>
+<td>88.5% → 88.2% (-0.3)</td>
+<td>84.1% → 84.4% (+0.3)</td>
 </tr>
 <tr>
 <td>Q14</td>
 <td>Unnamed travelers</td>
 <td>Counting</td>
-<td>92.3% → 92.3% (±0.0)</td>
-<td>87.9% → 88.5% (+0.5)</td>
-<td>84.4% → 85.1% (+0.8)</td>
-<td>81.0% → 84.6% (+3.6)</td>
-<td>81.5% → 88.5% (+6.9)</td>
+<td>100.0% → 100.0% (±0.0)</td>
+<td>95.6% → 96.2% (+0.5)</td>
+<td>90.0% → 92.1% (+2.1)</td>
+<td>88.7% → 91.8% (+3.1)</td>
+<td>89.0% → 96.2% (+7.2)</td>
 </tr>
 <tr>
 <td>Q15</td>
 <td>Places of origin</td>
 <td>Counting</td>
-<td>59.5% → 63.3% (+3.8)</td>
-<td>58.7% → 61.0% (+2.3)</td>
-<td>48.2% → 52.8% (+4.6)</td>
-<td>51.5% → 53.8% (+2.3)</td>
-<td>56.9% → 60.5% (+3.6)</td>
+<td>67.4% → 71.5% (+4.1)</td>
+<td>67.2% → 69.2% (+2.1)</td>
+<td>55.1% → 59.7% (+4.6)</td>
+<td>60.0% → 62.1% (+2.1)</td>
+<td>65.9% → 68.5% (+2.6)</td>
 </tr>
 <tr>
 <td>Q16</td>
 <td>Unique places of stay</td>
 <td>Counting</td>
-<td>92.3% → 92.3% (±0.0)</td>
-<td>92.1% → 92.1% (±0.0)</td>
-<td>83.8% → 89.5% (+5.6)</td>
-<td>91.5% → 91.3% (-0.3)</td>
-<td>91.3% → 92.1% (+0.8)</td>
+<td>97.4% → 97.4% (±0.0)</td>
+<td>97.2% → 97.2% (±0.0)</td>
+<td>89.0% → 94.4% (+5.4)</td>
+<td>96.7% → 96.4% (-0.3)</td>
+<td>96.4% → 97.2% (+0.8)</td>
 </tr>
 <tr>
 <td>Q17</td>
 <td>Stay per column</td>
 <td>Counting + Spatial location</td>
-<td>92.3% → 92.3% (±0.0)</td>
-<td>91.8% → 91.5% (-0.3)</td>
-<td>86.9% → 89.7% (+2.8)</td>
-<td>92.1% → 92.3% (+0.3)</td>
-<td>91.0% → 90.8% (-0.3)</td>
+<td>100.0% → 100.0% (±0.0)</td>
+<td>99.5% → 99.0% (-0.5)</td>
+<td>94.1% → 97.4% (+3.3)</td>
+<td>99.5% → 100.0% (+0.5)</td>
+<td>98.7% → 98.5% (-0.3)</td>
 </tr>
 <tr>
 <td>Q18</td>
@@ -424,11 +424,11 @@ a { color: #1858a7; }
 <td>Q22</td>
 <td>Annotation text</td>
 <td>Transcription</td>
-<td>99.4% → 99.4% (±0.0)</td>
-<td>98.6% → 98.6% (±0.0)</td>
-<td>98.7% → 98.7% (±0.0)</td>
-<td>97.8% → 98.0% (+0.2)</td>
-<td>98.6% → 98.7% (±0.0)</td>
+<td>99.6% → 99.6% (±0.0)</td>
+<td>98.8% → 98.8% (±0.0)</td>
+<td>98.9% → 98.9% (±0.0)</td>
+<td>97.9% → 98.2% (+0.2)</td>
+<td>98.7% → 98.9% (±0.0)</td>
 </tr>
 </tbody>
 </table>
@@ -446,28 +446,28 @@ a { color: #1858a7; }
 <tbody>
 <tr>
 <td>Claude Opus 5.6</td>
-<td>93.5% (range 93.2%–94.0%, σ 0.2)</td>
-<td>93.5% (range 93.2%–93.8%, σ 0.2)</td>
+<td>95.7% (range 95.4%–96.2%, σ 0.2)</td>
+<td>95.8% (range 95.4%–96.0%, σ 0.2)</td>
 </tr>
 <tr>
 <td>Claude Fable 5.2</td>
-<td>91.7% (range 91.1%–92.4%, σ 0.5)</td>
-<td>91.8% (range 91.3%–92.1%, σ 0.3)</td>
+<td>93.9% (range 93.3%–94.7%, σ 0.5)</td>
+<td>94.0% (range 93.5%–94.3%, σ 0.2)</td>
 </tr>
 <tr>
 <td>Gemini 4 Carbon</td>
-<td>89.8% (range 88.6%–90.8%, σ 0.7)</td>
-<td>91.4% (range 90.5%–92.5%, σ 0.5)</td>
+<td>91.7% (range 90.2%–92.8%, σ 0.8)</td>
+<td>93.5% (range 92.6%–94.7%, σ 0.6)</td>
 </tr>
 <tr>
 <td>Gemini Helium</td>
-<td>89.1% (range 88.4%–89.7%, σ 0.5)</td>
-<td>90.5% (range 89.1%–91.3%, σ 0.6)</td>
+<td>91.3% (range 90.4%–91.9%, σ 0.5)</td>
+<td>92.7% (range 91.5%–93.5%, σ 0.6)</td>
 </tr>
 <tr>
 <td>GPT-6.3 Astra</td>
-<td>90.4% (range 90.0%–91.1%, σ 0.4)</td>
-<td>91.5% (range 90.6%–92.3%, σ 0.4)</td>
+<td>92.6% (range 92.2%–93.3%, σ 0.4)</td>
+<td>93.7% (range 92.8%–94.5%, σ 0.4)</td>
 </tr>
 </tbody>
 </table>
@@ -526,27 +526,6 @@ a { color: #1858a7; }
 </thead>
 <tbody>
 <tr>
-<td>24</td>
-<td>1768 MV 01 16 n1</td>
-<td>74.6%</td>
-<td>73.6%</td>
-<td>-1.0</td>
-</tr>
-<tr>
-<td>10</td>
-<td>1768 05 08 n3</td>
-<td>74.1%</td>
-<td>79.1%</td>
-<td>+5.0</td>
-</tr>
-<tr>
-<td>27</td>
-<td>1768 MV 02 20 n1</td>
-<td>78.7%</td>
-<td>78.6%</td>
-<td>±0.0</td>
-</tr>
-<tr>
 <td>37</td>
 <td>1770 05 28 n2</td>
 <td>79.8%</td>
@@ -559,6 +538,27 @@ a { color: #1858a7; }
 <td>82.2%</td>
 <td>82.4%</td>
 <td>+0.2</td>
+</tr>
+<tr>
+<td>24</td>
+<td>1768 MV 01 16 n1</td>
+<td>83.9%</td>
+<td>82.9%</td>
+<td>-1.0</td>
+</tr>
+<tr>
+<td>34</td>
+<td>1770 05 21 n2</td>
+<td>82.8%</td>
+<td>87.2%</td>
+<td>+4.5</td>
+</tr>
+<tr>
+<td>10</td>
+<td>1768 05 08 n3</td>
+<td>83.8%</td>
+<td>89.3%</td>
+<td>+5.5</td>
 </tr>
 </tbody>
 </table>
@@ -575,17 +575,17 @@ a { color: #1858a7; }
 </thead>
 <tbody>
 <tr>
-<td>39</td>
-<td>1770 08 20</td>
-<td>99.8%</td>
+<td>18</td>
+<td>1768 09 12</td>
+<td>99.9%</td>
 <td>100.0%</td>
 <td>±0.0</td>
 </tr>
 <tr>
-<td>18</td>
-<td>1768 09 12</td>
-<td>99.9%</td>
-<td>99.9%</td>
+<td>39</td>
+<td>1770 08 20</td>
+<td>99.8%</td>
+<td>100.0%</td>
 <td>±0.0</td>
 </tr>
 <tr>
@@ -603,11 +603,11 @@ a { color: #1858a7; }
 <td>-0.3</td>
 </tr>
 <tr>
-<td>30</td>
-<td>1769 05 08 n2</td>
-<td>99.1%</td>
-<td>99.6%</td>
-<td>+0.4</td>
+<td>15</td>
+<td>1768 05 09 n3</td>
+<td>99.2%</td>
+<td>99.7%</td>
+<td>+0.5</td>
 </tr>
 </tbody>
 </table>

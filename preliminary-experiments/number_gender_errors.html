@@ -20,7 +20,7 @@ a { color: #1858a7; }
 <body>
 <p class="back"><a href="/preliminary-experiments/">&larr; Preliminary Experiments</a></p>
 <h1>Number, Gender and Plural Errors in Q10, Q12 and Q22</h1>
-<p class="dates">Page generated: 2026-12-29<br>Data collected: 2026-12-28</p>
+<p class="dates">Page generated: 2026-12-30<br>Data collected: 2026-12-28<br>Ground truth version: 2026-12-30</p>
 <p>Wrong numbers and wrong gender or plural endings in the answers to three questions: <strong>Q10</strong> (the two words after each "con"), <strong>Q12</strong> (the two words after each "e") and <strong>Q22</strong> (the text beside each bracket). Every answer from the five models is compared with the ground truth: 39 pages, naive and guided, 10 runs each.</p>
 <p>Across all models there are <strong>106 wrong numbers</strong> and <strong>126 wrong gender or plural endings</strong>. They come from a small number of phrases that models get wrong again and again.</p>
 <ul>
@@ -43,7 +43,7 @@ a { color: #1858a7; }
 <li><strong>One phrase accounts for more than half of the number errors.</strong> On page 13, "tre domestici" was returned as "due domestici" in 59 of 100 answers.</li>
 <li><strong>Guidance made a clear difference to number errors for one model only.</strong> GPT-6.3 Astra made 20 in the naive condition and 1 in the guided condition. For the other models guidance did not reduce them.</li>
 <li><strong>Some errors change who was travelling.</strong> Daughters become sons on two pages only. On page 4, "due figliuole" (two daughters) became "due figli" (two sons, or two children) in 48 of 100 answers, from all five models. On page 29, "figlia" (daughter) became "figlio" (son) in 19 of 20 answers from GPT-6.3 Astra, and in none from the other models.</li>
-<li><strong>The scores barely show these errors.</strong> Answers are scored by the share of correct letters. "Tre figliuoli" for "due figliuoli" still scores 0.85 of 1, and "un figlio" for "una figlia" would score 0.85. "Un figliolo" for "un figliuolo", a spelling difference that does not change the meaning, scores 0.92.</li>
+<li><strong>The scores barely show these errors.</strong> Answers are scored by the share of correct letters. "Tre figliuoli" for "due figliuoli" still scores 0.85 of 1, and "un figlio" for "una figlia" would score 0.85.</li>
 </ul>
 <p>The search was automatic. It compares number words and a list of common words for people, so an unusual misspelling could have been missed.</p>
 </body>

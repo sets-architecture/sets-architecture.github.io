@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1164 366" width="1164" height="366" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1164" height="366" fill="#ffffff"/>
+<text x="54" y="274.0" text-anchor="end" font-size="11">0</text>
+<text x="54" y="237.3" text-anchor="end" font-size="11">20</text>
+<text x="54" y="200.7" text-anchor="end" font-size="11">40</text>
+<text x="54" y="164.0" text-anchor="end" font-size="11">60</text>
+<text x="54" y="127.3" text-anchor="end" font-size="11">80</text>
+<text x="54" y="90.7" text-anchor="end" font-size="11">100</text>
+<text x="54" y="54.0" text-anchor="end" font-size="11">120</text>
+<text transform="translate(20,160.0) rotate(-90)" text-anchor="middle" font-size="13">Index, 1 bracket = 100 (guided)</text>
+<text x="162.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude Opus 5.6</text>
+<text x="162.0" y="36" text-anchor="middle" font-size="10" fill="#666666">at 1 bracket: Q20 100% · Q22 100%</text>
+<line x1="62" y1="270.0" x2="262" y2="270.0" stroke="#eeeeee"/>
+<line x1="62" y1="233.3" x2="262" y2="233.3" stroke="#eeeeee"/>
+<line x1="62" y1="196.7" x2="262" y2="196.7" stroke="#eeeeee"/>
+<line x1="62" y1="160.0" x2="262" y2="160.0" stroke="#eeeeee"/>
+<line x1="62" y1="123.3" x2="262" y2="123.3" stroke="#eeeeee"/>
+<line x1="62" y1="86.7" x2="262" y2="86.7" stroke="#eeeeee"/>
+<line x1="62" y1="50.0" x2="262" y2="50.0" stroke="#eeeeee"/>
+<line x1="62" y1="86.7" x2="262" y2="86.7" stroke="#999999" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="62" y1="270" x2="262" y2="270" stroke="#444444"/>
+<path d="M87.0,86.7 L137.0,86.7 L187.0,86.7 L237.0,86.7" fill="none" stroke="#444444" stroke-width="2"/>
+<circle cx="87.0" cy="86.7" r="3" fill="#444444"><title>Claude Opus 5.6 Q20 Guided 1: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="137.0" cy="86.7" r="3" fill="#444444"><title>Claude Opus 5.6 Q20 Guided 2: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="187.0" cy="86.7" r="3" fill="#444444"><title>Claude Opus 5.6 Q20 Guided 3–4: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="237.0" cy="86.7" r="3" fill="#444444"><title>Claude Opus 5.6 Q20 Guided 5+: index 100 (accuracy 100.0%)</title></circle>
+<path d="M87.0,86.7 L137.0,87.5 L187.0,86.7 L237.0,88.4" fill="none" stroke="#a68bd6" stroke-width="2"/>
+<rect x="84.2" y="83.9" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Opus 5.6 Q22 Guided 1: index 100 (accuracy 100.0%)</title></rect>
+<rect x="134.2" y="84.7" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Opus 5.6 Q22 Guided 2: index 100 (accuracy 99.6%)</title></rect>
+<rect x="184.2" y="83.9" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Opus 5.6 Q22 Guided 3–4: index 100 (accuracy 100.0%)</title></rect>
+<rect x="234.2" y="85.6" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Opus 5.6 Q22 Guided 5+: index 99 (accuracy 99.1%)</title></rect>
+<text x="87.0" y="284" text-anchor="middle" font-size="10">1</text>
+<text x="87.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="137.0" y="284" text-anchor="middle" font-size="10">2</text>
+<text x="137.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="187.0" y="284" text-anchor="middle" font-size="10">3–4</text>
+<text x="187.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="237.0" y="284" text-anchor="middle" font-size="10">5+</text>
+<text x="237.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="384.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Claude Fable 5.2</text>
+<text x="384.0" y="36" text-anchor="middle" font-size="10" fill="#666666">at 1 bracket: Q20 100% · Q22 99%</text>
+<line x1="284" y1="270.0" x2="484" y2="270.0" stroke="#eeeeee"/>
+<line x1="284" y1="233.3" x2="484" y2="233.3" stroke="#eeeeee"/>
+<line x1="284" y1="196.7" x2="484" y2="196.7" stroke="#eeeeee"/>
+<line x1="284" y1="160.0" x2="484" y2="160.0" stroke="#eeeeee"/>
+<line x1="284" y1="123.3" x2="484" y2="123.3" stroke="#eeeeee"/>
+<line x1="284" y1="86.7" x2="484" y2="86.7" stroke="#eeeeee"/>
+<line x1="284" y1="50.0" x2="484" y2="50.0" stroke="#eeeeee"/>
+<line x1="284" y1="86.7" x2="484" y2="86.7" stroke="#999999" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="284" y1="270" x2="484" y2="270" stroke="#444444"/>
+<path d="M309.0,86.7 L359.0,86.7 L409.0,86.7 L459.0,92.3" fill="none" stroke="#444444" stroke-width="2"/>
+<circle cx="309.0" cy="86.7" r="3" fill="#444444"><title>Claude Fable 5.2 Q20 Guided 1: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="359.0" cy="86.7" r="3" fill="#444444"><title>Claude Fable 5.2 Q20 Guided 2: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="409.0" cy="86.7" r="3" fill="#444444"><title>Claude Fable 5.2 Q20 Guided 3–4: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="459.0" cy="92.3" r="3" fill="#444444"><title>Claude Fable 5.2 Q20 Guided 5+: index 97 (accuracy 96.9%)</title></circle>
+<path d="M309.0,86.7 L359.0,87.2 L409.0,86.1 L459.0,90.2" fill="none" stroke="#a68bd6" stroke-width="2"/>
+<rect x="306.2" y="83.9" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Fable 5.2 Q22 Guided 1: index 100 (accuracy 99.4%)</title></rect>
+<rect x="356.2" y="84.4" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Fable 5.2 Q22 Guided 2: index 100 (accuracy 99.1%)</title></rect>
+<rect x="406.2" y="83.3" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Fable 5.2 Q22 Guided 3–4: index 100 (accuracy 99.7%)</title></rect>
+<rect x="456.2" y="87.4" width="5.6" height="5.6" fill="#a68bd6"><title>Claude Fable 5.2 Q22 Guided 5+: index 98 (accuracy 97.4%)</title></rect>
+<text x="309.0" y="284" text-anchor="middle" font-size="10">1</text>
+<text x="309.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="359.0" y="284" text-anchor="middle" font-size="10">2</text>
+<text x="359.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="409.0" y="284" text-anchor="middle" font-size="10">3–4</text>
+<text x="409.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="459.0" y="284" text-anchor="middle" font-size="10">5+</text>
+<text x="459.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="606.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini 4 Carbon</text>
+<text x="606.0" y="36" text-anchor="middle" font-size="10" fill="#666666">at 1 bracket: Q20 100% · Q22 100%</text>
+<line x1="506" y1="270.0" x2="706" y2="270.0" stroke="#eeeeee"/>
+<line x1="506" y1="233.3" x2="706" y2="233.3" stroke="#eeeeee"/>
+<line x1="506" y1="196.7" x2="706" y2="196.7" stroke="#eeeeee"/>
+<line x1="506" y1="160.0" x2="706" y2="160.0" stroke="#eeeeee"/>
+<line x1="506" y1="123.3" x2="706" y2="123.3" stroke="#eeeeee"/>
+<line x1="506" y1="86.7" x2="706" y2="86.7" stroke="#eeeeee"/>
+<line x1="506" y1="50.0" x2="706" y2="50.0" stroke="#eeeeee"/>
+<line x1="506" y1="86.7" x2="706" y2="86.7" stroke="#999999" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="506" y1="270" x2="706" y2="270" stroke="#444444"/>
+<path d="M531.0,86.7 L581.0,86.7 L631.0,86.7 L681.0,89.5" fill="none" stroke="#444444" stroke-width="2"/>
+<circle cx="531.0" cy="86.7" r="3" fill="#444444"><title>Gemini 4 Carbon Q20 Guided 1: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="581.0" cy="86.7" r="3" fill="#444444"><title>Gemini 4 Carbon Q20 Guided 2: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="631.0" cy="86.7" r="3" fill="#444444"><title>Gemini 4 Carbon Q20 Guided 3–4: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="681.0" cy="89.5" r="3" fill="#444444"><title>Gemini 4 Carbon Q20 Guided 5+: index 98 (accuracy 98.5%)</title></circle>
+<path d="M531.0,86.7 L581.0,87.6 L631.0,89.0 L681.0,90.8" fill="none" stroke="#a68bd6" stroke-width="2"/>
+<rect x="528.2" y="83.9" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini 4 Carbon Q22 Guided 1: index 100 (accuracy 100.0%)</title></rect>
+<rect x="578.2" y="84.8" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini 4 Carbon Q22 Guided 2: index 99 (accuracy 99.5%)</title></rect>
+<rect x="628.2" y="86.2" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini 4 Carbon Q22 Guided 3–4: index 99 (accuracy 98.8%)</title></rect>
+<rect x="678.2" y="88.0" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini 4 Carbon Q22 Guided 5+: index 98 (accuracy 97.8%)</title></rect>
+<text x="531.0" y="284" text-anchor="middle" font-size="10">1</text>
+<text x="531.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="581.0" y="284" text-anchor="middle" font-size="10">2</text>
+<text x="581.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="631.0" y="284" text-anchor="middle" font-size="10">3–4</text>
+<text x="631.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="681.0" y="284" text-anchor="middle" font-size="10">5+</text>
+<text x="681.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="828.0" y="20" text-anchor="middle" font-size="13" font-weight="600">Gemini Helium</text>
+<text x="828.0" y="36" text-anchor="middle" font-size="10" fill="#666666">at 1 bracket: Q20 100% · Q22 100%</text>
+<line x1="728" y1="270.0" x2="928" y2="270.0" stroke="#eeeeee"/>
+<line x1="728" y1="233.3" x2="928" y2="233.3" stroke="#eeeeee"/>
+<line x1="728" y1="196.7" x2="928" y2="196.7" stroke="#eeeeee"/>
+<line x1="728" y1="160.0" x2="928" y2="160.0" stroke="#eeeeee"/>
+<line x1="728" y1="123.3" x2="928" y2="123.3" stroke="#eeeeee"/>
+<line x1="728" y1="86.7" x2="928" y2="86.7" stroke="#eeeeee"/>
+<line x1="728" y1="50.0" x2="928" y2="50.0" stroke="#eeeeee"/>
+<line x1="728" y1="86.7" x2="928" y2="86.7" stroke="#999999" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="728" y1="270" x2="928" y2="270" stroke="#444444"/>
+<path d="M753.0,86.7 L803.0,86.7 L853.0,98.1 L903.0,96.5" fill="none" stroke="#444444" stroke-width="2"/>
+<circle cx="753.0" cy="86.7" r="3" fill="#444444"><title>Gemini Helium Q20 Guided 1: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="803.0" cy="86.7" r="3" fill="#444444"><title>Gemini Helium Q20 Guided 2: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="853.0" cy="98.1" r="3" fill="#444444"><title>Gemini Helium Q20 Guided 3–4: index 94 (accuracy 93.8%)</title></circle>
+<circle cx="903.0" cy="96.5" r="3" fill="#444444"><title>Gemini Helium Q20 Guided 5+: index 95 (accuracy 94.6%)</title></circle>
+<path d="M753.0,86.7 L803.0,89.2 L853.0,89.0 L903.0,93.6" fill="none" stroke="#a68bd6" stroke-width="2"/>
+<rect x="750.2" y="83.9" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini Helium Q22 Guided 1: index 100 (accuracy 99.9%)</title></rect>
+<rect x="800.2" y="86.4" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini Helium Q22 Guided 2: index 99 (accuracy 98.5%)</title></rect>
+<rect x="850.2" y="86.2" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini Helium Q22 Guided 3–4: index 99 (accuracy 98.6%)</title></rect>
+<rect x="900.2" y="90.8" width="5.6" height="5.6" fill="#a68bd6"><title>Gemini Helium Q22 Guided 5+: index 96 (accuracy 96.1%)</title></rect>
+<text x="753.0" y="284" text-anchor="middle" font-size="10">1</text>
+<text x="753.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="803.0" y="284" text-anchor="middle" font-size="10">2</text>
+<text x="803.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="853.0" y="284" text-anchor="middle" font-size="10">3–4</text>
+<text x="853.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="903.0" y="284" text-anchor="middle" font-size="10">5+</text>
+<text x="903.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="1050.0" y="20" text-anchor="middle" font-size="13" font-weight="600">GPT-6.3 Astra</text>
+<text x="1050.0" y="36" text-anchor="middle" font-size="10" fill="#666666">at 1 bracket: Q20 100% · Q22 100%</text>
+<line x1="950" y1="270.0" x2="1150" y2="270.0" stroke="#eeeeee"/>
+<line x1="950" y1="233.3" x2="1150" y2="233.3" stroke="#eeeeee"/>
+<line x1="950" y1="196.7" x2="1150" y2="196.7" stroke="#eeeeee"/>
+<line x1="950" y1="160.0" x2="1150" y2="160.0" stroke="#eeeeee"/>
+<line x1="950" y1="123.3" x2="1150" y2="123.3" stroke="#eeeeee"/>
+<line x1="950" y1="86.7" x2="1150" y2="86.7" stroke="#eeeeee"/>
+<line x1="950" y1="50.0" x2="1150" y2="50.0" stroke="#eeeeee"/>
+<line x1="950" y1="86.7" x2="1150" y2="86.7" stroke="#999999" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="950" y1="270" x2="1150" y2="270" stroke="#444444"/>
+<path d="M975.0,86.7 L1025.0,86.7 L1075.0,86.7 L1125.0,86.7" fill="none" stroke="#444444" stroke-width="2"/>
+<circle cx="975.0" cy="86.7" r="3" fill="#444444"><title>GPT-6.3 Astra Q20 Guided 1: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="1025.0" cy="86.7" r="3" fill="#444444"><title>GPT-6.3 Astra Q20 Guided 2: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="1075.0" cy="86.7" r="3" fill="#444444"><title>GPT-6.3 Astra Q20 Guided 3–4: index 100 (accuracy 100.0%)</title></circle>
+<circle cx="1125.0" cy="86.7" r="3" fill="#444444"><title>GPT-6.3 Astra Q20 Guided 5+: index 100 (accuracy 100.0%)</title></circle>
+<path d="M975.0,86.7 L1025.0,89.7 L1075.0,87.2 L1125.0,90.5" fill="none" stroke="#a68bd6" stroke-width="2"/>
+<rect x="972.2" y="83.9" width="5.6" height="5.6" fill="#a68bd6"><title>GPT-6.3 Astra Q22 Guided 1: index 100 (accuracy 99.9%)</title></rect>
+<rect x="1022.2" y="86.9" width="5.6" height="5.6" fill="#a68bd6"><title>GPT-6.3 Astra Q22 Guided 2: index 98 (accuracy 98.3%)</title></rect>
+<rect x="1072.2" y="84.4" width="5.6" height="5.6" fill="#a68bd6"><title>GPT-6.3 Astra Q22 Guided 3–4: index 100 (accuracy 99.6%)</title></rect>
+<rect x="1122.2" y="87.7" width="5.6" height="5.6" fill="#a68bd6"><title>GPT-6.3 Astra Q22 Guided 5+: index 98 (accuracy 97.8%)</title></rect>
+<text x="975.0" y="284" text-anchor="middle" font-size="10">1</text>
+<text x="975.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">6</text>
+<text x="1025.0" y="284" text-anchor="middle" font-size="10">2</text>
+<text x="1025.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">7</text>
+<text x="1075.0" y="284" text-anchor="middle" font-size="10">3–4</text>
+<text x="1075.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">8</text>
+<text x="1125.0" y="284" text-anchor="middle" font-size="10">5+</text>
+<text x="1125.0" y="297" text-anchor="middle" font-size="8.5" fill="#888888">13</text>
+<text x="54" y="297" text-anchor="end" font-size="8.5" fill="#888888">pages</text>
+<text x="606.0" y="318" text-anchor="middle" font-size="13">Brackets on the page</text>
+<line x1="231.5" y1="342" x2="249.5" y2="342" stroke="#444444" stroke-width="2"/>
+<circle cx="240.5" cy="342.0" r="3" fill="#444444"></circle>
+<text x="255.5" y="346" font-size="12">Q20 brackets per column (exact match)</text>
+<line x1="530.5" y1="342" x2="548.5" y2="342" stroke="#a68bd6" stroke-width="2"/>
+<rect x="536.7" y="339.2" width="5.6" height="5.6" fill="#a68bd6"></rect>
+<text x="554.5" y="346" font-size="12">Q22 annotation text (character-level F1)</text>
+<line x1="850.5" y1="342" x2="868.5" y2="342" stroke="#999999" stroke-dasharray="4,3"/>
+<text x="874.5" y="346" font-size="12">100 = no change</text>
+</svg>

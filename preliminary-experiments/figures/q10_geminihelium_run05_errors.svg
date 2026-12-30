@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 606 169" width="606" height="169" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" fill="#222222">
+<rect width="606" height="169" fill="#ffffff"/>
+<text x="10.6" y="20" font-size="14" font-weight="600">Gemini Helium · Q10 · Run 5</text>
+<rect x="1" y="30" width="604" height="28" fill="#f5f5f5"/>
+<text x="10.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Page</text>
+<text x="74.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Ground truth</text>
+<text x="254.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Naive</text>
+<text x="434.6" y="48.6" text-anchor="start" font-size="13.6" font-weight="700">Guided</text>
+<text x="74.6" y="73.6" text-anchor="start" font-size="13.6">tre fratelli</text>
+<text x="254.6" y="73.6" text-anchor="start" font-size="13.6" font-weight="700">tre f.lli</text>
+<text x="434.6" y="73.6" text-anchor="start" font-size="13.6" font-weight="700">tre f.lli</text>
+<text x="74.6" y="95.6" text-anchor="start" font-size="13.6">due figliuole</text>
+<text x="254.6" y="95.6" text-anchor="start" font-size="13.6">due figliuole</text>
+<text x="434.6" y="95.6" text-anchor="start" font-size="13.6" font-weight="700">due figliuoli</text>
+<text x="74.6" y="117.6" text-anchor="start" font-size="13.6">tre domestici</text>
+<text x="254.6" y="117.6" text-anchor="start" font-size="13.6" font-weight="700">due domestici</text>
+<text x="434.6" y="117.6" text-anchor="start" font-size="13.6" font-weight="700">due domestici</text>
+<text x="74.6" y="139.6" text-anchor="start" font-size="13.6">un suo</text>
+<text x="254.6" y="139.6" text-anchor="start" font-size="13.6" font-weight="700">suo figliuolo</text>
+<text x="434.6" y="139.6" text-anchor="start" font-size="13.6" font-weight="700">suo figliuolo</text>
+<text x="74.6" y="161.6" text-anchor="start" font-size="13.6">un figliuolo</text>
+<text x="254.6" y="161.6" text-anchor="start" font-size="13.6" font-weight="700">suo figliuolo</text>
+<text x="434.6" y="161.6" text-anchor="start" font-size="13.6">un figliuolo</text>
+<text x="10.6" y="73.6" text-anchor="start" font-size="13.6">p2</text>
+<text x="10.6" y="95.6" text-anchor="start" font-size="13.6">p4</text>
+<text x="10.6" y="117.6" text-anchor="start" font-size="13.6">p13</text>
+<text x="10.6" y="139.6" text-anchor="start" font-size="13.6">p17</text>
+<text x="10.6" y="161.6" text-anchor="start" font-size="13.6">p37</text>
+<line x1="1" y1="30" x2="605" y2="30" stroke="#e0e0e0"/>
+<line x1="1" y1="58" x2="605" y2="58" stroke="#e0e0e0"/>
+<line x1="1" y1="80" x2="605" y2="80" stroke="#e0e0e0"/>
+<line x1="1" y1="102" x2="605" y2="102" stroke="#e0e0e0"/>
+<line x1="1" y1="124" x2="605" y2="124" stroke="#e0e0e0"/>
+<line x1="1" y1="146" x2="605" y2="146" stroke="#e0e0e0"/>
+<line x1="1" y1="168" x2="605" y2="168" stroke="#e0e0e0"/>
+<line x1="1" y1="30" x2="1" y2="168" stroke="#e0e0e0"/>
+<line x1="65" y1="30" x2="65" y2="168" stroke="#e0e0e0"/>
+<line x1="245" y1="30" x2="245" y2="168" stroke="#e0e0e0"/>
+<line x1="425" y1="30" x2="425" y2="168" stroke="#e0e0e0"/>
+<line x1="605" y1="30" x2="605" y2="168" stroke="#e0e0e0"/>
+</svg>
