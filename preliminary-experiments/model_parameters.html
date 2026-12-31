@@ -19,13 +19,13 @@ a { color: #1858a7; }
 <body>
 <p class="back"><a href="/preliminary-experiments/">&larr; Preliminary Experiments</a></p>
 <h1>Model parameters: what each model is sent, and why</h1>
-<p class="dates">Page generated: 2026-12-29<br>Source updated: 2026-12-29</p>
+<p class="dates">Page generated: 2026-12-31<br>Source updated: 2026-12-31</p>
 <p>Applies to every call in both experiments: question answering (guided and naive) and
 data extraction (phases N naive, G guided, T + transcription). Vendor documentation was read on 2026-12-28, and the
 behaviour marked <em>verified</em> was observed from the APIs that day.</p>
 <h2 id="the-rule-applied-to-every-model">The rule applied to every model</h2>
 <ol>
-<li><strong>One sampling setting, the vendor default.</strong> The original experiments ran at
+<li><strong>One sampling setting, the vendor default.</strong> The early-2026 models ran at
    temperature 0. None of these five models allows that (details per model
    below). Temperature is therefore not sent to any model. Checkpoints carry the
    label <code>single</code> instead of <code>t0</code>.</li>
@@ -46,7 +46,7 @@ behaviour marked <em>verified</em> was observed from the APIs that day.</p>
 <li>the frozen prompt text;</li>
 <li>the same image per page in both experiments, rotated
  upright from its EXIF tag and re-encoded, so the bytes sent are identical;</li>
-<li>the original per-provider message layout;</li>
+<li>the early-2026 per-provider message layout;</li>
 <li>JSON mode where the provider has one;</li>
 <li>one parsing rule: Claude's code fence is stripped, otherwise the output must
  be strict JSON;</li>
@@ -140,7 +140,7 @@ behaviour marked <em>verified</em> was observed from the APIs that day.</p>
 <tr>
 <td><code>thinking</code></td>
 <td>not sent (adaptive)</td>
-<td>Adaptive thinking is the only mode. <code>"disabled"</code> and fixed <code>budget_tokens</code> both return 400. The original <code>claude_thinking</code> variant used a 10,000-token budget, which is no longer accepted.</td>
+<td>Adaptive thinking is the only mode. <code>"disabled"</code> and fixed <code>budget_tokens</code> both return 400. The early-2026 <code>claude_thinking</code> variant used a 10,000-token budget, which is no longer accepted.</td>
 </tr>
 <tr>
 <td><code>max_tokens</code></td>
@@ -155,12 +155,12 @@ behaviour marked <em>verified</em> was observed from the APIs that day.</p>
 <tr>
 <td>Message layout</td>
 <td>image, then prompt, one user turn</td>
-<td>Same as the original Claude calls. No system prompt and no prefill (prefill is rejected on current models).</td>
+<td>Same as the early-2026 Claude calls. No system prompt and no prefill (prefill is rejected on current models).</td>
 </tr>
 <tr>
 <td>JSON</td>
 <td>prompt instruction only; one code fence stripped</td>
-<td>Same as the original. We do not use Anthropic's schema-enforced structured outputs, because the other models get JSON mode only, not a schema.</td>
+<td>Same as for the early-2026 models. We do not use Anthropic's schema-enforced structured outputs, because the other models get JSON mode only, not a schema.</td>
 </tr>
 </tbody>
 </table>
@@ -363,7 +363,7 @@ sending when that job was stopped.</p>
 <tr>
 <td><code>thinking_config.thinking_level</code></td>
 <td><code>medium</code></td>
-<td>Google lists Carbon's default as medium, with low, medium and high allowed and no "off". <code>thinking_budget</code> returns 400 on Carbon, so the level is the only control. The original Gemini 3.1 runs had a related problem: the budget was silently ignored.</td>
+<td>Google lists Carbon's default as medium, with low, medium and high allowed and no "off". <code>thinking_budget</code> returns 400 on Carbon, so the level is the only control. The early-2026 Gemini 3.1 Pro Preview runs had a related problem: the budget was silently ignored.</td>
 </tr>
 <tr>
 <td><code>max_output_tokens</code></td>
@@ -378,12 +378,12 @@ sending when that job was stopped.</p>
 <tr>
 <td><code>response_mime_type</code></td>
 <td><code>application/json</code></td>
-<td>As in the original Gemini calls.</td>
+<td>As in the early-2026 Gemini calls.</td>
 </tr>
 <tr>
 <td>Message layout</td>
 <td>prompt, then image</td>
-<td>Same as the original.</td>
+<td>Same as for the early-2026 models.</td>
 </tr>
 </tbody>
 </table>
@@ -458,7 +458,7 @@ customers. These runs used the Gemini API (AI Studio).</p>
 </tr>
 <tr>
 <td>API</td>
-<td><strong>Responses API</strong> (the originals used Chat Completions)</td>
+<td><strong>Responses API</strong> (the early-2026 runs used Chat Completions)</td>
 <td>OpenAI: "Reasoning models work better with the Responses API … you'll get improved model intelligence and performance by using Responses." The request content is unchanged; only the endpoint differs.</td>
 </tr>
 <tr>
@@ -469,7 +469,7 @@ customers. These runs used the Gemini API (AI Studio).</p>
 <tr>
 <td><code>max_output_tokens</code></td>
 <td>64,000</td>
-<td>Reasoning tokens count against the cap. OpenAI: "reserving at least 25,000 tokens for reasoning and outputs". The originals' 4,096 would risk cutting answers off.</td>
+<td>Reasoning tokens count against the cap. OpenAI: "reserving at least 25,000 tokens for reasoning and outputs". The early-2026 limit of 4,096 would risk cutting answers off.</td>
 </tr>
 <tr>
 <td><code>temperature</code>, <code>top_p</code></td>
@@ -479,17 +479,17 @@ customers. These runs used the Gemini API (AI Studio).</p>
 <tr>
 <td><code>text.format</code></td>
 <td><code>json_object</code></td>
-<td>The Responses API equivalent of the original <code>response_format=json_object</code>.</td>
+<td>The Responses API equivalent of the early-2026 <code>response_format=json_object</code>.</td>
 </tr>
 <tr>
 <td>Message layout</td>
 <td>system message, then prompt, then image</td>
-<td>Same as the original. The system message is verbatim: "You are a precise document analysis assistant. Return only valid JSON."</td>
+<td>Same as for the early-2026 models. The system message is verbatim: "You are a precise document analysis assistant. Return only valid JSON."</td>
 </tr>
 <tr>
 <td>Image <code>detail</code></td>
 <td>not set (API default)</td>
-<td>As in the originals.</td>
+<td>As in the early-2026 runs.</td>
 </tr>
 <tr>
 <td><code>store</code></td>

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 475" width="758" height="475" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2a78d6" stop-opacity="1"/><stop offset="1" stop-color="#2a78d6" stop-opacity="0.08"/></linearGradient></defs>
+<rect width="758" height="475" fill="#ffffff"/>
+<rect x="0" y="5" width="12" height="10" fill="#2a78d6"/>
+<text x="17" y="14" font-size="11" fill="#0b0b0b">Names spelled exactly right</text>
+<rect x="205" y="5" width="22" height="10" fill="url(#fade)"/>
+<text x="232" y="14" font-size="11" fill="#0b0b0b">Range across runs</text>
+<rect x="357" y="5" width="12" height="10" fill="#c9c8c2"/>
+<text x="374" y="14" font-size="11" fill="#0b0b0b">Travelers matched</text>
+<rect x="499" y="5" width="12" height="10" fill="#f0efec"/>
+<text x="516" y="14" font-size="11" fill="#0b0b0b">Not matched</text>
+<rect x="607" y="4" width="2" height="12" fill="#0b0b0b"/>
+<text x="614" y="14" font-size="11" fill="#0b0b0b">Mean</text>
+<text x="0" y="34" font-size="10" fill="#52514e">Full bar: all 650 answers possible (every ground-truth traveler × 10 runs) · all runs pooled · range: lowest to highest single run, × 10</text>
+<text x="0" y="50" font-size="10" fill="#52514e">Exactly right: no character edits · counts at right: exact / matched</text>
+<text x="0" y="82" font-size="11.5" font-weight="600" fill="#0b0b0b">N: image only</text>
+<text x="0" y="102.5" font-size="10.5" fill="#0b0b0b">Claude</text>
+<rect x="118" y="92" width="560" height="13" fill="#f0efec"><title>Claude, N: 141 of 650 not matched</title></rect>
+<rect x="118" y="92" width="438.52" height="13" fill="#c9c8c2"><title>Claude, N: 509 of 650 matched</title></rect>
+<rect x="118" y="92" width="94.77" height="13" fill="#2a78d6"><title>Claude, N: lowest run 11 exact (×10 = 110)</title></rect>
+<rect x="212.77" y="92" width="17.23" height="13" fill="url(#fade)"><title>Claude, N: runs ranged 11–13 exact (×10 = 110–130)</title></rect>
+<rect x="222.11" y="90" width="2" height="17" fill="#0b0b0b"><title>Claude, N: 122 exact over 10 runs (mean 12.2 per run)</title></rect>
+<text x="686" y="102.5" font-size="9.5" fill="#52514e">122 / 509</text>
+<text x="0" y="121.5" font-size="10.5" fill="#0b0b0b">GPT</text>
+<rect x="118" y="111" width="560" height="13" fill="#f0efec"><title>GPT, N: 354 of 650 not matched</title></rect>
+<rect x="118" y="111" width="255.02" height="13" fill="#c9c8c2"><title>GPT, N: 296 of 650 matched</title></rect>
+<rect x="118" y="111" width="17.23" height="13" fill="#2a78d6"><title>GPT, N: lowest run 2 exact (×10 = 20)</title></rect>
+<rect x="135.23" y="111" width="8.62" height="13" fill="url(#fade)"><title>GPT, N: runs ranged 2–3 exact (×10 = 20–30)</title></rect>
+<rect x="136.82" y="109" width="2" height="17" fill="#0b0b0b"><title>GPT, N: 23 exact over 10 runs (mean 2.3 per run)</title></rect>
+<text x="686" y="121.5" font-size="9.5" fill="#52514e">23 / 296</text>
+<text x="0" y="140.5" font-size="10.5" fill="#0b0b0b">Gemini 2.5</text>
+<rect x="118" y="130" width="560" height="13" fill="#f0efec"><title>Gemini 2.5, N: 254 of 650 not matched</title></rect>
+<rect x="118" y="130" width="341.17" height="13" fill="#c9c8c2"><title>Gemini 2.5, N: 396 of 650 matched</title></rect>
+<rect x="118" y="130" width="51.69" height="13" fill="#2a78d6"><title>Gemini 2.5, N: lowest run 6 exact (×10 = 60)</title></rect>
+<rect x="169.69" y="130" width="34.46" height="13" fill="url(#fade)"><title>Gemini 2.5, N: runs ranged 6–10 exact (×10 = 60–100)</title></rect>
+<rect x="187.65" y="128" width="2" height="17" fill="#0b0b0b"><title>Gemini 2.5, N: 82 exact over 10 runs (mean 8.2 per run)</title></rect>
+<text x="686" y="140.5" font-size="9.5" fill="#52514e">82 / 396</text>
+<text x="0" y="159.5" font-size="10.5" fill="#0b0b0b">Gemini 3.1</text>
+<rect x="118" y="149" width="560" height="13" fill="#f0efec"><title>Gemini 3.1, N: 80 of 650 not matched</title></rect>
+<rect x="118" y="149" width="491.08" height="13" fill="#c9c8c2"><title>Gemini 3.1, N: 570 of 650 matched</title></rect>
+<rect x="118" y="149" width="198.15" height="13" fill="#2a78d6"><title>Gemini 3.1, N: lowest run 23 exact (×10 = 230)</title></rect>
+<rect x="315.15" y="147" width="2" height="17" fill="#0b0b0b"><title>Gemini 3.1, N: 230 exact over 10 runs (mean 23.0 per run)</title></rect>
+<text x="686" y="159.5" font-size="9.5" fill="#52514e">230 / 570</text>
+<text x="0" y="178.5" font-size="10.5" fill="#0b0b0b">Claude Thinking</text>
+<rect x="118" y="168" width="560" height="13" fill="#f0efec"><title>Claude Thinking, N: 186 of 650 not matched</title></rect>
+<rect x="118" y="168" width="399.75" height="13" fill="#c9c8c2"><title>Claude Thinking, N: 464 of 650 matched</title></rect>
+<rect x="118" y="168" width="34.46" height="13" fill="#2a78d6"><title>Claude Thinking, N: lowest run 4 exact (×10 = 40)</title></rect>
+<rect x="152.46" y="168" width="86.15" height="13" fill="url(#fade)"><title>Claude Thinking, N: runs ranged 4–14 exact (×10 = 40–140)</title></rect>
+<rect x="188.51" y="166" width="2" height="17" fill="#0b0b0b"><title>Claude Thinking, N: 83 exact over 10 runs (mean 8.3 per run)</title></rect>
+<text x="686" y="178.5" font-size="9.5" fill="#52514e">83 / 464</text>
+<line x1="0" x2="754" y1="188.0" y2="188.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="0" y="207" font-size="11.5" font-weight="600" fill="#0b0b0b">G: image + guidance</text>
+<text x="0" y="227.5" font-size="10.5" fill="#0b0b0b">Claude</text>
+<rect x="118" y="217" width="560" height="13" fill="#f0efec"><title>Claude, G: 144 of 650 not matched</title></rect>
+<rect x="118" y="217" width="435.94" height="13" fill="#c9c8c2"><title>Claude, G: 506 of 650 matched</title></rect>
+<rect x="118" y="217" width="103.38" height="13" fill="#2a78d6"><title>Claude, G: lowest run 12 exact (×10 = 120)</title></rect>
+<rect x="221.38" y="217" width="17.23" height="13" fill="url(#fade)"><title>Claude, G: runs ranged 12–14 exact (×10 = 120–140)</title></rect>
+<rect x="227.28" y="215" width="2" height="17" fill="#0b0b0b"><title>Claude, G: 128 exact over 10 runs (mean 12.8 per run)</title></rect>
+<text x="686" y="227.5" font-size="9.5" fill="#52514e">128 / 506</text>
+<text x="0" y="246.5" font-size="10.5" fill="#0b0b0b">GPT</text>
+<rect x="118" y="236" width="560" height="13" fill="#f0efec"><title>GPT, G: 379 of 650 not matched</title></rect>
+<rect x="118" y="236" width="233.48" height="13" fill="#c9c8c2"><title>GPT, G: 271 of 650 matched</title></rect>
+<rect x="118" y="236" width="8.62" height="13" fill="#2a78d6"><title>GPT, G: lowest run 1 exact (×10 = 10)</title></rect>
+<rect x="126.62" y="236" width="25.85" height="13" fill="url(#fade)"><title>GPT, G: runs ranged 1–4 exact (×10 = 10–40)</title></rect>
+<rect x="141.98" y="234" width="2" height="17" fill="#0b0b0b"><title>GPT, G: 29 exact over 10 runs (mean 2.9 per run)</title></rect>
+<text x="686" y="246.5" font-size="9.5" fill="#52514e">29 / 271</text>
+<text x="0" y="265.5" font-size="10.5" fill="#0b0b0b">Gemini 2.5</text>
+<rect x="118" y="255" width="560" height="13" fill="#f0efec"><title>Gemini 2.5, G: 186 of 650 not matched</title></rect>
+<rect x="118" y="255" width="399.75" height="13" fill="#c9c8c2"><title>Gemini 2.5, G: 464 of 650 matched</title></rect>
+<rect x="118" y="255" width="77.54" height="13" fill="#2a78d6"><title>Gemini 2.5, G: lowest run 9 exact (×10 = 90)</title></rect>
+<rect x="195.54" y="255" width="8.62" height="13" fill="url(#fade)"><title>Gemini 2.5, G: runs ranged 9–10 exact (×10 = 90–100)</title></rect>
+<rect x="200.57" y="253" width="2" height="17" fill="#0b0b0b"><title>Gemini 2.5, G: 97 exact over 10 runs (mean 9.7 per run)</title></rect>
+<text x="686" y="265.5" font-size="9.5" fill="#52514e">97 / 464</text>
+<text x="0" y="284.5" font-size="10.5" fill="#0b0b0b">Gemini 3.1</text>
+<rect x="118" y="274" width="560" height="13" fill="#f0efec"><title>Gemini 3.1, G: 54 of 650 not matched</title></rect>
+<rect x="118" y="274" width="513.48" height="13" fill="#c9c8c2"><title>Gemini 3.1, G: 596 of 650 matched</title></rect>
+<rect x="118" y="274" width="189.54" height="13" fill="#2a78d6"><title>Gemini 3.1, G: lowest run 22 exact (×10 = 220)</title></rect>
+<rect x="307.54" y="274" width="17.23" height="13" fill="url(#fade)"><title>Gemini 3.1, G: runs ranged 22–24 exact (×10 = 220–240)</title></rect>
+<rect x="313.43" y="272" width="2" height="17" fill="#0b0b0b"><title>Gemini 3.1, G: 228 exact over 10 runs (mean 22.8 per run)</title></rect>
+<text x="686" y="284.5" font-size="9.5" fill="#52514e">228 / 596</text>
+<text x="0" y="303.5" font-size="10.5" fill="#0b0b0b">Claude Thinking</text>
+<rect x="118" y="293" width="560" height="13" fill="#f0efec"><title>Claude Thinking, G: 157 of 650 not matched</title></rect>
+<rect x="118" y="293" width="424.74" height="13" fill="#c9c8c2"><title>Claude Thinking, G: 493 of 650 matched</title></rect>
+<rect x="118" y="293" width="43.08" height="13" fill="#2a78d6"><title>Claude Thinking, G: lowest run 5 exact (×10 = 50)</title></rect>
+<rect x="161.08" y="293" width="51.69" height="13" fill="url(#fade)"><title>Claude Thinking, G: runs ranged 5–11 exact (×10 = 50–110)</title></rect>
+<rect x="194.54" y="291" width="2" height="17" fill="#0b0b0b"><title>Claude Thinking, G: 90 exact over 10 runs (mean 9.0 per run)</title></rect>
+<text x="686" y="303.5" font-size="9.5" fill="#52514e">90 / 493</text>
+<line x1="0" x2="754" y1="313.0" y2="313.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="0" y="332" font-size="11.5" font-weight="600" fill="#0b0b0b">T: image + guidance + transcription</text>
+<text x="0" y="352.5" font-size="10.5" fill="#0b0b0b">Claude</text>
+<rect x="118" y="342" width="560" height="13" fill="#f0efec"><title>Claude, T: 10 of 650 not matched</title></rect>
+<rect x="118" y="342" width="551.38" height="13" fill="#c9c8c2"><title>Claude, T: 640 of 650 matched</title></rect>
+<rect x="118" y="342" width="516.92" height="13" fill="#2a78d6"><title>Claude, T: lowest run 60 exact (×10 = 600)</title></rect>
+<rect x="634.92" y="342" width="8.62" height="13" fill="url(#fade)"><title>Claude, T: runs ranged 60–61 exact (×10 = 600–610)</title></rect>
+<rect x="640.82" y="340" width="2" height="17" fill="#0b0b0b"><title>Claude, T: 608 exact over 10 runs (mean 60.8 per run)</title></rect>
+<text x="686" y="352.5" font-size="9.5" fill="#52514e">608 / 640</text>
+<text x="0" y="371.5" font-size="10.5" fill="#0b0b0b">GPT</text>
+<rect x="118" y="361" width="560" height="13" fill="#f0efec"><title>GPT, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="361" width="560.00" height="13" fill="#c9c8c2"><title>GPT, T: 650 of 650 matched</title></rect>
+<rect x="118" y="361" width="542.77" height="13" fill="#2a78d6"><title>GPT, T: lowest run 63 exact (×10 = 630)</title></rect>
+<rect x="659.77" y="359" width="2" height="17" fill="#0b0b0b"><title>GPT, T: 630 exact over 10 runs (mean 63.0 per run)</title></rect>
+<text x="686" y="371.5" font-size="9.5" fill="#52514e">630 / 650</text>
+<text x="0" y="390.5" font-size="10.5" fill="#0b0b0b">Gemini 2.5</text>
+<rect x="118" y="380" width="560" height="13" fill="#f0efec"><title>Gemini 2.5, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="380" width="560.00" height="13" fill="#c9c8c2"><title>Gemini 2.5, T: 650 of 650 matched</title></rect>
+<rect x="118" y="380" width="534.15" height="13" fill="#2a78d6"><title>Gemini 2.5, T: lowest run 62 exact (×10 = 620)</title></rect>
+<rect x="652.15" y="380" width="8.62" height="13" fill="url(#fade)"><title>Gemini 2.5, T: runs ranged 62–63 exact (×10 = 620–630)</title></rect>
+<rect x="658.91" y="378" width="2" height="17" fill="#0b0b0b"><title>Gemini 2.5, T: 629 exact over 10 runs (mean 62.9 per run)</title></rect>
+<text x="686" y="390.5" font-size="9.5" fill="#52514e">629 / 650</text>
+<text x="0" y="409.5" font-size="10.5" fill="#0b0b0b">Gemini 3.1</text>
+<rect x="118" y="399" width="560" height="13" fill="#f0efec"><title>Gemini 3.1, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="399" width="560.00" height="13" fill="#c9c8c2"><title>Gemini 3.1, T: 650 of 650 matched</title></rect>
+<rect x="118" y="399" width="542.77" height="13" fill="#2a78d6"><title>Gemini 3.1, T: lowest run 63 exact (×10 = 630)</title></rect>
+<rect x="659.77" y="397" width="2" height="17" fill="#0b0b0b"><title>Gemini 3.1, T: 630 exact over 10 runs (mean 63.0 per run)</title></rect>
+<text x="686" y="409.5" font-size="9.5" fill="#52514e">630 / 650</text>
+<text x="0" y="428.5" font-size="10.5" fill="#0b0b0b">Claude Thinking</text>
+<rect x="118" y="418" width="560" height="13" fill="#f0efec"><title>Claude Thinking, T: 2 of 650 not matched</title></rect>
+<rect x="118" y="418" width="558.28" height="13" fill="#c9c8c2"><title>Claude Thinking, T: 648 of 650 matched</title></rect>
+<rect x="118" y="418" width="516.92" height="13" fill="#2a78d6"><title>Claude Thinking, T: lowest run 60 exact (×10 = 600)</title></rect>
+<rect x="634.92" y="418" width="17.23" height="13" fill="url(#fade)"><title>Claude Thinking, T: runs ranged 60–62 exact (×10 = 600–620)</title></rect>
+<rect x="645.12" y="416" width="2" height="17" fill="#0b0b0b"><title>Claude Thinking, T: 613 exact over 10 runs (mean 61.3 per run)</title></rect>
+<text x="686" y="428.5" font-size="9.5" fill="#52514e">613 / 648</text>
+<line x1="118" x2="678" y1="447" y2="447" stroke="#8a8984" stroke-width="0.8"/>
+<line x1="118.00" x2="118.00" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="118.00" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">0</text>
+<line x1="204.15" x2="204.15" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="204.15" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">100</text>
+<line x1="290.31" x2="290.31" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="290.31" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">200</text>
+<line x1="376.46" x2="376.46" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="376.46" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">300</text>
+<line x1="462.62" x2="462.62" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="462.62" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">400</text>
+<line x1="548.77" x2="548.77" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="548.77" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">500</text>
+<line x1="634.92" x2="634.92" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="634.92" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">600</text>
+<line x1="678.00" x2="678.00" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="678.00" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">650</text>
+</svg>

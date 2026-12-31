@@ -91,4 +91,4 @@ Pesaro
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*--d(et)to*
 
 La Vedova Gentila di Fer(rar)a partita disse li  
-12 scad(u)to allogiò all’Osp(izi)o de’Poveri
+13 scad(u)to allogiò all’Osp(izi)o de’Poveri

@@ -49,7 +49,7 @@ nella scad(ut)a Setti(man)a come siegue \~
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Adi 11 Ag(os)to*
 
 Carlo Paulovich \_ \_ \_ \_ Dalmatiao  
-partito disse li 11 scad(ut)o allogiò  
+partito disse li 10 scad(ut)o allogiò  
 Alla Cà Feltrina S(an)ta Maria  
 Zobenigo.
 

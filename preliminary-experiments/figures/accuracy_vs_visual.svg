@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 405" width="1100" height="405" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
-<rect width="1100" height="405" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 449" width="1100" height="449" font-family='"Open Sans", verdana, arial, sans-serif' fill="#444444">
+<rect width="1100" height="449" fill="#ffffff"/>
 <line x1="60" y1="320.0" x2="1080" y2="320.0" stroke="#eeeeee" stroke-width="1"/>
 <text x="54" y="324.0" text-anchor="end" font-size="12">0</text>
 <line x1="60" y1="291.4" x2="1080" y2="291.4" stroke="#eeeeee" stroke-width="1"/>
@@ -56,40 +56,40 @@
 <rect x="324.06" y="38.29" width="10.56" height="281.71" fill="#6e6e6e"><title>p17 Mean accuracy: 98.6%</title></rect>
 <rect x="335.73" y="180.86" width="10.56" height="139.14" fill="#ff7f0e"><title>p17 Visual density: 48.7%</title></rect>
 <text x="334.6" y="334" text-anchor="middle" font-size="9">p17</text>
-<rect x="350.21" y="40.57" width="10.56" height="279.43" fill="#6e6e6e"><title>p14 Mean accuracy: 97.8%</title></rect>
+<rect x="350.21" y="40.00" width="10.56" height="280.00" fill="#6e6e6e"><title>p14 Mean accuracy: 98.0%</title></rect>
 <rect x="361.88" y="142.00" width="10.56" height="178.00" fill="#ff7f0e"><title>p14 Visual density: 62.3%</title></rect>
 <text x="360.8" y="334" text-anchor="middle" font-size="9">p14</text>
 <rect x="376.36" y="42.00" width="10.56" height="278.00" fill="#6e6e6e"><title>p35 Mean accuracy: 97.3%</title></rect>
 <rect x="388.03" y="175.71" width="10.56" height="144.29" fill="#ff7f0e"><title>p35 Visual density: 50.5%</title></rect>
 <text x="386.9" y="334" text-anchor="middle" font-size="9">p35</text>
-<rect x="402.52" y="43.71" width="10.56" height="276.29" fill="#6e6e6e"><title>p13 Mean accuracy: 96.7%</title></rect>
-<rect x="414.19" y="274.86" width="10.56" height="45.14" fill="#ff7f0e"><title>p13 Visual density: 15.8%</title></rect>
-<text x="413.1" y="334" text-anchor="middle" font-size="9">p13</text>
-<rect x="428.67" y="44.00" width="10.56" height="276.00" fill="#6e6e6e"><title>p5 Mean accuracy: 96.6%</title></rect>
-<rect x="440.34" y="220.00" width="10.56" height="100.00" fill="#ff7f0e"><title>p5 Visual density: 35.0%</title></rect>
-<text x="439.2" y="334" text-anchor="middle" font-size="9">p5</text>
-<rect x="454.82" y="44.29" width="10.56" height="275.71" fill="#6e6e6e"><title>p32 Mean accuracy: 96.5%</title></rect>
-<rect x="466.50" y="146.86" width="10.56" height="173.14" fill="#ff7f0e"><title>p32 Visual density: 60.6%</title></rect>
-<text x="465.4" y="334" text-anchor="middle" font-size="9">p32</text>
+<rect x="402.52" y="43.43" width="10.56" height="276.57" fill="#6e6e6e"><title>p5 Mean accuracy: 96.8%</title></rect>
+<rect x="414.19" y="220.00" width="10.56" height="100.00" fill="#ff7f0e"><title>p5 Visual density: 35.0%</title></rect>
+<text x="413.1" y="334" text-anchor="middle" font-size="9">p5</text>
+<rect x="428.67" y="43.43" width="10.56" height="276.57" fill="#6e6e6e"><title>p32 Mean accuracy: 96.8%</title></rect>
+<rect x="440.34" y="146.86" width="10.56" height="173.14" fill="#ff7f0e"><title>p32 Visual density: 60.6%</title></rect>
+<text x="439.2" y="334" text-anchor="middle" font-size="9">p32</text>
+<rect x="454.82" y="43.71" width="10.56" height="276.29" fill="#6e6e6e"><title>p13 Mean accuracy: 96.7%</title></rect>
+<rect x="466.50" y="274.86" width="10.56" height="45.14" fill="#ff7f0e"><title>p13 Visual density: 15.8%</title></rect>
+<text x="465.4" y="334" text-anchor="middle" font-size="9">p13</text>
 <rect x="480.98" y="44.57" width="10.56" height="275.43" fill="#6e6e6e"><title>p6 Mean accuracy: 96.4%</title></rect>
 <rect x="492.65" y="46.57" width="10.56" height="273.43" fill="#ff7f0e"><title>p6 Visual density: 95.7%</title></rect>
 <text x="491.5" y="334" text-anchor="middle" font-size="9">p6</text>
 <rect x="507.13" y="47.43" width="10.56" height="272.57" fill="#6e6e6e"><title>p22 Mean accuracy: 95.4%</title></rect>
 <rect x="518.80" y="75.71" width="10.56" height="244.29" fill="#ff7f0e"><title>p22 Visual density: 85.5%</title></rect>
 <text x="517.7" y="334" text-anchor="middle" font-size="9">p22</text>
-<rect x="533.29" y="48.29" width="10.56" height="271.71" fill="#6e6e6e"><title>p16 Mean accuracy: 95.1%</title></rect>
-<rect x="544.96" y="130.00" width="10.56" height="190.00" fill="#ff7f0e"><title>p16 Visual density: 66.5%</title></rect>
-<text x="543.8" y="334" text-anchor="middle" font-size="9">p16</text>
-<rect x="559.44" y="48.29" width="10.56" height="271.71" fill="#6e6e6e"><title>p20 Mean accuracy: 95.1%</title></rect>
-<rect x="571.11" y="102.00" width="10.56" height="218.00" fill="#ff7f0e"><title>p20 Visual density: 76.3%</title></rect>
-<text x="570.0" y="334" text-anchor="middle" font-size="9">p20</text>
-<rect x="585.59" y="48.57" width="10.56" height="271.43" fill="#6e6e6e"><title>p36 Mean accuracy: 95.0%</title></rect>
-<rect x="597.27" y="48.00" width="10.56" height="272.00" fill="#ff7f0e"><title>p36 Visual density: 95.2%</title></rect>
-<text x="596.2" y="334" text-anchor="middle" font-size="9">p36</text>
+<rect x="533.29" y="48.00" width="10.56" height="272.00" fill="#6e6e6e"><title>p36 Mean accuracy: 95.2%</title></rect>
+<rect x="544.96" y="48.00" width="10.56" height="272.00" fill="#ff7f0e"><title>p36 Visual density: 95.2%</title></rect>
+<text x="543.8" y="334" text-anchor="middle" font-size="9">p36</text>
+<rect x="559.44" y="48.29" width="10.56" height="271.71" fill="#6e6e6e"><title>p16 Mean accuracy: 95.1%</title></rect>
+<rect x="571.11" y="130.00" width="10.56" height="190.00" fill="#ff7f0e"><title>p16 Visual density: 66.5%</title></rect>
+<text x="570.0" y="334" text-anchor="middle" font-size="9">p16</text>
+<rect x="585.59" y="48.29" width="10.56" height="271.71" fill="#6e6e6e"><title>p20 Mean accuracy: 95.1%</title></rect>
+<rect x="597.27" y="102.00" width="10.56" height="218.00" fill="#ff7f0e"><title>p20 Visual density: 76.3%</title></rect>
+<text x="596.2" y="334" text-anchor="middle" font-size="9">p20</text>
 <rect x="611.75" y="51.71" width="10.56" height="268.29" fill="#6e6e6e"><title>p19 Mean accuracy: 93.9%</title></rect>
 <rect x="623.42" y="82.86" width="10.56" height="237.14" fill="#ff7f0e"><title>p19 Visual density: 83.0%</title></rect>
 <text x="622.3" y="334" text-anchor="middle" font-size="9">p19</text>
-<rect x="637.90" y="53.43" width="10.56" height="266.57" fill="#6e6e6e"><title>p2 Mean accuracy: 93.3%</title></rect>
+<rect x="637.90" y="53.14" width="10.56" height="266.86" fill="#6e6e6e"><title>p2 Mean accuracy: 93.4%</title></rect>
 <rect x="649.57" y="34.29" width="10.56" height="285.71" fill="#ff7f0e"><title>p2 Visual density: 100.0%</title></rect>
 <text x="648.5" y="334" text-anchor="middle" font-size="9">p2</text>
 <rect x="664.06" y="54.29" width="10.56" height="265.71" fill="#6e6e6e"><title>p25 Mean accuracy: 93.0%</title></rect>
@@ -107,13 +107,13 @@
 <rect x="768.67" y="57.43" width="10.56" height="262.57" fill="#6e6e6e"><title>p8 Mean accuracy: 91.9%</title></rect>
 <rect x="780.34" y="34.86" width="10.56" height="285.14" fill="#ff7f0e"><title>p8 Visual density: 99.8%</title></rect>
 <text x="779.2" y="334" text-anchor="middle" font-size="9">p8</text>
-<rect x="794.82" y="61.43" width="10.56" height="258.57" fill="#6e6e6e"><title>p28 Mean accuracy: 90.5%</title></rect>
+<rect x="794.82" y="61.14" width="10.56" height="258.86" fill="#6e6e6e"><title>p28 Mean accuracy: 90.6%</title></rect>
 <rect x="806.50" y="170.29" width="10.56" height="149.71" fill="#ff7f0e"><title>p28 Visual density: 52.4%</title></rect>
 <text x="805.4" y="334" text-anchor="middle" font-size="9">p28</text>
-<rect x="820.98" y="63.43" width="10.56" height="256.57" fill="#6e6e6e"><title>p26 Mean accuracy: 89.8%</title></rect>
+<rect x="820.98" y="63.14" width="10.56" height="256.86" fill="#6e6e6e"><title>p26 Mean accuracy: 89.9%</title></rect>
 <rect x="832.65" y="144.57" width="10.56" height="175.43" fill="#ff7f0e"><title>p26 Visual density: 61.4%</title></rect>
 <text x="831.5" y="334" text-anchor="middle" font-size="9">p26</text>
-<rect x="847.13" y="63.71" width="10.56" height="256.29" fill="#6e6e6e"><title>p9 Mean accuracy: 89.7%</title></rect>
+<rect x="847.13" y="63.43" width="10.56" height="256.57" fill="#6e6e6e"><title>p9 Mean accuracy: 89.8%</title></rect>
 <rect x="858.80" y="170.29" width="10.56" height="149.71" fill="#ff7f0e"><title>p9 Visual density: 52.4%</title></rect>
 <text x="857.7" y="334" text-anchor="middle" font-size="9">p9</text>
 <rect x="873.29" y="64.00" width="10.56" height="256.00" fill="#6e6e6e"><title>p11 Mean accuracy: 89.6%</title></rect>
@@ -122,15 +122,15 @@
 <rect x="899.44" y="64.86" width="10.56" height="255.14" fill="#6e6e6e"><title>p10 Mean accuracy: 89.3%</title></rect>
 <rect x="911.11" y="61.43" width="10.56" height="258.57" fill="#ff7f0e"><title>p10 Visual density: 90.5%</title></rect>
 <text x="910.0" y="334" text-anchor="middle" font-size="9">p10</text>
-<rect x="925.59" y="68.86" width="10.56" height="251.14" fill="#6e6e6e"><title>p23 Mean accuracy: 87.9%</title></rect>
+<rect x="925.59" y="67.71" width="10.56" height="252.29" fill="#6e6e6e"><title>p23 Mean accuracy: 88.3%</title></rect>
 <rect x="937.27" y="123.14" width="10.56" height="196.86" fill="#ff7f0e"><title>p23 Visual density: 68.9%</title></rect>
 <text x="936.2" y="334" text-anchor="middle" font-size="9">p23</text>
-<rect x="951.75" y="70.86" width="10.56" height="249.14" fill="#6e6e6e"><title>p27 Mean accuracy: 87.2%</title></rect>
-<rect x="963.42" y="42.57" width="10.56" height="277.43" fill="#ff7f0e"><title>p27 Visual density: 97.1%</title></rect>
-<text x="962.3" y="334" text-anchor="middle" font-size="9">p27</text>
-<rect x="977.90" y="70.86" width="10.56" height="249.14" fill="#6e6e6e"><title>p34 Mean accuracy: 87.2%</title></rect>
-<rect x="989.57" y="149.71" width="10.56" height="170.29" fill="#ff7f0e"><title>p34 Visual density: 59.6%</title></rect>
-<text x="988.5" y="334" text-anchor="middle" font-size="9">p34</text>
+<rect x="951.75" y="69.71" width="10.56" height="250.29" fill="#6e6e6e"><title>p34 Mean accuracy: 87.6%</title></rect>
+<rect x="963.42" y="149.71" width="10.56" height="170.29" fill="#ff7f0e"><title>p34 Visual density: 59.6%</title></rect>
+<text x="962.3" y="334" text-anchor="middle" font-size="9">p34</text>
+<rect x="977.90" y="70.86" width="10.56" height="249.14" fill="#6e6e6e"><title>p27 Mean accuracy: 87.2%</title></rect>
+<rect x="989.57" y="42.57" width="10.56" height="277.43" fill="#ff7f0e"><title>p27 Visual density: 97.1%</title></rect>
+<text x="988.5" y="334" text-anchor="middle" font-size="9">p27</text>
 <rect x="1004.06" y="83.14" width="10.56" height="236.86" fill="#6e6e6e"><title>p24 Mean accuracy: 82.9%</title></rect>
 <rect x="1015.73" y="164.86" width="10.56" height="155.14" fill="#ff7f0e"><title>p24 Visual density: 54.3%</title></rect>
 <text x="1014.6" y="334" text-anchor="middle" font-size="9">p24</text>
@@ -146,4 +146,6 @@
 <text x="408.0" y="388" font-size="12">Mean accuracy (%)</text>
 <rect x="549.0" y="378" width="12" height="12" fill="#ff7f0e"/>
 <text x="567.0" y="388" font-size="12">Visual density (norm %)</text>
+<text x="570.0" y="415" text-anchor="middle" font-size="12">Mean accuracy of 5 models: Claude Opus 5.6, Claude Fable 5.2, Gemini 4 Carbon, Gemini Helium, GPT-6.3 Astra</text>
+<text x="570.0" y="432" text-anchor="middle" font-size="12">Guided condition, all 22 questions, 10 runs per model</text>
 </svg>

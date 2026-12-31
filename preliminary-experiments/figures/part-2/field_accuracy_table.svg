@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 809 342" width="809" height="342" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="809" height="342" fill="#ffffff"/>
+<text x="187.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Claude Opus 5.6</text>
+<text x="325.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Claude Fable 5.2</text>
+<text x="463.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Gemini 4 Carbon</text>
+<text x="601.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Gemini Helium</text>
+<text x="739.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">GPT-6.3 Astra</text>
+<text x="141.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="187.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="233.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="279.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="325.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="371.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="417.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="463.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="509.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="555.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="601.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="647.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="693.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="739.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="785.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="4" y="41" font-size="11" font-weight="600" fill="#0b0b0b">Field</text>
+<text x="4" y="61" font-size="10" font-weight="600" fill="#0b0b0b">Scored (of 650)</text>
+<text x="141.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Opus 5.6 · N: 650 of 650 travelers matched and scored</title>650</text>
+<text x="187.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Opus 5.6 · G: 650 of 650 travelers matched and scored</title>650</text>
+<text x="233.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Opus 5.6 · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="279.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Fable 5.2 · N: 634 of 650 travelers matched and scored</title>634</text>
+<text x="325.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Fable 5.2 · G: 634 of 650 travelers matched and scored</title>634</text>
+<text x="371.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Fable 5.2 · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="417.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 4 Carbon · N: 618 of 650 travelers matched and scored</title>618</text>
+<text x="463.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 4 Carbon · G: 615 of 650 travelers matched and scored</title>615</text>
+<text x="509.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 4 Carbon · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="555.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini Helium · N: 0 of 650 travelers matched and scored</title>—</text>
+<text x="601.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini Helium · G: 611 of 650 travelers matched and scored</title>611</text>
+<text x="647.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini Helium · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="693.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>GPT-6.3 Astra · N: 612 of 650 travelers matched and scored</title>612</text>
+<text x="739.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>GPT-6.3 Astra · G: 625 of 650 travelers matched and scored</title>625</text>
+<text x="785.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>GPT-6.3 Astra · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="4" y="84.0" font-size="11" font-weight="600" fill="#0b0b0b">Title</text>
+<rect x="118" y="68" width="46" height="24" fill="#256abf"><title>Claude Opus 5.6 · N · Title: 580 of 650 matched travelers right</title></rect>
+<text x="141.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">89%</text>
+<rect x="164" y="68" width="46" height="24" fill="#256abf"><title>Claude Opus 5.6 · G · Title: 581 of 650 matched travelers right</title></rect>
+<text x="187.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">89%</text>
+<rect x="210" y="68" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · Title: 612 of 650 matched travelers right</title></rect>
+<text x="233.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">94%</text>
+<rect x="256" y="68" width="46" height="24" fill="#256abf"><title>Claude Fable 5.2 · N · Title: 523 of 634 matched travelers right</title></rect>
+<text x="279.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">82%</text>
+<rect x="302" y="68" width="46" height="24" fill="#256abf"><title>Claude Fable 5.2 · G · Title: 523 of 634 matched travelers right</title></rect>
+<text x="325.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">82%</text>
+<rect x="348" y="68" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · T · Title: 648 of 650 matched travelers right</title></rect>
+<text x="371.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">99%</text>
+<rect x="394" y="68" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · N · Title: 565 of 618 matched travelers right</title></rect>
+<text x="417.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">91%</text>
+<rect x="440" y="68" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · G · Title: 569 of 615 matched travelers right</title></rect>
+<text x="463.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">92%</text>
+<rect x="486" y="68" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · Title: 632 of 650 matched travelers right</title></rect>
+<text x="509.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">97%</text>
+<text x="555.0" y="84.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="68" width="46" height="24" fill="#256abf"><title>Gemini Helium · G · Title: 536 of 611 matched travelers right</title></rect>
+<text x="601.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">87%</text>
+<rect x="624" y="68" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · Title: 632 of 650 matched travelers right</title></rect>
+<text x="647.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">97%</text>
+<rect x="670" y="68" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · N · Title: 525 of 612 matched travelers right</title></rect>
+<text x="693.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">85%</text>
+<rect x="716" y="68" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · G · Title: 519 of 625 matched travelers right</title></rect>
+<text x="739.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">83%</text>
+<rect x="762" y="68" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · T · Title: 650 of 650 matched travelers right</title></rect>
+<text x="785.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="4" y="108.0" font-size="11" font-weight="600" fill="#0b0b0b">Arrival date</text>
+<rect x="118" y="92" width="46" height="24" fill="#256abf"><title>Claude Opus 5.6 · N · Arrival date: 570 of 650 matched travelers right</title></rect>
+<text x="141.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">87%</text>
+<rect x="164" y="92" width="46" height="24" fill="#256abf"><title>Claude Opus 5.6 · G · Arrival date: 550 of 650 matched travelers right</title></rect>
+<text x="187.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">84%</text>
+<rect x="210" y="92" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · Arrival date: 650 of 650 matched travelers right</title></rect>
+<text x="233.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="92" width="46" height="24" fill="#256abf"><title>Claude Fable 5.2 · N · Arrival date: 531 of 634 matched travelers right</title></rect>
+<text x="279.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">83%</text>
+<rect x="302" y="92" width="46" height="24" fill="#256abf"><title>Claude Fable 5.2 · G · Arrival date: 532 of 634 matched travelers right</title></rect>
+<text x="325.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">83%</text>
+<rect x="348" y="92" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · T · Arrival date: 644 of 650 matched travelers right</title></rect>
+<text x="371.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">99%</text>
+<rect x="394" y="92" width="46" height="24" fill="#2a78d6"><title>Gemini 4 Carbon · N · Arrival date: 441 of 618 matched travelers right</title></rect>
+<text x="417.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">71%</text>
+<rect x="440" y="92" width="46" height="24" fill="#2a78d6"><title>Gemini 4 Carbon · G · Arrival date: 466 of 615 matched travelers right</title></rect>
+<text x="463.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">75%</text>
+<rect x="486" y="92" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · Arrival date: 642 of 650 matched travelers right</title></rect>
+<text x="509.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">98%</text>
+<text x="555.0" y="108.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="92" width="46" height="24" fill="#5598e7"><title>Gemini Helium · G · Arrival date: 364 of 611 matched travelers right</title></rect>
+<text x="601.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">59%</text>
+<rect x="624" y="92" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · Arrival date: 650 of 650 matched travelers right</title></rect>
+<text x="647.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="670" y="92" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · N · Arrival date: 501 of 612 matched travelers right</title></rect>
+<text x="693.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">81%</text>
+<rect x="716" y="92" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · G · Arrival date: 514 of 625 matched travelers right</title></rect>
+<text x="739.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">82%</text>
+<rect x="762" y="92" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · T · Arrival date: 620 of 650 matched travelers right</title></rect>
+<text x="785.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<text x="4" y="132.0" font-size="11" font-weight="600" fill="#0b0b0b">Departure date</text>
+<rect x="118" y="116" width="46" height="24" fill="#256abf"><title>Claude Opus 5.6 · N · Departure date: 574 of 650 matched travelers right</title></rect>
+<text x="141.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">88%</text>
+<rect x="164" y="116" width="46" height="24" fill="#256abf"><title>Claude Opus 5.6 · G · Departure date: 556 of 650 matched travelers right</title></rect>
+<text x="187.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">85%</text>
+<rect x="210" y="116" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · Departure date: 640 of 650 matched travelers right</title></rect>
+<text x="233.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">98%</text>
+<rect x="256" y="116" width="46" height="24" fill="#2a78d6"><title>Claude Fable 5.2 · N · Departure date: 504 of 634 matched travelers right</title></rect>
+<text x="279.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">79%</text>
+<rect x="302" y="116" width="46" height="24" fill="#2a78d6"><title>Claude Fable 5.2 · G · Departure date: 501 of 634 matched travelers right</title></rect>
+<text x="325.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">79%</text>
+<rect x="348" y="116" width="46" height="24" fill="#256abf"><title>Claude Fable 5.2 · T · Departure date: 575 of 650 matched travelers right</title></rect>
+<text x="371.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">88%</text>
+<rect x="394" y="116" width="46" height="24" fill="#2a78d6"><title>Gemini 4 Carbon · N · Departure date: 443 of 618 matched travelers right</title></rect>
+<text x="417.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">71%</text>
+<rect x="440" y="116" width="46" height="24" fill="#2a78d6"><title>Gemini 4 Carbon · G · Departure date: 465 of 615 matched travelers right</title></rect>
+<text x="463.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">75%</text>
+<rect x="486" y="116" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · Departure date: 621 of 650 matched travelers right</title></rect>
+<text x="509.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<text x="555.0" y="132.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="116" width="46" height="24" fill="#2a78d6"><title>Gemini Helium · G · Departure date: 466 of 611 matched travelers right</title></rect>
+<text x="601.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">76%</text>
+<rect x="624" y="116" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · Departure date: 630 of 650 matched travelers right</title></rect>
+<text x="647.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="670" y="116" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · N · Departure date: 509 of 612 matched travelers right</title></rect>
+<text x="693.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">83%</text>
+<rect x="716" y="116" width="46" height="24" fill="#2a78d6"><title>GPT-6.3 Astra · G · Departure date: 450 of 625 matched travelers right</title></rect>
+<text x="739.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">72%</text>
+<rect x="762" y="116" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · T · Departure date: 630 of 650 matched travelers right</title></rect>
+<text x="785.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<text x="4" y="156.0" font-size="11" font-weight="600" fill="#0b0b0b">Place of stay</text>
+<rect x="118" y="140" width="46" height="24" fill="#2a78d6"><title>Claude Opus 5.6 · N · Place of stay: 494 of 650 matched travelers right</title></rect>
+<text x="141.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">76%</text>
+<rect x="164" y="140" width="46" height="24" fill="#2a78d6"><title>Claude Opus 5.6 · G · Place of stay: 505 of 650 matched travelers right</title></rect>
+<text x="187.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">77%</text>
+<rect x="210" y="140" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · Place of stay: 604 of 650 matched travelers right</title></rect>
+<text x="233.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">92%</text>
+<rect x="256" y="140" width="46" height="24" fill="#3987e5"><title>Claude Fable 5.2 · N · Place of stay: 443 of 634 matched travelers right</title></rect>
+<text x="279.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">69%</text>
+<rect x="302" y="140" width="46" height="24" fill="#2a78d6"><title>Claude Fable 5.2 · G · Place of stay: 463 of 634 matched travelers right</title></rect>
+<text x="325.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">73%</text>
+<rect x="348" y="140" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · T · Place of stay: 603 of 650 matched travelers right</title></rect>
+<text x="371.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">92%</text>
+<rect x="394" y="140" width="46" height="24" fill="#3987e5"><title>Gemini 4 Carbon · N · Place of stay: 386 of 618 matched travelers right</title></rect>
+<text x="417.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">62%</text>
+<rect x="440" y="140" width="46" height="24" fill="#5598e7"><title>Gemini 4 Carbon · G · Place of stay: 331 of 615 matched travelers right</title></rect>
+<text x="463.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">53%</text>
+<rect x="486" y="140" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · Place of stay: 593 of 650 matched travelers right</title></rect>
+<text x="509.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">91%</text>
+<text x="555.0" y="156.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="140" width="46" height="24" fill="#5598e7"><title>Gemini Helium · G · Place of stay: 342 of 611 matched travelers right</title></rect>
+<text x="601.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">55%</text>
+<rect x="624" y="140" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · Place of stay: 618 of 650 matched travelers right</title></rect>
+<text x="647.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="670" y="140" width="46" height="24" fill="#6da7ec"><title>GPT-6.3 Astra · N · Place of stay: 295 of 612 matched travelers right</title></rect>
+<text x="693.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">48%</text>
+<rect x="716" y="140" width="46" height="24" fill="#5598e7"><title>GPT-6.3 Astra · G · Place of stay: 347 of 625 matched travelers right</title></rect>
+<text x="739.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">55%</text>
+<rect x="762" y="140" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · T · Place of stay: 577 of 650 matched travelers right</title></rect>
+<text x="785.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">88%</text>
+<text x="4" y="180.0" font-size="11" font-weight="600" fill="#0b0b0b">Place of origin</text>
+<rect x="118" y="164" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · N · Place of origin: 585 of 650 matched travelers right</title></rect>
+<text x="141.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">90%</text>
+<rect x="164" y="164" width="46" height="24" fill="#256abf"><title>Claude Opus 5.6 · G · Place of origin: 582 of 650 matched travelers right</title></rect>
+<text x="187.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">89%</text>
+<rect x="210" y="164" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · Place of origin: 641 of 650 matched travelers right</title></rect>
+<text x="233.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">98%</text>
+<rect x="256" y="164" width="46" height="24" fill="#2a78d6"><title>Claude Fable 5.2 · N · Place of origin: 503 of 634 matched travelers right</title></rect>
+<text x="279.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">79%</text>
+<rect x="302" y="164" width="46" height="24" fill="#2a78d6"><title>Claude Fable 5.2 · G · Place of origin: 491 of 634 matched travelers right</title></rect>
+<text x="325.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">77%</text>
+<rect x="348" y="164" width="46" height="24" fill="#256abf"><title>Claude Fable 5.2 · T · Place of origin: 541 of 650 matched travelers right</title></rect>
+<text x="371.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">83%</text>
+<rect x="394" y="164" width="46" height="24" fill="#256abf"><title>Gemini 4 Carbon · N · Place of origin: 496 of 618 matched travelers right</title></rect>
+<text x="417.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">80%</text>
+<rect x="440" y="164" width="46" height="24" fill="#2a78d6"><title>Gemini 4 Carbon · G · Place of origin: 487 of 615 matched travelers right</title></rect>
+<text x="463.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">79%</text>
+<rect x="486" y="164" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · Place of origin: 596 of 650 matched travelers right</title></rect>
+<text x="509.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">91%</text>
+<text x="555.0" y="180.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="164" width="46" height="24" fill="#256abf"><title>Gemini Helium · G · Place of origin: 512 of 611 matched travelers right</title></rect>
+<text x="601.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">83%</text>
+<rect x="624" y="164" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · Place of origin: 608 of 650 matched travelers right</title></rect>
+<text x="647.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">93%</text>
+<rect x="670" y="164" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · N · Place of origin: 521 of 612 matched travelers right</title></rect>
+<text x="693.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">85%</text>
+<rect x="716" y="164" width="46" height="24" fill="#256abf"><title>GPT-6.3 Astra · G · Place of origin: 555 of 625 matched travelers right</title></rect>
+<text x="739.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">88%</text>
+<rect x="762" y="164" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · T · Place of origin: 637 of 650 matched travelers right</title></rect>
+<text x="785.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">98%</text>
+<text x="4" y="204.0" font-size="11" font-weight="600" fill="#0b0b0b">With spouse</text>
+<rect x="118" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · N · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="141.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="164" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · G · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="187.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="210" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="233.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · N · With spouse: 634 of 634 matched travelers right</title></rect>
+<text x="279.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="302" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · G · With spouse: 634 of 634 matched travelers right</title></rect>
+<text x="325.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="348" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="371.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="394" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · N · With spouse: 618 of 618 matched travelers right</title></rect>
+<text x="417.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="440" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · G · With spouse: 615 of 615 matched travelers right</title></rect>
+<text x="463.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="486" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="509.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="555.0" y="204.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · G · With spouse: 611 of 611 matched travelers right</title></rect>
+<text x="601.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="624" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="647.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="670" y="188" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · N · With spouse: 612 of 612 matched travelers right</title></rect>
+<text x="693.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="716" y="188" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · G · With spouse: 625 of 625 matched travelers right</title></rect>
+<text x="739.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="762" y="188" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="785.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="4" y="228.0" font-size="11" font-weight="600" fill="#0b0b0b">With siblings</text>
+<rect x="118" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · N · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="141.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="164" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · G · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="187.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="210" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="233.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · N · With siblings: 634 of 634 matched travelers right</title></rect>
+<text x="279.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="302" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · G · With siblings: 634 of 634 matched travelers right</title></rect>
+<text x="325.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="348" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="371.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="394" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · N · With siblings: 598 of 618 matched travelers right</title></rect>
+<text x="417.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="440" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · G · With siblings: 595 of 615 matched travelers right</title></rect>
+<text x="463.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="486" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="509.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="555.0" y="228.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · G · With siblings: 570 of 611 matched travelers right</title></rect>
+<text x="601.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">93%</text>
+<rect x="624" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="647.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="670" y="212" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · N · With siblings: 592 of 612 matched travelers right</title></rect>
+<text x="693.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="716" y="212" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · G · With siblings: 605 of 625 matched travelers right</title></rect>
+<text x="739.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="762" y="212" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="785.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="4" y="252.0" font-size="11" font-weight="600" fill="#0b0b0b">Children count</text>
+<rect x="118" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · N · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="141.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="164" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · G · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="187.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="210" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Opus 5.6 · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="233.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · N · Children count: 634 of 634 matched travelers right</title></rect>
+<text x="279.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="302" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · G · Children count: 634 of 634 matched travelers right</title></rect>
+<text x="325.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="348" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Fable 5.2 · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="371.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="394" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · N · Children count: 618 of 618 matched travelers right</title></rect>
+<text x="417.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="440" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · G · Children count: 615 of 615 matched travelers right</title></rect>
+<text x="463.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="486" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 4 Carbon · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="509.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="555.0" y="252.0" font-size="10" text-anchor="middle" fill="#52514e">—</text>
+<rect x="578" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · G · Children count: 611 of 611 matched travelers right</title></rect>
+<text x="601.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="624" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini Helium · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="647.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="670" y="236" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · N · Children count: 612 of 612 matched travelers right</title></rect>
+<text x="693.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="716" y="236" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · G · Children count: 625 of 625 matched travelers right</title></rect>
+<text x="739.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="762" y="236" width="46" height="24" fill="#1c5cab"><title>GPT-6.3 Astra · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="785.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<line x1="118" x2="118" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="164" x2="164" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="210" x2="210" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="256" x2="256" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="302" x2="302" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="348" x2="348" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="394" x2="394" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="440" x2="440" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="486" x2="486" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="532" x2="532" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="578" x2="578" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="624" x2="624" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="670" x2="670" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="716" x2="716" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="762" x2="762" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="808.5" x2="808.5" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="118" x2="808.5" y1="28" y2="28" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="46" y2="46" stroke="#8a8984" stroke-width="1"/>
+<line x1="0" x2="808.5" y1="68" y2="68" stroke="#8a8984" stroke-width="1"/>
+<line x1="0" x2="808.5" y1="92" y2="92" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="116" y2="116" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="140" y2="140" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="164" y2="164" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="188" y2="188" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="212" y2="212" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="236" y2="236" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="260" y2="260" stroke="#8a8984" stroke-width="1"/>
+<text x="0" y="287" font-size="10" fill="#52514e">Share right:</text>
+<rect x="70" y="278" width="16" height="11" fill="#cde2fb"/>
+<rect x="86" y="278" width="16" height="11" fill="#b7d3f6"/>
+<rect x="102" y="278" width="16" height="11" fill="#9ec5f4"/>
+<rect x="118" y="278" width="16" height="11" fill="#86b6ef"/>
+<rect x="134" y="278" width="16" height="11" fill="#6da7ec"/>
+<rect x="150" y="278" width="16" height="11" fill="#5598e7"/>
+<rect x="166" y="278" width="16" height="11" fill="#3987e5"/>
+<rect x="182" y="278" width="16" height="11" fill="#2a78d6"/>
+<rect x="198" y="278" width="16" height="11" fill="#256abf"/>
+<rect x="214" y="278" width="16" height="11" fill="#1c5cab"/>
+<text x="67" y="300" font-size="8.5" fill="#52514e">0%</text>
+<text x="216" y="300" font-size="8.5" fill="#52514e">100%</text>
+<text x="248" y="287" font-size="10" fill="#52514e">Each cell: share of matched travelers right; 10 runs, three pages pooled</text>
+<text x="248" y="302" font-size="10" fill="#52514e">N: image only · G: image + guidance · T: image + guidance + transcription</text>
+<text x="0" y="332" font-size="10" fill="#52514e">Gemini models at a lower thinking level than their default: Gemini 4 Carbon low, Gemini Helium medium · no value shown: Gemini Helium N not completed</text>
+</svg>

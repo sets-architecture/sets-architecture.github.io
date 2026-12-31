@@ -14,7 +14,7 @@ a { color: #1858a7; }
 
 <p class="back"><a href="/preliminary-experiments/">&larr; Preliminary Experiments</a></p>
 <h1>Part I: Question Answering — Summary</h1>
-<p class="dates">Page generated: 2026-12-30<br>Data collected: 2026-12-28<br>Ground truth version: 2026-12-30<br>Scoring inputs: ground truth <code>2059e71a</code>, evaluate.py <code>f9b1413b</code> with the spellings added 2026-12-30</p>
+<p class="dates">Page generated: 2026-12-31<br>Data collected: 2026-12-28<br>Ground truth version: 2026-12-30<br>Scoring inputs: ground truth <code>2059e71a</code>, evaluate.py <code>f9b1413b</code> with the spellings added 2026-12-30</p>
 <p class="scope"><b>Condition:</b> Naive vs Guided, scored identically<br><b>Figures shown:</b> mean accuracy across all 10 runs, naive and guided side by side</p>
 <p>39 page images, 22 questions per page, 5 models, 10 runs each, in two conditions:</p>
 <ul>
@@ -23,7 +23,7 @@ a { color: #1858a7; }
 </ul>
 <hr />
 <h2>How scoring works</h2>
-<p>Scoring follows the <a href="/preliminary-work/question-answering/eval_guidelines.html">evaluation guidelines</a> of the first experiments, with a corrected ground truth and four more accepted spellings, both from 2026-12-30. The <a href="compare-old-new.html#scoring-changes">comparison of original and newer models</a> lists the changes and shows all ten models side by side. The pages of the first experiments were re-scored in the same way. Both conditions are scored by the same code and the same rules, so the prompt is the only difference between them. In brief:</p>
+<p>Scoring follows the <a href="/preliminary-work/question-answering/eval_guidelines.html">evaluation guidelines</a> of the first experiments, with a corrected ground truth and four more accepted spellings, both from 2026-12-30. The <a href="compare-old-new.html#scoring-changes">comparison of early-2026 and late-2026 models</a> lists the changes and shows all ten models side by side. The pages of the first experiments were re-scored in the same way. Both conditions are scored by the same code and the same rules, so the prompt is the only difference between them. In brief:</p>
 <ul>
 <li><strong>Yes/no and counting questions</strong> are right or wrong (1 or 0). An answer of <code>illegible</code> counts as wrong.</li>
 <li><strong>Q2 (the year)</strong> is right or wrong, except that a year written with <code>?</code> for unreadable digits earns partial credit by character accuracy.</li>
@@ -60,18 +60,18 @@ a { color: #1858a7; }
 <tr>
 <td>Gemini 4 Carbon</td>
 <td>91.7%</td>
-<td>93.5%</td>
+<td>93.6%</td>
 <td>+1.9</td>
 </tr>
 <tr>
 <td>Gemini Helium</td>
-<td>91.3%</td>
-<td>92.7%</td>
+<td>91.4%</td>
+<td>92.8%</td>
 <td>+1.4</td>
 </tr>
 <tr>
 <td>GPT-6.3 Astra</td>
-<td>92.6%</td>
+<td>92.7%</td>
 <td>93.7%</td>
 <td>+1.1</td>
 </tr>
@@ -99,24 +99,24 @@ a { color: #1858a7; }
 <td>Claude Fable 5.2</td>
 <td>92.6%</td>
 <td>92.2%</td>
-<td>-0.5</td>
+<td>-0.4</td>
 </tr>
 <tr>
 <td>Gemini 4 Carbon</td>
 <td>91.6%</td>
-<td>92.4%</td>
+<td>92.5%</td>
 <td>+0.9</td>
 </tr>
 <tr>
 <td>Gemini Helium</td>
-<td>90.3%</td>
-<td>91.1%</td>
-<td>+0.8</td>
+<td>90.4%</td>
+<td>91.2%</td>
+<td>+0.9</td>
 </tr>
 <tr>
 <td>GPT-6.3 Astra</td>
 <td>92.0%</td>
-<td>92.0%</td>
+<td>92.1%</td>
 <td>±0.0</td>
 </tr>
 </tbody>
@@ -167,11 +167,11 @@ a { color: #1858a7; }
 <tr>
 <td>Transcription</td>
 <td>Q10, Q12, Q22</td>
-<td>98.7% → 98.3% (-0.5)</td>
-<td>96.6% → 96.5% (±0.0)</td>
-<td>97.6% → 97.7% (±0.0)</td>
-<td>94.3% → 95.0% (+0.8)</td>
-<td>96.4% → 96.6% (±0.0)</td>
+<td>98.7% → 98.4% (-0.3)</td>
+<td>96.6% → 96.7% (±0.0)</td>
+<td>97.8% → 98.1% (+0.3)</td>
+<td>94.8% → 95.7% (+0.9)</td>
+<td>96.5% → 96.9% (+0.4)</td>
 </tr>
 <tr>
 <td>Counting + Spatial location</td>
@@ -306,8 +306,8 @@ a { color: #1858a7; }
 <td>Transcription</td>
 <td>98.9% → 98.2% (-0.7)</td>
 <td>99.2% → 99.1% (±0.0)</td>
-<td>98.8% → 98.5% (-0.3)</td>
-<td>96.9% → 97.2% (+0.3)</td>
+<td>98.8% → 98.5% (-0.2)</td>
+<td>97.0% → 97.3% (+0.3)</td>
 <td>98.6% → 99.0% (+0.4)</td>
 </tr>
 <tr>
@@ -324,11 +324,11 @@ a { color: #1858a7; }
 <td>Q12</td>
 <td>Words after e</td>
 <td>Transcription</td>
-<td>97.7% → 97.0% (-0.7)</td>
-<td>92.0% → 91.6% (-0.4)</td>
-<td>95.1% → 95.6% (+0.5)</td>
-<td>87.9% → 89.7% (+1.8)</td>
-<td>91.9% → 91.8% (±0.0)</td>
+<td>97.7% → 97.5% (-0.3)</td>
+<td>92.0% → 92.3% (+0.3)</td>
+<td>95.7% → 96.8% (+1.0)</td>
+<td>89.4% → 91.5% (+2.1)</td>
+<td>92.3% → 92.9% (+0.7)</td>
 </tr>
 <tr>
 <td>Q13</td>
@@ -452,22 +452,22 @@ a { color: #1858a7; }
 <tr>
 <td>Claude Fable 5.2</td>
 <td>93.9% (range 93.3%–94.7%, σ 0.5)</td>
-<td>94.0% (range 93.5%–94.3%, σ 0.2)</td>
+<td>94.0% (range 93.6%–94.4%, σ 0.2)</td>
 </tr>
 <tr>
 <td>Gemini 4 Carbon</td>
-<td>91.7% (range 90.2%–92.8%, σ 0.8)</td>
-<td>93.5% (range 92.6%–94.7%, σ 0.6)</td>
+<td>91.7% (range 90.3%–92.8%, σ 0.8)</td>
+<td>93.6% (range 92.7%–94.7%, σ 0.6)</td>
 </tr>
 <tr>
 <td>Gemini Helium</td>
-<td>91.3% (range 90.4%–91.9%, σ 0.5)</td>
-<td>92.7% (range 91.5%–93.5%, σ 0.6)</td>
+<td>91.4% (range 90.5%–92.0%, σ 0.5)</td>
+<td>92.8% (range 91.5%–93.5%, σ 0.5)</td>
 </tr>
 <tr>
 <td>GPT-6.3 Astra</td>
-<td>92.6% (range 92.2%–93.3%, σ 0.4)</td>
-<td>93.7% (range 92.8%–94.5%, σ 0.4)</td>
+<td>92.7% (range 92.2%–93.3%, σ 0.4)</td>
+<td>93.7% (range 92.9%–94.5%, σ 0.4)</td>
 </tr>
 </tbody>
 </table>
@@ -549,9 +549,9 @@ a { color: #1858a7; }
 <tr>
 <td>34</td>
 <td>1770 05 21 n2</td>
-<td>82.8%</td>
-<td>87.2%</td>
-<td>+4.5</td>
+<td>83.0%</td>
+<td>87.6%</td>
+<td>+4.6</td>
 </tr>
 <tr>
 <td>10</td>

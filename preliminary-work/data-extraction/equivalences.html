@@ -20,7 +20,7 @@ td .var { display: block; color: #888; font-size: 0.75rem; margin-top: 1px; }
 </head>
 <body>
 <p class="back"><a href="index.html">&larr; Analysis Reports</a></p>
-<p class="dates">Page generated: 2026-11-12<br>Source updated: 2026-11-07<br>Scoring inputs: ground truth <code>40981d1f</code>, evaluate.py <code>5c52b890</code>, rules <code>f073df0f</code></p>
+<p class="dates">Page generated: 2026-12-31<br>Source updated: 2026-12-30<br>Scoring inputs: ground truth <code>2f8c42d3</code>, evaluate.py <code>5c52b890</code>, rules <code>1e44de6c</code></p>
 <h1>Equivalences and ignore rules</h1>
 <p>
 <strong>This file is the input to the scorer, not a description of it.</strong> <code>rules.py</code> reads it and <code>evaluate.py</code> applies it, so a row here changes how runs are scored.
@@ -88,6 +88,9 @@ All forms on a row mean the same thing; the first is the canonical. A row whose 
 <tr><td>title, arrival_date, departure_date, place_of_stay, place_of_origin</td><td>giovanni = gio</td><td>both</td><td>general abbreviation, was §0.3</td></tr>
 <tr><td>title, arrival_date, departure_date, place_of_stay, place_of_origin</td><td>quondam = q = q(uonda)m = (quondam) = q.m = qm</td><td>both</td><td>general abbreviation, was §0.3. <code>q(uondam)</code> removed 2026-08-21 — invented variant, the corpus writes <code>q(uonda)m</code></td></tr>
 <tr><td>name</td><td>qm = q = q(uonda)m = q.m = quondam</td><td>both</td><td>was §0.5 — short canonical keeps the normalized name the same length, so the equivalence cannot shift a borderline match across the threshold. <code>q(uondam)</code> removed 2026-08-21 with the general row</td></tr>
+<tr><td>name</td><td>iacob = jacob</td><td>both</td><td>added 2026-12-30: spelling of the same name</td></tr>
+<tr><td>name</td><td>iosef = josef</td><td>both</td><td>added 2026-12-30: spelling of the same name</td></tr>
+<tr><td>name</td><td>san = s. = s</td><td>both</td><td>added 2026-12-30: abbreviation, as already accepted in places</td></tr>
 <tr><td>title</td><td>Monsignor = Mons: = Mons.r = Monsig. = Mons. = Mons = Monsr</td><td>both</td><td>100 occurrences currently scoring 0.00</td></tr>
 <tr><td>title</td><td>Pre = Pre. = Pre&#x27;</td><td>both</td><td></td></tr>
 <tr><td>title</td><td>Conte = Co: = Co. = Il Co: = Il Co.</td><td>both</td><td>with the article rule, covers Il Co:</td></tr>

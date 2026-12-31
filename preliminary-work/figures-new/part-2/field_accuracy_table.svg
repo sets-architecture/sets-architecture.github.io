@@ -1,0 +1,330 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 809 324" width="809" height="324" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="809" height="324" fill="#ffffff"/>
+<text x="187.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Claude</text>
+<text x="325.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">GPT</text>
+<text x="463.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Gemini 2.5</text>
+<text x="601.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Gemini 3.1</text>
+<text x="739.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Claude Thinking</text>
+<text x="141.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="187.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="233.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="279.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="325.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="371.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="417.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="463.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="509.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="555.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="601.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="647.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="693.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="739.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="785.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="4" y="41" font-size="11" font-weight="600" fill="#0b0b0b">Field</text>
+<text x="4" y="61" font-size="10" font-weight="600" fill="#0b0b0b">Scored (of 650)</text>
+<text x="141.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude · N: 509 of 650 travelers matched and scored</title>509</text>
+<text x="187.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude · G: 506 of 650 travelers matched and scored</title>506</text>
+<text x="233.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude · T: 640 of 650 travelers matched and scored</title>640</text>
+<text x="279.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>GPT · N: 296 of 650 travelers matched and scored</title>296</text>
+<text x="325.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>GPT · G: 271 of 650 travelers matched and scored</title>271</text>
+<text x="371.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>GPT · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="417.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 2.5 · N: 396 of 650 travelers matched and scored</title>396</text>
+<text x="463.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 2.5 · G: 464 of 650 travelers matched and scored</title>464</text>
+<text x="509.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 2.5 · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="555.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 3.1 · N: 570 of 650 travelers matched and scored</title>570</text>
+<text x="601.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 3.1 · G: 596 of 650 travelers matched and scored</title>596</text>
+<text x="647.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Gemini 3.1 · T: 650 of 650 travelers matched and scored</title>650</text>
+<text x="693.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Thinking · N: 464 of 650 travelers matched and scored</title>464</text>
+<text x="739.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Thinking · G: 493 of 650 travelers matched and scored</title>493</text>
+<text x="785.0" y="61" font-size="10" text-anchor="middle" fill="#0b0b0b"><title>Claude Thinking · T: 648 of 650 travelers matched and scored</title>648</text>
+<text x="4" y="84.0" font-size="11" font-weight="600" fill="#0b0b0b">Title</text>
+<rect x="118" y="68" width="46" height="24" fill="#256abf"><title>Claude · N · Title: 429 of 509 matched travelers right</title></rect>
+<text x="141.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">84%</text>
+<rect x="164" y="68" width="46" height="24" fill="#256abf"><title>Claude · G · Title: 426 of 506 matched travelers right</title></rect>
+<text x="187.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">84%</text>
+<rect x="210" y="68" width="46" height="24" fill="#1c5cab"><title>Claude · T · Title: 640 of 640 matched travelers right</title></rect>
+<text x="233.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="68" width="46" height="24" fill="#256abf"><title>GPT · N · Title: 247 of 296 matched travelers right</title></rect>
+<text x="279.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">83%</text>
+<rect x="302" y="68" width="46" height="24" fill="#256abf"><title>GPT · G · Title: 232 of 271 matched travelers right</title></rect>
+<text x="325.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">85%</text>
+<rect x="348" y="68" width="46" height="24" fill="#1c5cab"><title>GPT · T · Title: 645 of 650 matched travelers right</title></rect>
+<text x="371.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">99%</text>
+<rect x="394" y="68" width="46" height="24" fill="#256abf"><title>Gemini 2.5 · N · Title: 323 of 396 matched travelers right</title></rect>
+<text x="417.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">81%</text>
+<rect x="440" y="68" width="46" height="24" fill="#256abf"><title>Gemini 2.5 · G · Title: 391 of 464 matched travelers right</title></rect>
+<text x="463.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">84%</text>
+<rect x="486" y="68" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · Title: 633 of 650 matched travelers right</title></rect>
+<text x="509.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">97%</text>
+<rect x="532" y="68" width="46" height="24" fill="#256abf"><title>Gemini 3.1 · N · Title: 512 of 570 matched travelers right</title></rect>
+<text x="555.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">89%</text>
+<rect x="578" y="68" width="46" height="24" fill="#2a78d6"><title>Gemini 3.1 · G · Title: 468 of 596 matched travelers right</title></rect>
+<text x="601.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">78%</text>
+<rect x="624" y="68" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · T · Title: 622 of 650 matched travelers right</title></rect>
+<text x="647.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="670" y="68" width="46" height="24" fill="#256abf"><title>Claude Thinking · N · Title: 392 of 464 matched travelers right</title></rect>
+<text x="693.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">84%</text>
+<rect x="716" y="68" width="46" height="24" fill="#256abf"><title>Claude Thinking · G · Title: 402 of 493 matched travelers right</title></rect>
+<text x="739.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">81%</text>
+<rect x="762" y="68" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · T · Title: 642 of 648 matched travelers right</title></rect>
+<text x="785.0" y="84.0" font-size="11" text-anchor="middle" fill="#ffffff">99%</text>
+<text x="4" y="108.0" font-size="11" font-weight="600" fill="#0b0b0b">Arrival date</text>
+<rect x="118" y="92" width="46" height="24" fill="#9ec5f4"><title>Claude · N · Arrival date: 128 of 509 matched travelers right</title></rect>
+<text x="141.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">25%</text>
+<rect x="164" y="92" width="46" height="24" fill="#86b6ef"><title>Claude · G · Arrival date: 195 of 506 matched travelers right</title></rect>
+<text x="187.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">38%</text>
+<rect x="210" y="92" width="46" height="24" fill="#1c5cab"><title>Claude · T · Arrival date: 610 of 640 matched travelers right</title></rect>
+<text x="233.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="256" y="92" width="46" height="24" fill="#b7d3f6"><title>GPT · N · Arrival date: 57 of 296 matched travelers right</title></rect>
+<text x="279.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">19%</text>
+<rect x="302" y="92" width="46" height="24" fill="#86b6ef"><title>GPT · G · Arrival date: 93 of 271 matched travelers right</title></rect>
+<text x="325.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">34%</text>
+<rect x="348" y="92" width="46" height="24" fill="#1c5cab"><title>GPT · T · Arrival date: 620 of 650 matched travelers right</title></rect>
+<text x="371.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="394" y="92" width="46" height="24" fill="#b7d3f6"><title>Gemini 2.5 · N · Arrival date: 47 of 396 matched travelers right</title></rect>
+<text x="417.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">11%</text>
+<rect x="440" y="92" width="46" height="24" fill="#2a78d6"><title>Gemini 2.5 · G · Arrival date: 336 of 464 matched travelers right</title></rect>
+<text x="463.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">72%</text>
+<rect x="486" y="92" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · Arrival date: 595 of 650 matched travelers right</title></rect>
+<text x="509.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">91%</text>
+<rect x="532" y="92" width="46" height="24" fill="#86b6ef"><title>Gemini 3.1 · N · Arrival date: 190 of 570 matched travelers right</title></rect>
+<text x="555.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">33%</text>
+<rect x="578" y="92" width="46" height="24" fill="#2a78d6"><title>Gemini 3.1 · G · Arrival date: 423 of 596 matched travelers right</title></rect>
+<text x="601.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">70%</text>
+<rect x="624" y="92" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · T · Arrival date: 620 of 650 matched travelers right</title></rect>
+<text x="647.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="670" y="92" width="46" height="24" fill="#9ec5f4"><title>Claude Thinking · N · Arrival date: 138 of 464 matched travelers right</title></rect>
+<text x="693.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">29%</text>
+<rect x="716" y="92" width="46" height="24" fill="#5598e7"><title>Claude Thinking · G · Arrival date: 251 of 493 matched travelers right</title></rect>
+<text x="739.0" y="108.0" font-size="11" text-anchor="middle" fill="#111111">50%</text>
+<rect x="762" y="92" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · T · Arrival date: 618 of 648 matched travelers right</title></rect>
+<text x="785.0" y="108.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<text x="4" y="132.0" font-size="11" font-weight="600" fill="#0b0b0b">Departure date</text>
+<rect x="118" y="116" width="46" height="24" fill="#3987e5"><title>Claude · N · Departure date: 320 of 509 matched travelers right</title></rect>
+<text x="141.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">62%</text>
+<rect x="164" y="116" width="46" height="24" fill="#3987e5"><title>Claude · G · Departure date: 306 of 506 matched travelers right</title></rect>
+<text x="187.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">60%</text>
+<rect x="210" y="116" width="46" height="24" fill="#256abf"><title>Claude · T · Departure date: 520 of 640 matched travelers right</title></rect>
+<text x="233.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">81%</text>
+<rect x="256" y="116" width="46" height="24" fill="#3987e5"><title>GPT · N · Departure date: 178 of 296 matched travelers right</title></rect>
+<text x="279.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">60%</text>
+<rect x="302" y="116" width="46" height="24" fill="#3987e5"><title>GPT · G · Departure date: 176 of 271 matched travelers right</title></rect>
+<text x="325.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">64%</text>
+<rect x="348" y="116" width="46" height="24" fill="#1c5cab"><title>GPT · T · Departure date: 629 of 650 matched travelers right</title></rect>
+<text x="371.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="394" y="116" width="46" height="24" fill="#3987e5"><title>Gemini 2.5 · N · Departure date: 263 of 396 matched travelers right</title></rect>
+<text x="417.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">66%</text>
+<rect x="440" y="116" width="46" height="24" fill="#3987e5"><title>Gemini 2.5 · G · Departure date: 317 of 464 matched travelers right</title></rect>
+<text x="463.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">68%</text>
+<rect x="486" y="116" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · Departure date: 602 of 650 matched travelers right</title></rect>
+<text x="509.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">92%</text>
+<rect x="532" y="116" width="46" height="24" fill="#3987e5"><title>Gemini 3.1 · N · Departure date: 370 of 570 matched travelers right</title></rect>
+<text x="555.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">64%</text>
+<rect x="578" y="116" width="46" height="24" fill="#3987e5"><title>Gemini 3.1 · G · Departure date: 406 of 596 matched travelers right</title></rect>
+<text x="601.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">68%</text>
+<rect x="624" y="116" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · T · Departure date: 628 of 650 matched travelers right</title></rect>
+<text x="647.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="670" y="116" width="46" height="24" fill="#3987e5"><title>Claude Thinking · N · Departure date: 299 of 464 matched travelers right</title></rect>
+<text x="693.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">64%</text>
+<rect x="716" y="116" width="46" height="24" fill="#3987e5"><title>Claude Thinking · G · Departure date: 344 of 493 matched travelers right</title></rect>
+<text x="739.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">69%</text>
+<rect x="762" y="116" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · T · Departure date: 628 of 648 matched travelers right</title></rect>
+<text x="785.0" y="132.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<text x="4" y="156.0" font-size="11" font-weight="600" fill="#0b0b0b">Place of stay</text>
+<rect x="118" y="140" width="46" height="24" fill="#9ec5f4"><title>Claude · N · Place of stay: 105 of 509 matched travelers right</title></rect>
+<text x="141.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">20%</text>
+<rect x="164" y="140" width="46" height="24" fill="#9ec5f4"><title>Claude · G · Place of stay: 130 of 506 matched travelers right</title></rect>
+<text x="187.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">25%</text>
+<rect x="210" y="140" width="46" height="24" fill="#256abf"><title>Claude · T · Place of stay: 531 of 640 matched travelers right</title></rect>
+<text x="233.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">82%</text>
+<rect x="256" y="140" width="46" height="24" fill="#cde2fb"><title>GPT · N · Place of stay: 20 of 296 matched travelers right</title></rect>
+<text x="279.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">6%</text>
+<rect x="302" y="140" width="46" height="24" fill="#cde2fb"><title>GPT · G · Place of stay: 9 of 271 matched travelers right</title></rect>
+<text x="325.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">3%</text>
+<rect x="348" y="140" width="46" height="24" fill="#256abf"><title>GPT · T · Place of stay: 521 of 650 matched travelers right</title></rect>
+<text x="371.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">80%</text>
+<rect x="394" y="140" width="46" height="24" fill="#86b6ef"><title>Gemini 2.5 · N · Place of stay: 130 of 396 matched travelers right</title></rect>
+<text x="417.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">32%</text>
+<rect x="440" y="140" width="46" height="24" fill="#86b6ef"><title>Gemini 2.5 · G · Place of stay: 148 of 464 matched travelers right</title></rect>
+<text x="463.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">31%</text>
+<rect x="486" y="140" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · Place of stay: 620 of 650 matched travelers right</title></rect>
+<text x="509.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="532" y="140" width="46" height="24" fill="#5598e7"><title>Gemini 3.1 · N · Place of stay: 330 of 570 matched travelers right</title></rect>
+<text x="555.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">57%</text>
+<rect x="578" y="140" width="46" height="24" fill="#5598e7"><title>Gemini 3.1 · G · Place of stay: 324 of 596 matched travelers right</title></rect>
+<text x="601.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">54%</text>
+<rect x="624" y="140" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · T · Place of stay: 620 of 650 matched travelers right</title></rect>
+<text x="647.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="670" y="140" width="46" height="24" fill="#9ec5f4"><title>Claude Thinking · N · Place of stay: 97 of 464 matched travelers right</title></rect>
+<text x="693.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">20%</text>
+<rect x="716" y="140" width="46" height="24" fill="#9ec5f4"><title>Claude Thinking · G · Place of stay: 118 of 493 matched travelers right</title></rect>
+<text x="739.0" y="156.0" font-size="11" text-anchor="middle" fill="#111111">23%</text>
+<rect x="762" y="140" width="46" height="24" fill="#256abf"><title>Claude Thinking · T · Place of stay: 537 of 648 matched travelers right</title></rect>
+<text x="785.0" y="156.0" font-size="11" text-anchor="middle" fill="#ffffff">82%</text>
+<text x="4" y="180.0" font-size="11" font-weight="600" fill="#0b0b0b">Place of origin</text>
+<rect x="118" y="164" width="46" height="24" fill="#3987e5"><title>Claude · N · Place of origin: 321 of 509 matched travelers right</title></rect>
+<text x="141.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">63%</text>
+<rect x="164" y="164" width="46" height="24" fill="#3987e5"><title>Claude · G · Place of origin: 345 of 506 matched travelers right</title></rect>
+<text x="187.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">68%</text>
+<rect x="210" y="164" width="46" height="24" fill="#256abf"><title>Claude · T · Place of origin: 540 of 640 matched travelers right</title></rect>
+<text x="233.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">84%</text>
+<rect x="256" y="164" width="46" height="24" fill="#5598e7"><title>GPT · N · Place of origin: 150 of 296 matched travelers right</title></rect>
+<text x="279.0" y="180.0" font-size="11" text-anchor="middle" fill="#111111">50%</text>
+<rect x="302" y="164" width="46" height="24" fill="#5598e7"><title>GPT · G · Place of origin: 145 of 271 matched travelers right</title></rect>
+<text x="325.0" y="180.0" font-size="11" text-anchor="middle" fill="#111111">53%</text>
+<rect x="348" y="164" width="46" height="24" fill="#1c5cab"><title>GPT · T · Place of origin: 594 of 650 matched travelers right</title></rect>
+<text x="371.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">91%</text>
+<rect x="394" y="164" width="46" height="24" fill="#3987e5"><title>Gemini 2.5 · N · Place of origin: 241 of 396 matched travelers right</title></rect>
+<text x="417.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">60%</text>
+<rect x="440" y="164" width="46" height="24" fill="#3987e5"><title>Gemini 2.5 · G · Place of origin: 315 of 464 matched travelers right</title></rect>
+<text x="463.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">67%</text>
+<rect x="486" y="164" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · Place of origin: 586 of 650 matched travelers right</title></rect>
+<text x="509.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">90%</text>
+<rect x="532" y="164" width="46" height="24" fill="#2a78d6"><title>Gemini 3.1 · N · Place of origin: 418 of 570 matched travelers right</title></rect>
+<text x="555.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">73%</text>
+<rect x="578" y="164" width="46" height="24" fill="#3987e5"><title>Gemini 3.1 · G · Place of origin: 409 of 596 matched travelers right</title></rect>
+<text x="601.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">68%</text>
+<rect x="624" y="164" width="46" height="24" fill="#256abf"><title>Gemini 3.1 · T · Place of origin: 536 of 650 matched travelers right</title></rect>
+<text x="647.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">82%</text>
+<rect x="670" y="164" width="46" height="24" fill="#3987e5"><title>Claude Thinking · N · Place of origin: 307 of 464 matched travelers right</title></rect>
+<text x="693.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">66%</text>
+<rect x="716" y="164" width="46" height="24" fill="#2a78d6"><title>Claude Thinking · G · Place of origin: 370 of 493 matched travelers right</title></rect>
+<text x="739.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">75%</text>
+<rect x="762" y="164" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · T · Place of origin: 633 of 648 matched travelers right</title></rect>
+<text x="785.0" y="180.0" font-size="11" text-anchor="middle" fill="#ffffff">97%</text>
+<text x="4" y="204.0" font-size="11" font-weight="600" fill="#0b0b0b">With spouse</text>
+<rect x="118" y="188" width="46" height="24" fill="#1c5cab"><title>Claude · N · With spouse: 509 of 509 matched travelers right</title></rect>
+<text x="141.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="164" y="188" width="46" height="24" fill="#1c5cab"><title>Claude · G · With spouse: 506 of 506 matched travelers right</title></rect>
+<text x="187.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="210" y="188" width="46" height="24" fill="#1c5cab"><title>Claude · T · With spouse: 640 of 640 matched travelers right</title></rect>
+<text x="233.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="188" width="46" height="24" fill="#1c5cab"><title>GPT · N · With spouse: 295 of 296 matched travelers right</title></rect>
+<text x="279.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">99%</text>
+<rect x="302" y="188" width="46" height="24" fill="#1c5cab"><title>GPT · G · With spouse: 271 of 271 matched travelers right</title></rect>
+<text x="325.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="348" y="188" width="46" height="24" fill="#1c5cab"><title>GPT · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="371.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="394" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · N · With spouse: 396 of 396 matched travelers right</title></rect>
+<text x="417.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="440" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · G · With spouse: 464 of 464 matched travelers right</title></rect>
+<text x="463.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="486" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="509.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="532" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · N · With spouse: 570 of 570 matched travelers right</title></rect>
+<text x="555.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="578" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · G · With spouse: 596 of 596 matched travelers right</title></rect>
+<text x="601.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="624" y="188" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · T · With spouse: 650 of 650 matched travelers right</title></rect>
+<text x="647.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="670" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · N · With spouse: 464 of 464 matched travelers right</title></rect>
+<text x="693.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="716" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · G · With spouse: 493 of 493 matched travelers right</title></rect>
+<text x="739.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="762" y="188" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · T · With spouse: 648 of 648 matched travelers right</title></rect>
+<text x="785.0" y="204.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="4" y="228.0" font-size="11" font-weight="600" fill="#0b0b0b">With siblings</text>
+<rect x="118" y="212" width="46" height="24" fill="#1c5cab"><title>Claude · N · With siblings: 499 of 509 matched travelers right</title></rect>
+<text x="141.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">98%</text>
+<rect x="164" y="212" width="46" height="24" fill="#1c5cab"><title>Claude · G · With siblings: 476 of 506 matched travelers right</title></rect>
+<text x="187.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">94%</text>
+<rect x="210" y="212" width="46" height="24" fill="#1c5cab"><title>Claude · T · With siblings: 640 of 640 matched travelers right</title></rect>
+<text x="233.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="212" width="46" height="24" fill="#2a78d6"><title>GPT · N · With siblings: 222 of 296 matched travelers right</title></rect>
+<text x="279.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">75%</text>
+<rect x="302" y="212" width="46" height="24" fill="#256abf"><title>GPT · G · With siblings: 237 of 271 matched travelers right</title></rect>
+<text x="325.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">87%</text>
+<rect x="348" y="212" width="46" height="24" fill="#1c5cab"><title>GPT · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="371.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="394" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · N · With siblings: 380 of 396 matched travelers right</title></rect>
+<text x="417.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="440" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · G · With siblings: 444 of 464 matched travelers right</title></rect>
+<text x="463.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">95%</text>
+<rect x="486" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="509.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="532" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · N · With siblings: 570 of 570 matched travelers right</title></rect>
+<text x="555.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="578" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · G · With siblings: 556 of 596 matched travelers right</title></rect>
+<text x="601.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">93%</text>
+<rect x="624" y="212" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · T · With siblings: 650 of 650 matched travelers right</title></rect>
+<text x="647.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="670" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · N · With siblings: 450 of 464 matched travelers right</title></rect>
+<text x="693.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="716" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · G · With siblings: 477 of 493 matched travelers right</title></rect>
+<text x="739.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">96%</text>
+<rect x="762" y="212" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · T · With siblings: 648 of 648 matched travelers right</title></rect>
+<text x="785.0" y="228.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<text x="4" y="252.0" font-size="11" font-weight="600" fill="#0b0b0b">Children count</text>
+<rect x="118" y="236" width="46" height="24" fill="#1c5cab"><title>Claude · N · Children count: 509 of 509 matched travelers right</title></rect>
+<text x="141.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="164" y="236" width="46" height="24" fill="#1c5cab"><title>Claude · G · Children count: 506 of 506 matched travelers right</title></rect>
+<text x="187.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="210" y="236" width="46" height="24" fill="#1c5cab"><title>Claude · T · Children count: 640 of 640 matched travelers right</title></rect>
+<text x="233.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="256" y="236" width="46" height="24" fill="#1c5cab"><title>GPT · N · Children count: 295 of 296 matched travelers right</title></rect>
+<text x="279.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">99%</text>
+<rect x="302" y="236" width="46" height="24" fill="#1c5cab"><title>GPT · G · Children count: 270 of 271 matched travelers right</title></rect>
+<text x="325.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">99%</text>
+<rect x="348" y="236" width="46" height="24" fill="#1c5cab"><title>GPT · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="371.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="394" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · N · Children count: 396 of 396 matched travelers right</title></rect>
+<text x="417.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="440" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · G · Children count: 464 of 464 matched travelers right</title></rect>
+<text x="463.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="486" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 2.5 · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="509.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="532" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · N · Children count: 570 of 570 matched travelers right</title></rect>
+<text x="555.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="578" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · G · Children count: 596 of 596 matched travelers right</title></rect>
+<text x="601.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="624" y="236" width="46" height="24" fill="#1c5cab"><title>Gemini 3.1 · T · Children count: 650 of 650 matched travelers right</title></rect>
+<text x="647.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="670" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · N · Children count: 464 of 464 matched travelers right</title></rect>
+<text x="693.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="716" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · G · Children count: 493 of 493 matched travelers right</title></rect>
+<text x="739.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<rect x="762" y="236" width="46" height="24" fill="#1c5cab"><title>Claude Thinking · T · Children count: 648 of 648 matched travelers right</title></rect>
+<text x="785.0" y="252.0" font-size="11" text-anchor="middle" fill="#ffffff">100%</text>
+<line x1="118" x2="118" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="164" x2="164" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="210" x2="210" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="256" x2="256" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="302" x2="302" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="348" x2="348" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="394" x2="394" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="440" x2="440" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="486" x2="486" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="532" x2="532" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="578" x2="578" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="624" x2="624" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="670" x2="670" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="716" x2="716" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="762" x2="762" y1="28" y2="260" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="808.5" x2="808.5" y1="6" y2="260" stroke="#8a8984" stroke-width="1"/>
+<line x1="118" x2="808.5" y1="28" y2="28" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="46" y2="46" stroke="#8a8984" stroke-width="1"/>
+<line x1="0" x2="808.5" y1="68" y2="68" stroke="#8a8984" stroke-width="1"/>
+<line x1="0" x2="808.5" y1="92" y2="92" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="116" y2="116" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="140" y2="140" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="164" y2="164" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="188" y2="188" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="212" y2="212" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="236" y2="236" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="808.5" y1="260" y2="260" stroke="#8a8984" stroke-width="1"/>
+<text x="0" y="287" font-size="10" fill="#52514e">Share right:</text>
+<rect x="70" y="278" width="16" height="11" fill="#cde2fb"/>
+<rect x="86" y="278" width="16" height="11" fill="#b7d3f6"/>
+<rect x="102" y="278" width="16" height="11" fill="#9ec5f4"/>
+<rect x="118" y="278" width="16" height="11" fill="#86b6ef"/>
+<rect x="134" y="278" width="16" height="11" fill="#6da7ec"/>
+<rect x="150" y="278" width="16" height="11" fill="#5598e7"/>
+<rect x="166" y="278" width="16" height="11" fill="#3987e5"/>
+<rect x="182" y="278" width="16" height="11" fill="#2a78d6"/>
+<rect x="198" y="278" width="16" height="11" fill="#256abf"/>
+<rect x="214" y="278" width="16" height="11" fill="#1c5cab"/>
+<text x="67" y="300" font-size="8.5" fill="#52514e">0%</text>
+<text x="216" y="300" font-size="8.5" fill="#52514e">100%</text>
+<text x="248" y="287" font-size="10" fill="#52514e">Each cell: share of matched travelers right; 10 runs, three pages pooled</text>
+<text x="248" y="302" font-size="10" fill="#52514e">N: image only · G: image + guidance · T: image + guidance + transcription</text>
+</svg>

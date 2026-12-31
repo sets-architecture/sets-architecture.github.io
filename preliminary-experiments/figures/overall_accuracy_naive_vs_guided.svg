@@ -15,14 +15,14 @@
 <text x="701.4" y="65.6" text-anchor="end" font-size="12.8" fill="#888888">±0.0%</text>
 <text x="10.6" y="89.6" text-anchor="start" font-size="13.6">Gemini 4 Carbon</text>
 <text x="401.4" y="89.6" text-anchor="end" font-size="13.6">91.7%</text>
-<text x="551.4" y="89.6" text-anchor="end" font-size="13.6">93.5%</text>
+<text x="551.4" y="89.6" text-anchor="end" font-size="13.6">93.6%</text>
 <text x="701.4" y="89.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.9%</text>
 <text x="10.6" y="113.6" text-anchor="start" font-size="13.6">Gemini Helium</text>
-<text x="401.4" y="113.6" text-anchor="end" font-size="13.6">91.3%</text>
-<text x="551.4" y="113.6" text-anchor="end" font-size="13.6">92.7%</text>
+<text x="401.4" y="113.6" text-anchor="end" font-size="13.6">91.4%</text>
+<text x="551.4" y="113.6" text-anchor="end" font-size="13.6">92.8%</text>
 <text x="701.4" y="113.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.4%</text>
 <text x="10.6" y="137.6" text-anchor="start" font-size="13.6">GPT-6.3 Astra</text>
-<text x="401.4" y="137.6" text-anchor="end" font-size="13.6">92.6%</text>
+<text x="401.4" y="137.6" text-anchor="end" font-size="13.6">92.7%</text>
 <text x="551.4" y="137.6" text-anchor="end" font-size="13.6">93.7%</text>
 <text x="701.4" y="137.6" text-anchor="end" font-size="12.8" fill="#1a7a1a">+1.1%</text>
 <line x1="1" y1="1" x2="711" y2="1" stroke="#e0e0e0"/>

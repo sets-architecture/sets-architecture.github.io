@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 493" width="758" height="493" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2a78d6" stop-opacity="1"/><stop offset="1" stop-color="#2a78d6" stop-opacity="0.08"/></linearGradient></defs>
+<rect width="758" height="493" fill="#ffffff"/>
+<rect x="0" y="5" width="12" height="10" fill="#2a78d6"/>
+<text x="17" y="14" font-size="11" fill="#0b0b0b">Names spelled exactly right</text>
+<rect x="205" y="5" width="22" height="10" fill="url(#fade)"/>
+<text x="232" y="14" font-size="11" fill="#0b0b0b">Range across runs</text>
+<rect x="357" y="5" width="12" height="10" fill="#c9c8c2"/>
+<text x="374" y="14" font-size="11" fill="#0b0b0b">Travelers matched</text>
+<rect x="499" y="5" width="12" height="10" fill="#f0efec"/>
+<text x="516" y="14" font-size="11" fill="#0b0b0b">Not matched</text>
+<rect x="607" y="4" width="2" height="12" fill="#0b0b0b"/>
+<text x="614" y="14" font-size="11" fill="#0b0b0b">Mean</text>
+<text x="0" y="34" font-size="10" fill="#52514e">Full bar: all 650 answers possible (every ground-truth traveler × 10 runs) · all runs pooled · range: lowest to highest single run, × 10</text>
+<text x="0" y="50" font-size="10" fill="#52514e">Exactly right: no character edits · counts at right: exact / matched</text>
+<text x="0" y="82" font-size="11.5" font-weight="600" fill="#0b0b0b">N: image only</text>
+<text x="0" y="102.5" font-size="10.5" fill="#0b0b0b">Claude Opus 5.6</text>
+<rect x="118" y="92" width="560" height="13" fill="#f0efec"><title>Claude Opus 5.6, N: 0 of 650 not matched</title></rect>
+<rect x="118" y="92" width="560.00" height="13" fill="#c9c8c2"><title>Claude Opus 5.6, N: 650 of 650 matched</title></rect>
+<rect x="118" y="92" width="344.62" height="13" fill="#2a78d6"><title>Claude Opus 5.6, N: lowest run 40 exact (×10 = 400)</title></rect>
+<rect x="462.62" y="92" width="25.85" height="13" fill="url(#fade)"><title>Claude Opus 5.6, N: runs ranged 40–43 exact (×10 = 400–430)</title></rect>
+<rect x="472.82" y="90" width="2" height="17" fill="#0b0b0b"><title>Claude Opus 5.6, N: 413 exact over 10 runs (mean 41.3 per run)</title></rect>
+<text x="686" y="102.5" font-size="9.5" fill="#52514e">413 / 650</text>
+<text x="0" y="121.5" font-size="10.5" fill="#0b0b0b">Claude Fable 5.2</text>
+<rect x="118" y="111" width="560" height="13" fill="#f0efec"><title>Claude Fable 5.2, N: 16 of 650 not matched</title></rect>
+<rect x="118" y="111" width="546.22" height="13" fill="#c9c8c2"><title>Claude Fable 5.2, N: 634 of 650 matched</title></rect>
+<rect x="118" y="111" width="267.08" height="13" fill="#2a78d6"><title>Claude Fable 5.2, N: lowest run 31 exact (×10 = 310)</title></rect>
+<rect x="385.08" y="111" width="43.08" height="13" fill="url(#fade)"><title>Claude Fable 5.2, N: runs ranged 31–36 exact (×10 = 310–360)</title></rect>
+<rect x="407.34" y="109" width="2" height="17" fill="#0b0b0b"><title>Claude Fable 5.2, N: 337 exact over 10 runs (mean 33.7 per run)</title></rect>
+<text x="686" y="121.5" font-size="9.5" fill="#52514e">337 / 634</text>
+<text x="0" y="140.5" font-size="10.5" fill="#0b0b0b">Gemini 4 Carbon</text>
+<rect x="118" y="130" width="560" height="13" fill="#f0efec"><title>Gemini 4 Carbon, N: 32 of 650 not matched</title></rect>
+<rect x="118" y="130" width="532.43" height="13" fill="#c9c8c2"><title>Gemini 4 Carbon, N: 618 of 650 matched</title></rect>
+<rect x="118" y="130" width="215.38" height="13" fill="#2a78d6"><title>Gemini 4 Carbon, N: lowest run 25 exact (×10 = 250)</title></rect>
+<rect x="333.38" y="130" width="77.54" height="13" fill="url(#fade)"><title>Gemini 4 Carbon, N: runs ranged 25–34 exact (×10 = 250–340)</title></rect>
+<rect x="372.02" y="128" width="2" height="17" fill="#0b0b0b"><title>Gemini 4 Carbon, N: 296 exact over 10 runs (mean 29.6 per run)</title></rect>
+<text x="686" y="140.5" font-size="9.5" fill="#52514e">296 / 618</text>
+<text x="0" y="159.5" font-size="10.5" fill="#0b0b0b">Gemini Helium</text>
+<text x="122.0" y="159.0" font-size="9.5" font-style="italic" fill="#52514e">not completed</text>
+<text x="0" y="178.5" font-size="10.5" fill="#0b0b0b">GPT-6.3 Astra</text>
+<rect x="118" y="168" width="560" height="13" fill="#f0efec"><title>GPT-6.3 Astra, N: 38 of 650 not matched</title></rect>
+<rect x="118" y="168" width="527.26" height="13" fill="#c9c8c2"><title>GPT-6.3 Astra, N: 612 of 650 matched</title></rect>
+<rect x="118" y="168" width="155.08" height="13" fill="#2a78d6"><title>GPT-6.3 Astra, N: lowest run 18 exact (×10 = 180)</title></rect>
+<rect x="273.08" y="168" width="68.92" height="13" fill="url(#fade)"><title>GPT-6.3 Astra, N: runs ranged 18–26 exact (×10 = 180–260)</title></rect>
+<rect x="301.37" y="166" width="2" height="17" fill="#0b0b0b"><title>GPT-6.3 Astra, N: 214 exact over 10 runs (mean 21.4 per run)</title></rect>
+<text x="686" y="178.5" font-size="9.5" fill="#52514e">214 / 612</text>
+<line x1="0" x2="754" y1="188.0" y2="188.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="0" y="207" font-size="11.5" font-weight="600" fill="#0b0b0b">G: image + guidance</text>
+<text x="0" y="227.5" font-size="10.5" fill="#0b0b0b">Claude Opus 5.6</text>
+<rect x="118" y="217" width="560" height="13" fill="#f0efec"><title>Claude Opus 5.6, G: 0 of 650 not matched</title></rect>
+<rect x="118" y="217" width="560.00" height="13" fill="#c9c8c2"><title>Claude Opus 5.6, G: 650 of 650 matched</title></rect>
+<rect x="118" y="217" width="344.62" height="13" fill="#2a78d6"><title>Claude Opus 5.6, G: lowest run 40 exact (×10 = 400)</title></rect>
+<rect x="462.62" y="217" width="17.23" height="13" fill="url(#fade)"><title>Claude Opus 5.6, G: runs ranged 40–42 exact (×10 = 400–420)</title></rect>
+<rect x="471.09" y="215" width="2" height="17" fill="#0b0b0b"><title>Claude Opus 5.6, G: 411 exact over 10 runs (mean 41.1 per run)</title></rect>
+<text x="686" y="227.5" font-size="9.5" fill="#52514e">411 / 650</text>
+<text x="0" y="246.5" font-size="10.5" fill="#0b0b0b">Claude Fable 5.2</text>
+<rect x="118" y="236" width="560" height="13" fill="#f0efec"><title>Claude Fable 5.2, G: 16 of 650 not matched</title></rect>
+<rect x="118" y="236" width="546.22" height="13" fill="#c9c8c2"><title>Claude Fable 5.2, G: 634 of 650 matched</title></rect>
+<rect x="118" y="236" width="267.08" height="13" fill="#2a78d6"><title>Claude Fable 5.2, G: lowest run 31 exact (×10 = 310)</title></rect>
+<rect x="385.08" y="236" width="43.08" height="13" fill="url(#fade)"><title>Claude Fable 5.2, G: runs ranged 31–36 exact (×10 = 310–360)</title></rect>
+<rect x="409.06" y="234" width="2" height="17" fill="#0b0b0b"><title>Claude Fable 5.2, G: 339 exact over 10 runs (mean 33.9 per run)</title></rect>
+<text x="686" y="246.5" font-size="9.5" fill="#52514e">339 / 634</text>
+<text x="0" y="265.5" font-size="10.5" fill="#0b0b0b">Gemini 4 Carbon</text>
+<rect x="118" y="255" width="560" height="13" fill="#f0efec"><title>Gemini 4 Carbon, G: 35 of 650 not matched</title></rect>
+<rect x="118" y="255" width="529.85" height="13" fill="#c9c8c2"><title>Gemini 4 Carbon, G: 615 of 650 matched</title></rect>
+<rect x="118" y="255" width="224.00" height="13" fill="#2a78d6"><title>Gemini 4 Carbon, G: lowest run 26 exact (×10 = 260)</title></rect>
+<rect x="342.00" y="255" width="68.92" height="13" fill="url(#fade)"><title>Gemini 4 Carbon, G: runs ranged 26–34 exact (×10 = 260–340)</title></rect>
+<rect x="389.25" y="253" width="2" height="17" fill="#0b0b0b"><title>Gemini 4 Carbon, G: 316 exact over 10 runs (mean 31.6 per run)</title></rect>
+<text x="686" y="265.5" font-size="9.5" fill="#52514e">316 / 615</text>
+<text x="0" y="284.5" font-size="10.5" fill="#0b0b0b">Gemini Helium</text>
+<rect x="118" y="274" width="560" height="13" fill="#f0efec"><title>Gemini Helium, G: 39 of 650 not matched</title></rect>
+<rect x="118" y="274" width="526.40" height="13" fill="#c9c8c2"><title>Gemini Helium, G: 611 of 650 matched</title></rect>
+<rect x="118" y="274" width="189.54" height="13" fill="#2a78d6"><title>Gemini Helium, G: lowest run 22 exact (×10 = 220)</title></rect>
+<rect x="307.54" y="274" width="86.15" height="13" fill="url(#fade)"><title>Gemini Helium, G: runs ranged 22–32 exact (×10 = 220–320)</title></rect>
+<rect x="347.89" y="272" width="2" height="17" fill="#0b0b0b"><title>Gemini Helium, G: 268 exact over 10 runs (mean 26.8 per run)</title></rect>
+<text x="686" y="284.5" font-size="9.5" fill="#52514e">268 / 611</text>
+<text x="0" y="303.5" font-size="10.5" fill="#0b0b0b">GPT-6.3 Astra</text>
+<rect x="118" y="293" width="560" height="13" fill="#f0efec"><title>GPT-6.3 Astra, G: 25 of 650 not matched</title></rect>
+<rect x="118" y="293" width="538.46" height="13" fill="#c9c8c2"><title>GPT-6.3 Astra, G: 625 of 650 matched</title></rect>
+<rect x="118" y="293" width="180.92" height="13" fill="#2a78d6"><title>GPT-6.3 Astra, G: lowest run 21 exact (×10 = 210)</title></rect>
+<rect x="298.92" y="293" width="51.69" height="13" fill="url(#fade)"><title>GPT-6.3 Astra, G: runs ranged 21–27 exact (×10 = 210–270)</title></rect>
+<rect x="325.49" y="291" width="2" height="17" fill="#0b0b0b"><title>GPT-6.3 Astra, G: 242 exact over 10 runs (mean 24.2 per run)</title></rect>
+<text x="686" y="303.5" font-size="9.5" fill="#52514e">242 / 625</text>
+<line x1="0" x2="754" y1="313.0" y2="313.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="0" y="332" font-size="11.5" font-weight="600" fill="#0b0b0b">T: image + guidance + transcription</text>
+<text x="0" y="352.5" font-size="10.5" fill="#0b0b0b">Claude Opus 5.6</text>
+<rect x="118" y="342" width="560" height="13" fill="#f0efec"><title>Claude Opus 5.6, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="342" width="560.00" height="13" fill="#c9c8c2"><title>Claude Opus 5.6, T: 650 of 650 matched</title></rect>
+<rect x="118" y="342" width="516.92" height="13" fill="#2a78d6"><title>Claude Opus 5.6, T: lowest run 60 exact (×10 = 600)</title></rect>
+<rect x="634.92" y="342" width="17.23" height="13" fill="url(#fade)"><title>Claude Opus 5.6, T: runs ranged 60–62 exact (×10 = 600–620)</title></rect>
+<rect x="641.68" y="340" width="2" height="17" fill="#0b0b0b"><title>Claude Opus 5.6, T: 609 exact over 10 runs (mean 60.9 per run)</title></rect>
+<text x="686" y="352.5" font-size="9.5" fill="#52514e">609 / 650</text>
+<text x="0" y="371.5" font-size="10.5" fill="#0b0b0b">Claude Fable 5.2</text>
+<rect x="118" y="361" width="560" height="13" fill="#f0efec"><title>Claude Fable 5.2, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="361" width="560.00" height="13" fill="#c9c8c2"><title>Claude Fable 5.2, T: 650 of 650 matched</title></rect>
+<rect x="118" y="361" width="516.92" height="13" fill="#2a78d6"><title>Claude Fable 5.2, T: lowest run 60 exact (×10 = 600)</title></rect>
+<rect x="634.92" y="361" width="25.85" height="13" fill="url(#fade)"><title>Claude Fable 5.2, T: runs ranged 60–63 exact (×10 = 600–630)</title></rect>
+<rect x="649.43" y="359" width="2" height="17" fill="#0b0b0b"><title>Claude Fable 5.2, T: 618 exact over 10 runs (mean 61.8 per run)</title></rect>
+<text x="686" y="371.5" font-size="9.5" fill="#52514e">618 / 650</text>
+<text x="0" y="390.5" font-size="10.5" fill="#0b0b0b">Gemini 4 Carbon</text>
+<rect x="118" y="380" width="560" height="13" fill="#f0efec"><title>Gemini 4 Carbon, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="380" width="560.00" height="13" fill="#c9c8c2"><title>Gemini 4 Carbon, T: 650 of 650 matched</title></rect>
+<rect x="118" y="380" width="516.92" height="13" fill="#2a78d6"><title>Gemini 4 Carbon, T: lowest run 60 exact (×10 = 600)</title></rect>
+<rect x="634.92" y="380" width="17.23" height="13" fill="url(#fade)"><title>Gemini 4 Carbon, T: runs ranged 60–62 exact (×10 = 600–620)</title></rect>
+<rect x="639.95" y="378" width="2" height="17" fill="#0b0b0b"><title>Gemini 4 Carbon, T: 607 exact over 10 runs (mean 60.7 per run)</title></rect>
+<text x="686" y="390.5" font-size="9.5" fill="#52514e">607 / 650</text>
+<text x="0" y="409.5" font-size="10.5" fill="#0b0b0b">Gemini Helium</text>
+<rect x="118" y="399" width="560" height="13" fill="#f0efec"><title>Gemini Helium, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="399" width="560.00" height="13" fill="#c9c8c2"><title>Gemini Helium, T: 650 of 650 matched</title></rect>
+<rect x="118" y="399" width="516.92" height="13" fill="#2a78d6"><title>Gemini Helium, T: lowest run 60 exact (×10 = 600)</title></rect>
+<rect x="634.92" y="399" width="8.62" height="13" fill="url(#fade)"><title>Gemini Helium, T: runs ranged 60–61 exact (×10 = 600–610)</title></rect>
+<rect x="636.51" y="397" width="2" height="17" fill="#0b0b0b"><title>Gemini Helium, T: 603 exact over 10 runs (mean 60.3 per run)</title></rect>
+<text x="686" y="409.5" font-size="9.5" fill="#52514e">603 / 650</text>
+<text x="0" y="428.5" font-size="10.5" fill="#0b0b0b">GPT-6.3 Astra</text>
+<rect x="118" y="418" width="560" height="13" fill="#f0efec"><title>GPT-6.3 Astra, T: 0 of 650 not matched</title></rect>
+<rect x="118" y="418" width="560.00" height="13" fill="#c9c8c2"><title>GPT-6.3 Astra, T: 650 of 650 matched</title></rect>
+<rect x="118" y="418" width="542.77" height="13" fill="#2a78d6"><title>GPT-6.3 Astra, T: lowest run 63 exact (×10 = 630)</title></rect>
+<rect x="659.77" y="416" width="2" height="17" fill="#0b0b0b"><title>GPT-6.3 Astra, T: 630 exact over 10 runs (mean 63.0 per run)</title></rect>
+<text x="686" y="428.5" font-size="9.5" fill="#52514e">630 / 650</text>
+<line x1="118" x2="678" y1="447" y2="447" stroke="#8a8984" stroke-width="0.8"/>
+<line x1="118.00" x2="118.00" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="118.00" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">0</text>
+<line x1="204.15" x2="204.15" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="204.15" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">100</text>
+<line x1="290.31" x2="290.31" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="290.31" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">200</text>
+<line x1="376.46" x2="376.46" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="376.46" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">300</text>
+<line x1="462.62" x2="462.62" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="462.62" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">400</text>
+<line x1="548.77" x2="548.77" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="548.77" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">500</text>
+<line x1="634.92" x2="634.92" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="634.92" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">600</text>
+<line x1="678.00" x2="678.00" y1="447" y2="451" stroke="#8a8984" stroke-width="0.8"/>
+<text x="678.00" y="463" font-size="9.5" text-anchor="middle" fill="#52514e">650</text>
+<text x="0" y="483" font-size="10" fill="#52514e">Gemini models at a lower thinking level than their default: Gemini 4 Carbon low, Gemini Helium medium</text>
+</svg>

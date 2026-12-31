@@ -14,28 +14,20 @@ description: SETS project page.
 
 </section>
 <section id="analyses">
-  <h3 style="margin-top:0;">Phase II: Completed June 2026</h3>
-  <p>The Propel funded work launched us into a more refined set of experiments. The following pages link to sets of analysis reports:</p>
+  <h3 style="margin-top:0;">Experiments Completed December 2026</h3>
+  <p>The Propel funded work launched us into a more refined set of experiments. The following page links to the details and analyses:</p>
   <ul>
-    <li><a href="{{ '/preliminary-work/question-answering/' | relative_url }}"><b>Naive vs Guided Question Answering</b></a> — 22 questions across 39 archival page images, with and without expert guidance.</li>
-    <li><a href="{{ '/preliminary-work/data-extraction/' | relative_url }}"><b>Data Extraction</b></a> — 9-field structured extraction across 3 representative pages and 3 prompt phases.</li>
+    <li><a href="{{ '/preliminary-experiments/' | relative_url }}"><b>Preliminary Experiments Part I and Part II</b></a> — Part I is a question-answering exercise across 39 archival page images under two conditions: with and without expert guidance. Part II is a data-extraction exercise across 3 archival page images which includes three conditions: without guidance, with guidance, and with both guidance and a transcription</li>
   </ul>
 </section>
 <section id="phase-1">
-      <h3 style="margin-top:0;">Phase I, Completed November 2025</h3>
+      <h3 style="margin-top:0;">Foundational work, completed November 2025</h3>
 
    <p>We examined approaches to scaling the analysis of several archival images. This operationrequired defining: 1. the components of scholarly analysis;  and 2. the dimensions to be considered when designing evaluation metrics.</p>
-      <p>Our first step was creating a benchmark for human-model interaction in the analysis of handwritten archival sources (Lee et al, 2024). This evaluation framework aims to improve upon existing benchmarks for multi-modal models by taking a handwritten archival and focused approach rather than a broader but flatter approach (Yue et al, 2024). Our framework attends to the complexity of handwritten archival sources as textual, visual, and physical objects, while also taking into account the theoretical and methodological approaches of the scholar.</p>
-      <p>Whereas existing benchmarks address general reasoning capabilities, we offer a benchmark for handwritten archival sources that evaluates models on an actual workflow, measuring real task completion rather than using proxy metrics. Our benchmark design is grounded in the following assumptions:</p>
-      <ul>
-      <li>A world model in the humanities is not singular and general, but discipline-specific, informed by previous research,  evolving as research insights emerge and as interpretive paradigms change.</li>
-      <li>Handwritten archival sources hold information in their physical qualities that cannot be accessed in current digital surrogates.</li>
-      <li>While the potential to scale-up research in the humanities motivates our interest in AI, handwritten archival sources will always be a minority data domain because their unique qualities are intertwined with historical moments, geographical setting, political circumstances, etc.</li>
-    </ul>
 </section>
 
 <section id="outcomes">
-  <h3 id="outcomes-title" style="margin-top:0;">Experiments and Outcomes</h3>
+  <h3 id="outcomes-title" style="margin-top:0;">Early Experiments</h3>
 
   <div class="card" aria-labelledby="outcomes-title">
     <!-- Mermaid diagram -->
@@ -75,10 +67,10 @@ description: SETS project page.
 <h4 id="outcomes-title" style="margin-top:0;">Propel Experiment 1.2: Image pre-processing</h4>
 <p>For many archives professionally produced digital images do not exist. Rather, scholars often enter archives with their own digital camera and are permitted to photograph documents themselves under sufficient but not ideal lighting conditions. The images for this case study were acquired this way. We experiment with existing methods to improve machine-readability of photographed archival manuscripts. We arrive at: 1. a merely adequate expedient method and 2. a preferred method that is computationally costly. Further work will need to be done to improve upon this preferred method. <a href="{{ '/preliminary-work/propel-1.2/' | relative_url }}">Read the report.</a></p>
 <h4 id="outcomes-title" style="margin-top:0;">Propel Experiment 1.3: Naive Handwritten archival Source Analysis</h4>
-<p>This experiment measures how the models’ answers to a set of questions posed about 39 document images compare to the ground truth. For each image there were three runs across the frontier models: Claude Opus, GPT 5.2, Gemini 2.5 Pro, Gemini 3.1 Pro, and Claude Opus with thinking. <a href="{{ '/preliminary-work/propel-1.3/' | relative_url }}">Read the report.</a> &middot; <a href="{{ '/preliminary-work/question-answering/' | relative_url }}">View analyses</a></p>
+<p>This experiment measures how the models’ answers to a set of questions posed about 39 document images compare to the ground truth. For each image there were three runs across the frontier models: Claude Opus, GPT 5.2, Gemini 2.5 Pro, Gemini 3.1 Pro Preview, and Claude Opus with thinking. <a href="{{ '/preliminary-work/propel-1.3/' | relative_url }}">Read the report.</a> &middot; <a href="{{ '/preliminary-work/question-answering/' | relative_url }}">View analyses</a></p>
 <h4 id="outcomes-title" style="margin-top:0;">Propel Experiment 1.4: Expert-directed Handwritten archival Source Analysis</h4>
 <p>This experiment builds on 1.1 and 1.3 to complete a manual, close evaluation of how LLMs fare when provided with expert scholarly guidance. We ran this experiment over the same 39 handwritten archival source documents used in 1.3 and we evaluate the same range of LLMs’ responses to the 22 questions. The difference is that we provide the LLMs with guidance established in 1.1. <a href="{{ '/preliminary-work/propel-1.4/' | relative_url }}">Read the report.</a> &middot; <a href="{{ '/preliminary-work/question-answering/' | relative_url }}">View analyses</a></p>
-<h4 id="outcomes-title" style="margin-top:0;">Propel Experiment 1.5: LLM Data Extraction</h4>
+
 <p>This experiment extends 1.3 and 1.4 from question answering to structured data extraction, asking models to populate a 9-field per-traveler schema (name, titles, dates, place of stay, family, origin, etc.) for three representative pages spanning page density (10, 18, and 37 travelers). Each (model, page) is run under three phases — naive, guided, and guided + transcription — for 10 runs each. <a href="{{ '/preliminary-work/data-extraction/' | relative_url }}">View analyses</a></p>
 </section>
 

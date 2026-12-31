@@ -20,7 +20,7 @@ td .var { display: block; color: #888; font-size: 0.75rem; margin-top: 1px; }
 </head>
 <body>
 <p class="back"><a href="index.html">&larr; Analysis Reports</a></p>
-<p class="dates">Page generated: 2026-11-12<br>Data (model runs) generated: 2026-07-23<br>Scoring inputs: ground truth <code>40981d1f</code>, evaluate.py <code>5c52b890</code>, rules <code>f073df0f</code></p>
+<p class="dates">Page generated: 2026-12-31<br>Data (model runs) generated: 2026-07-23<br>Ground truth version: 2026-12-31<br>Scoring inputs: ground truth <code>2f8c42d3</code>, evaluate.py <code>5c52b890</code>, rules <code>1e44de6c</code></p>
 <h1>The evaluation method — named travelers</h1>
 <p>
 Part II asks for one record per named traveler. This page covers the first field only, the name: how model rows are paired with ground-truth travelers, and how well the names were read. The other eight fields are scored right or wrong (<a href="eval_guidelines.html">eval_guidelines.html</a>, <a href="equivalences.html">equivalences.html</a>). The method comes first (§1–6), then the evidence behind it (§7–10). Every figure is computed by <code>build_eval_method.py</code>.
@@ -39,7 +39,7 @@ A model can answer one well and the other badly, so each gets its own measure: t
 <ul>
 <li><strong>Count.</strong> Distinct names a model reports per page, shown as the range over 10 runs, against the ground-truth count.</li>
 <li><strong>Match.</strong> Each model row is paired with at most one ground-truth traveler, if their similarity is at least 0.70: the larger of the Ratcliff-Obershelp ratio and token overlap (§7). Titles, articles and places of origin are removed from the model&#x27;s name first, and the best reading wins. Precision, recall and F1 count these pairs. A traveler listed twice matches once; the second row counts against precision.</li>
-<li><strong>Transcription.</strong> Character error rate on the name (<code>edits / ground-truth length</code>, micro-averaged), plus the share of names read exactly. Here it is computed over a one-to-one assignment with no similarity floor, so badly read names stay in. The name CER on <a href="summary.html">summary.html</a> covers matched pairs only — for GPT in the naive condition, 0.23 there against 0.44 here.</li>
+<li><strong>Transcription.</strong> Character error rate on the name (<code>edits / ground-truth length</code>, micro-averaged), plus the share of names read exactly. Here it is computed over a one-to-one assignment with no similarity floor, so badly read names stay in. The name CER on <a href="summary.html">summary.html</a> covers matched pairs only — for GPT in the naive condition, 0.23 there against 0.43 here.</li>
 <li><strong>Leftover rows.</strong> Rows beyond that assignment are classified: double-listed, two travelers in one row, fragment, bad read, or fabricated. (<a href="summary.html">summary.html</a> §1.2 classifies every row that failed the match, so its counts are larger.)</li>
 </ul>
 <h2>3. The same runs, scored four ways</h2>
@@ -57,11 +57,11 @@ F1 under each, pooled across the three pages and 10 runs. The adopted method is 
 <table>
 <thead><tr><th>Model</th><th>Cond</th><th><strong>adopted</strong></th><th>original</th><th>cer gate</th><th>order-preserving</th></tr></thead>
 <tbody>
-<tr><td>Claude</td><td>N</td><td>0.793</td><td>0.718</td><td>0.647</td><td>0.585</td></tr>
-<tr><td>Claude</td><td>A</td><td>0.789</td><td>0.741</td><td>0.635</td><td>0.596</td></tr>
+<tr><td>Claude</td><td>N</td><td>0.796</td><td>0.718</td><td>0.651</td><td>0.597</td></tr>
+<tr><td>Claude</td><td>A</td><td>0.789</td><td>0.741</td><td>0.635</td><td>0.598</td></tr>
 <tr><td>Claude</td><td>B</td><td>0.985</td><td>0.985</td><td>0.969</td><td>0.969</td></tr>
-<tr><td>GPT</td><td>N</td><td>0.471</td><td>0.304</td><td>0.342</td><td>0.154</td></tr>
-<tr><td>GPT</td><td>A</td><td>0.409</td><td>0.373</td><td>0.297</td><td>0.231</td></tr>
+<tr><td>GPT</td><td>N</td><td>0.471</td><td>0.304</td><td>0.342</td><td>0.170</td></tr>
+<tr><td>GPT</td><td>A</td><td>0.409</td><td>0.373</td><td>0.297</td><td>0.246</td></tr>
 <tr><td>GPT</td><td>B</td><td>1.000</td><td>0.985</td><td>1.000</td><td>0.985</td></tr>
 <tr><td>Gemini 2.5</td><td>N</td><td>0.632</td><td>0.615</td><td>0.536</td><td>0.453</td></tr>
 <tr><td>Gemini 2.5</td><td>A</td><td>0.706</td><td>0.694</td><td>0.607</td><td>0.595</td></tr>
@@ -69,31 +69,31 @@ F1 under each, pooled across the three pages and 10 runs. The adopted method is 
 <tr><td>Gemini 3.1</td><td>N</td><td>0.891</td><td>0.884</td><td>0.834</td><td>0.828</td></tr>
 <tr><td>Gemini 3.1</td><td>A</td><td>0.917</td><td>0.911</td><td>0.840</td><td>0.823</td></tr>
 <tr><td>Gemini 3.1</td><td>B</td><td>0.998</td><td>0.985</td><td>0.998</td><td>0.985</td></tr>
-<tr><td>Claude Thinking</td><td>N</td><td>0.731</td><td>0.688</td><td>0.597</td><td>0.555</td></tr>
+<tr><td>Claude Thinking</td><td>N</td><td>0.734</td><td>0.688</td><td>0.598</td><td>0.560</td></tr>
 <tr><td>Claude Thinking</td><td>A</td><td>0.772</td><td>0.754</td><td>0.632</td><td>0.606</td></tr>
 <tr><td>Claude Thinking</td><td>B</td><td>0.997</td><td>0.995</td><td>0.991</td><td>0.989</td></tr>
-<tr><td><strong>All</strong></td><td></td><td><strong>0.807</strong></td><td>0.776</td><td>0.730</td><td>0.692</td></tr>
+<tr><td><strong>All</strong></td><td></td><td><strong>0.807</strong></td><td>0.776</td><td>0.730</td><td>0.695</td></tr>
 </tbody></table>
 <h2>4. Results by page</h2>
 <h3>Page 28 — 18 unique named travelers</h3>
 <table>
 <thead><tr><th>Model</th><th>naive: found</th><th>CER</th><th>exact</th><th>guided: found</th><th>CER</th><th>exact</th><th>+transcription: found</th><th>CER</th><th>exact</th></tr></thead>
 <tbody>
-<tr><td>Claude</td><td>17</td><td>0.23</td><td>28%</td><td>18</td><td>0.15</td><td>33%</td><td>18</td><td>0.07</td><td>88%</td></tr>
-<tr><td>GPT</td><td>16–23</td><td>0.39</td><td>2%</td><td>22–26</td><td>0.42</td><td>1%</td><td>18</td><td>0.04</td><td>89%</td></tr>
+<tr><td>Claude</td><td>17</td><td>0.23</td><td>28%</td><td>18</td><td>0.14</td><td>33%</td><td>18</td><td>0.07</td><td>88%</td></tr>
+<tr><td>GPT</td><td>16–23</td><td>0.39</td><td>2%</td><td>22–26</td><td>0.41</td><td>1%</td><td>18</td><td>0.04</td><td>89%</td></tr>
 <tr><td>Gemini 2.5</td><td>19</td><td>0.15</td><td>34%</td><td>20</td><td>0.15</td><td>39%</td><td>18</td><td>0.01</td><td>89%</td></tr>
-<tr><td>Gemini 3.1</td><td>18</td><td>0.10</td><td>44%</td><td>18</td><td>0.07</td><td>56%</td><td>18</td><td>0.01</td><td>89%</td></tr>
-<tr><td>Claude Thinking</td><td>17–19</td><td>0.22</td><td>15%</td><td>18</td><td>0.21</td><td>21%</td><td>18</td><td>0.03</td><td>86%</td></tr>
+<tr><td>Gemini 3.1</td><td>18</td><td>0.09</td><td>44%</td><td>18</td><td>0.07</td><td>56%</td><td>18</td><td>0.01</td><td>89%</td></tr>
+<tr><td>Claude Thinking</td><td>17–19</td><td>0.21</td><td>16%</td><td>18</td><td>0.20</td><td>21%</td><td>18</td><td>0.03</td><td>86%</td></tr>
 </tbody></table>
 <h3>Page 36 — 37 unique named travelers</h3>
 <table>
 <thead><tr><th>Model</th><th>naive: found</th><th>CER</th><th>exact</th><th>guided: found</th><th>CER</th><th>exact</th><th>+transcription: found</th><th>CER</th><th>exact</th></tr></thead>
 <tbody>
-<tr><td>Claude</td><td>34–35</td><td>0.30</td><td>11%</td><td>34–35</td><td>0.37</td><td>12%</td><td>37</td><td>0.00</td><td>97%</td></tr>
-<tr><td>GPT</td><td>26–34</td><td>0.42</td><td>3%</td><td>30–34</td><td>0.42</td><td>5%</td><td>37</td><td>0.00</td><td>97%</td></tr>
-<tr><td>Gemini 2.5</td><td>24–36</td><td>0.55</td><td>6%</td><td>35–37</td><td>0.34</td><td>5%</td><td>37</td><td>0.00</td><td>97%</td></tr>
-<tr><td>Gemini 3.1</td><td>34</td><td>0.26</td><td>26%</td><td>36</td><td>0.20</td><td>22%</td><td>37</td><td>0.00</td><td>97%</td></tr>
-<tr><td>Claude Thinking</td><td>30–35</td><td>0.32</td><td>11%</td><td>34–36</td><td>0.29</td><td>10%</td><td>37</td><td>0.00</td><td>97%</td></tr>
+<tr><td>Claude</td><td>34–35</td><td>0.29</td><td>14%</td><td>34–35</td><td>0.37</td><td>15%</td><td>37</td><td>0.00</td><td>97%</td></tr>
+<tr><td>GPT</td><td>26–34</td><td>0.41</td><td>7%</td><td>30–34</td><td>0.42</td><td>8%</td><td>37</td><td>0.00</td><td>100%</td></tr>
+<tr><td>Gemini 2.5</td><td>24–36</td><td>0.55</td><td>6%</td><td>35–37</td><td>0.34</td><td>5%</td><td>37</td><td>0.00</td><td>100%</td></tr>
+<tr><td>Gemini 3.1</td><td>34</td><td>0.26</td><td>29%</td><td>36</td><td>0.20</td><td>25%</td><td>37</td><td>0.00</td><td>100%</td></tr>
+<tr><td>Claude Thinking</td><td>30–35</td><td>0.32</td><td>13%</td><td>34–36</td><td>0.28</td><td>11%</td><td>37</td><td>0.00</td><td>97%</td></tr>
 </tbody></table>
 <h3>Page 39 — 10 unique named travelers</h3>
 <table>

@@ -1,0 +1,417 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 808 628" width="808" height="628" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs><pattern id="p-different" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(45)"><rect width="4" height="4" fill="#e34948"/><line x1="0" y1="0" x2="0" y2="4" stroke="#a32a2a" stroke-width="1.3"/></pattern><pattern id="p-missed" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)"><rect width="5" height="5" fill="#eda100"/><line x1="0" y1="0" x2="0" y2="5" stroke="#8f6200" stroke-width="1"/><line x1="0" y1="0" x2="5" y2="0" stroke="#8f6200" stroke-width="1"/></pattern><pattern id="p-invented" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(135)"><rect width="4" height="4" fill="#e87ba4"/><line x1="0" y1="0" x2="0" y2="4" stroke="#a8436a" stroke-width="1.3"/></pattern></defs>
+<rect width="808" height="628" fill="#ffffff"/>
+<rect x="0" y="575" width="12" height="10" fill="#2a78d6"/>
+<text x="17" y="584" font-size="11" fill="#0b0b0b">Correct value</text>
+<rect x="116" y="575" width="12" height="10" fill="#86b6ef"/>
+<text x="133" y="584" font-size="11" fill="#0b0b0b">Correct (blank)</text>
+<rect x="245" y="575" width="12" height="10" fill="url(#p-different)"/>
+<text x="262" y="584" font-size="11" fill="#0b0b0b">Incorrect value</text>
+<rect x="374" y="575" width="12" height="10" fill="url(#p-missed)"/>
+<text x="391" y="584" font-size="11" fill="#0b0b0b">Missed value</text>
+<rect x="484" y="575" width="12" height="10" fill="url(#p-invented)"/>
+<text x="501" y="584" font-size="11" fill="#0b0b0b">Invented value</text>
+<rect x="607" y="575" width="12" height="10" fill="#f0efec"/>
+<text x="624" y="584" font-size="11" fill="#0b0b0b">Not matched</text>
+<text x="0" y="604" font-size="10" fill="#52514e">Full bar: all 650 answers possible (every ground-truth traveler on the three pages × 10 runs) · number at right: travelers matched</text>
+<text x="0" y="620" font-size="10" fill="#52514e">N: image only · G: image + guidance · T: image + guidance + transcription</text>
+<text x="0" y="17" font-size="12" font-weight="600" fill="#0b0b0b">Arrival date</text>
+<text x="0" y="37" font-size="10" font-weight="600" fill="#0b0b0b">Claude</text>
+<text x="98" y="37" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="28" width="250" height="11" fill="#f0efec"><title>Arrival date, Claude, N: 141 of 650 not matched</title></rect>
+<rect x="104.00" y="28" width="49.23" height="11" fill="#86b6ef"><title>Arrival date, Claude, N: 128 of 650 correct (blank) (20%)</title></rect>
+<rect x="153.23" y="28" width="44.62" height="11" fill="url(#p-different)"><title>Arrival date, Claude, N: 116 of 650 incorrect value (18%)</title></rect>
+<rect x="197.85" y="28" width="83.85" height="11" fill="url(#p-missed)"><title>Arrival date, Claude, N: 218 of 650 missed value (34%)</title></rect>
+<rect x="281.69" y="28" width="18.08" height="11" fill="url(#p-invented)"><title>Arrival date, Claude, N: 47 of 650 invented value (7%)</title></rect>
+<text x="359" y="37" font-size="8.5" fill="#8a8984">509</text>
+<text x="98" y="51" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="42" width="250" height="11" fill="#f0efec"><title>Arrival date, Claude, G: 144 of 650 not matched</title></rect>
+<rect x="104.00" y="42" width="3.85" height="11" fill="#2a78d6"><title>Arrival date, Claude, G: 10 of 650 correct value (2%)</title></rect>
+<rect x="107.85" y="42" width="71.15" height="11" fill="#86b6ef"><title>Arrival date, Claude, G: 185 of 650 correct (blank) (28%)</title></rect>
+<rect x="179.00" y="42" width="48.85" height="11" fill="url(#p-different)"><title>Arrival date, Claude, G: 127 of 650 incorrect value (20%)</title></rect>
+<rect x="227.85" y="42" width="68.85" height="11" fill="url(#p-missed)"><title>Arrival date, Claude, G: 179 of 650 missed value (28%)</title></rect>
+<rect x="296.69" y="42" width="1.92" height="11" fill="url(#p-invented)"><title>Arrival date, Claude, G: 5 of 650 invented value (1%)</title></rect>
+<text x="359" y="51" font-size="8.5" fill="#8a8984">506</text>
+<text x="98" y="65" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="56" width="250" height="11" fill="#f0efec"><title>Arrival date, Claude, T: 10 of 650 not matched</title></rect>
+<rect x="104.00" y="56" width="157.69" height="11" fill="#2a78d6"><title>Arrival date, Claude, T: 410 of 650 correct value (63%)</title></rect>
+<rect x="261.69" y="56" width="76.92" height="11" fill="#86b6ef"><title>Arrival date, Claude, T: 200 of 650 correct (blank) (31%)</title></rect>
+<rect x="338.62" y="56" width="11.54" height="11" fill="url(#p-different)"><title>Arrival date, Claude, T: 30 of 650 incorrect value (5%)</title></rect>
+<text x="359" y="65" font-size="8.5" fill="#8a8984">640</text>
+<text x="0" y="85" font-size="10" font-weight="600" fill="#0b0b0b">GPT</text>
+<text x="98" y="85" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="76" width="250" height="11" fill="#f0efec"><title>Arrival date, GPT, N: 354 of 650 not matched</title></rect>
+<rect x="104.00" y="76" width="21.92" height="11" fill="#86b6ef"><title>Arrival date, GPT, N: 57 of 650 correct (blank) (9%)</title></rect>
+<rect x="125.92" y="76" width="42.69" height="11" fill="url(#p-different)"><title>Arrival date, GPT, N: 111 of 650 incorrect value (17%)</title></rect>
+<rect x="168.62" y="76" width="28.85" height="11" fill="url(#p-missed)"><title>Arrival date, GPT, N: 75 of 650 missed value (12%)</title></rect>
+<rect x="197.46" y="76" width="20.38" height="11" fill="url(#p-invented)"><title>Arrival date, GPT, N: 53 of 650 invented value (8%)</title></rect>
+<text x="359" y="85" font-size="8.5" fill="#8a8984">296</text>
+<text x="98" y="99" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="90" width="250" height="11" fill="#f0efec"><title>Arrival date, GPT, G: 379 of 650 not matched</title></rect>
+<rect x="104.00" y="90" width="2.31" height="11" fill="#2a78d6"><title>Arrival date, GPT, G: 6 of 650 correct value (1%)</title></rect>
+<rect x="106.31" y="90" width="33.46" height="11" fill="#86b6ef"><title>Arrival date, GPT, G: 87 of 650 correct (blank) (13%)</title></rect>
+<rect x="139.77" y="90" width="58.08" height="11" fill="url(#p-different)"><title>Arrival date, GPT, G: 151 of 650 incorrect value (23%)</title></rect>
+<rect x="197.85" y="90" width="7.69" height="11" fill="url(#p-missed)"><title>Arrival date, GPT, G: 20 of 650 missed value (3%)</title></rect>
+<rect x="205.54" y="90" width="2.69" height="11" fill="url(#p-invented)"><title>Arrival date, GPT, G: 7 of 650 invented value (1%)</title></rect>
+<text x="359" y="99" font-size="8.5" fill="#8a8984">271</text>
+<text x="98" y="113" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="104" width="250" height="11" fill="#f0efec"><title>Arrival date, GPT, T: 0 of 650 not matched</title></rect>
+<rect x="104.00" y="104" width="161.54" height="11" fill="#2a78d6"><title>Arrival date, GPT, T: 420 of 650 correct value (65%)</title></rect>
+<rect x="265.54" y="104" width="76.92" height="11" fill="#86b6ef"><title>Arrival date, GPT, T: 200 of 650 correct (blank) (31%)</title></rect>
+<rect x="342.46" y="104" width="11.54" height="11" fill="url(#p-different)"><title>Arrival date, GPT, T: 30 of 650 incorrect value (5%)</title></rect>
+<text x="359" y="113" font-size="8.5" fill="#8a8984">650</text>
+<text x="0" y="133" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 2.5</text>
+<text x="98" y="133" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="124" width="250" height="11" fill="#f0efec"><title>Arrival date, Gemini 2.5, N: 254 of 650 not matched</title></rect>
+<rect x="104.00" y="124" width="18.08" height="11" fill="#86b6ef"><title>Arrival date, Gemini 2.5, N: 47 of 650 correct (blank) (7%)</title></rect>
+<rect x="122.08" y="124" width="105.00" height="11" fill="url(#p-different)"><title>Arrival date, Gemini 2.5, N: 273 of 650 incorrect value (42%)</title></rect>
+<rect x="227.08" y="124" width="29.23" height="11" fill="url(#p-invented)"><title>Arrival date, Gemini 2.5, N: 76 of 650 invented value (12%)</title></rect>
+<text x="359" y="133" font-size="8.5" fill="#8a8984">396</text>
+<text x="98" y="147" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="138" width="250" height="11" fill="#f0efec"><title>Arrival date, Gemini 2.5, G: 186 of 650 not matched</title></rect>
+<rect x="104.00" y="138" width="75.00" height="11" fill="#2a78d6"><title>Arrival date, Gemini 2.5, G: 195 of 650 correct value (30%)</title></rect>
+<rect x="179.00" y="138" width="54.23" height="11" fill="#86b6ef"><title>Arrival date, Gemini 2.5, G: 141 of 650 correct (blank) (22%)</title></rect>
+<rect x="233.23" y="138" width="48.08" height="11" fill="url(#p-different)"><title>Arrival date, Gemini 2.5, G: 125 of 650 incorrect value (19%)</title></rect>
+<rect x="281.31" y="138" width="1.15" height="11" fill="url(#p-invented)"><title>Arrival date, Gemini 2.5, G: 3 of 650 invented value (0%)</title></rect>
+<text x="359" y="147" font-size="8.5" fill="#8a8984">464</text>
+<text x="98" y="161" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="152" width="250" height="11" fill="#f0efec"><title>Arrival date, Gemini 2.5, T: 0 of 650 not matched</title></rect>
+<rect x="104.00" y="152" width="151.92" height="11" fill="#2a78d6"><title>Arrival date, Gemini 2.5, T: 395 of 650 correct value (61%)</title></rect>
+<rect x="255.92" y="152" width="76.92" height="11" fill="#86b6ef"><title>Arrival date, Gemini 2.5, T: 200 of 650 correct (blank) (31%)</title></rect>
+<rect x="332.85" y="152" width="21.15" height="11" fill="url(#p-different)"><title>Arrival date, Gemini 2.5, T: 55 of 650 incorrect value (8%)</title></rect>
+<text x="359" y="161" font-size="8.5" fill="#8a8984">650</text>
+<text x="0" y="181" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 3.1</text>
+<text x="98" y="181" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="172" width="250" height="11" fill="#f0efec"><title>Arrival date, Gemini 3.1, N: 80 of 650 not matched</title></rect>
+<rect x="104.00" y="172" width="73.08" height="11" fill="#86b6ef"><title>Arrival date, Gemini 3.1, N: 190 of 650 correct (blank) (29%)</title></rect>
+<rect x="177.08" y="172" width="146.15" height="11" fill="url(#p-different)"><title>Arrival date, Gemini 3.1, N: 380 of 650 incorrect value (58%)</title></rect>
+<text x="359" y="181" font-size="8.5" fill="#8a8984">570</text>
+<text x="98" y="195" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="186" width="250" height="11" fill="#f0efec"><title>Arrival date, Gemini 3.1, G: 54 of 650 not matched</title></rect>
+<rect x="104.00" y="186" width="95.77" height="11" fill="#2a78d6"><title>Arrival date, Gemini 3.1, G: 249 of 650 correct value (38%)</title></rect>
+<rect x="199.77" y="186" width="66.92" height="11" fill="#86b6ef"><title>Arrival date, Gemini 3.1, G: 174 of 650 correct (blank) (27%)</title></rect>
+<rect x="266.69" y="186" width="58.85" height="11" fill="url(#p-different)"><title>Arrival date, Gemini 3.1, G: 153 of 650 incorrect value (24%)</title></rect>
+<rect x="325.54" y="186" width="3.85" height="11" fill="url(#p-missed)"><title>Arrival date, Gemini 3.1, G: 10 of 650 missed value (2%)</title></rect>
+<rect x="329.38" y="186" width="3.85" height="11" fill="url(#p-invented)"><title>Arrival date, Gemini 3.1, G: 10 of 650 invented value (2%)</title></rect>
+<text x="359" y="195" font-size="8.5" fill="#8a8984">596</text>
+<text x="98" y="209" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="200" width="250" height="11" fill="#f0efec"><title>Arrival date, Gemini 3.1, T: 0 of 650 not matched</title></rect>
+<rect x="104.00" y="200" width="161.54" height="11" fill="#2a78d6"><title>Arrival date, Gemini 3.1, T: 420 of 650 correct value (65%)</title></rect>
+<rect x="265.54" y="200" width="76.92" height="11" fill="#86b6ef"><title>Arrival date, Gemini 3.1, T: 200 of 650 correct (blank) (31%)</title></rect>
+<rect x="342.46" y="200" width="11.54" height="11" fill="url(#p-different)"><title>Arrival date, Gemini 3.1, T: 30 of 650 incorrect value (5%)</title></rect>
+<text x="359" y="209" font-size="8.5" fill="#8a8984">650</text>
+<text x="0" y="229" font-size="10" font-weight="600" fill="#0b0b0b">Claude Thinking</text>
+<text x="98" y="229" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="220" width="250" height="11" fill="#f0efec"><title>Arrival date, Claude Thinking, N: 186 of 650 not matched</title></rect>
+<rect x="104.00" y="220" width="53.08" height="11" fill="#86b6ef"><title>Arrival date, Claude Thinking, N: 138 of 650 correct (blank) (21%)</title></rect>
+<rect x="157.08" y="220" width="110.77" height="11" fill="url(#p-different)"><title>Arrival date, Claude Thinking, N: 288 of 650 incorrect value (44%)</title></rect>
+<rect x="267.85" y="220" width="8.85" height="11" fill="url(#p-missed)"><title>Arrival date, Claude Thinking, N: 23 of 650 missed value (4%)</title></rect>
+<rect x="276.69" y="220" width="5.77" height="11" fill="url(#p-invented)"><title>Arrival date, Claude Thinking, N: 15 of 650 invented value (2%)</title></rect>
+<text x="359" y="229" font-size="8.5" fill="#8a8984">464</text>
+<text x="98" y="243" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="234" width="250" height="11" fill="#f0efec"><title>Arrival date, Claude Thinking, G: 157 of 650 not matched</title></rect>
+<rect x="104.00" y="234" width="35.38" height="11" fill="#2a78d6"><title>Arrival date, Claude Thinking, G: 92 of 650 correct value (14%)</title></rect>
+<rect x="139.38" y="234" width="61.15" height="11" fill="#86b6ef"><title>Arrival date, Claude Thinking, G: 159 of 650 correct (blank) (24%)</title></rect>
+<rect x="200.54" y="234" width="88.08" height="11" fill="url(#p-different)"><title>Arrival date, Claude Thinking, G: 229 of 650 incorrect value (35%)</title></rect>
+<rect x="288.62" y="234" width="3.46" height="11" fill="url(#p-missed)"><title>Arrival date, Claude Thinking, G: 9 of 650 missed value (1%)</title></rect>
+<rect x="292.08" y="234" width="1.54" height="11" fill="url(#p-invented)"><title>Arrival date, Claude Thinking, G: 4 of 650 invented value (1%)</title></rect>
+<text x="359" y="243" font-size="8.5" fill="#8a8984">493</text>
+<text x="98" y="257" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="248" width="250" height="11" fill="#f0efec"><title>Arrival date, Claude Thinking, T: 2 of 650 not matched</title></rect>
+<rect x="104.00" y="248" width="160.77" height="11" fill="#2a78d6"><title>Arrival date, Claude Thinking, T: 418 of 650 correct value (64%)</title></rect>
+<rect x="264.77" y="248" width="76.92" height="11" fill="#86b6ef"><title>Arrival date, Claude Thinking, T: 200 of 650 correct (blank) (31%)</title></rect>
+<rect x="341.69" y="248" width="11.54" height="11" fill="url(#p-different)"><title>Arrival date, Claude Thinking, T: 30 of 650 incorrect value (5%)</title></rect>
+<text x="359" y="257" font-size="8.5" fill="#8a8984">648</text>
+<text x="424" y="17" font-size="12" font-weight="600" fill="#0b0b0b">Departure date</text>
+<text x="424" y="37" font-size="10" font-weight="600" fill="#0b0b0b">Claude</text>
+<text x="522" y="37" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="28" width="250" height="11" fill="#f0efec"><title>Departure date, Claude, N: 141 of 650 not matched</title></rect>
+<rect x="528.00" y="28" width="123.08" height="11" fill="#86b6ef"><title>Departure date, Claude, N: 320 of 650 correct (blank) (49%)</title></rect>
+<rect x="651.08" y="28" width="12.69" height="11" fill="url(#p-different)"><title>Departure date, Claude, N: 33 of 650 incorrect value (5%)</title></rect>
+<rect x="663.77" y="28" width="58.46" height="11" fill="url(#p-missed)"><title>Departure date, Claude, N: 152 of 650 missed value (23%)</title></rect>
+<rect x="722.23" y="28" width="1.54" height="11" fill="url(#p-invented)"><title>Departure date, Claude, N: 4 of 650 invented value (1%)</title></rect>
+<text x="783" y="37" font-size="8.5" fill="#8a8984">509</text>
+<text x="522" y="51" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="42" width="250" height="11" fill="#f0efec"><title>Departure date, Claude, G: 144 of 650 not matched</title></rect>
+<rect x="528.00" y="42" width="117.69" height="11" fill="#86b6ef"><title>Departure date, Claude, G: 306 of 650 correct (blank) (47%)</title></rect>
+<rect x="645.69" y="42" width="21.92" height="11" fill="url(#p-different)"><title>Departure date, Claude, G: 57 of 650 incorrect value (9%)</title></rect>
+<rect x="667.62" y="42" width="55.00" height="11" fill="url(#p-missed)"><title>Departure date, Claude, G: 143 of 650 missed value (22%)</title></rect>
+<text x="783" y="51" font-size="8.5" fill="#8a8984">506</text>
+<text x="522" y="65" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="56" width="250" height="11" fill="#f0efec"><title>Departure date, Claude, T: 10 of 650 not matched</title></rect>
+<rect x="528.00" y="56" width="34.62" height="11" fill="#2a78d6"><title>Departure date, Claude, T: 90 of 650 correct value (14%)</title></rect>
+<rect x="562.62" y="56" width="165.38" height="11" fill="#86b6ef"><title>Departure date, Claude, T: 430 of 650 correct (blank) (66%)</title></rect>
+<rect x="728.00" y="56" width="46.15" height="11" fill="url(#p-different)"><title>Departure date, Claude, T: 120 of 650 incorrect value (18%)</title></rect>
+<text x="783" y="65" font-size="8.5" fill="#8a8984">640</text>
+<text x="424" y="85" font-size="10" font-weight="600" fill="#0b0b0b">GPT</text>
+<text x="522" y="85" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="76" width="250" height="11" fill="#f0efec"><title>Departure date, GPT, N: 354 of 650 not matched</title></rect>
+<rect x="528.00" y="76" width="68.46" height="11" fill="#86b6ef"><title>Departure date, GPT, N: 178 of 650 correct (blank) (27%)</title></rect>
+<rect x="596.46" y="76" width="2.31" height="11" fill="url(#p-different)"><title>Departure date, GPT, N: 6 of 650 incorrect value (1%)</title></rect>
+<rect x="598.77" y="76" width="43.08" height="11" fill="url(#p-missed)"><title>Departure date, GPT, N: 112 of 650 missed value (17%)</title></rect>
+<text x="783" y="85" font-size="8.5" fill="#8a8984">296</text>
+<text x="522" y="99" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="90" width="250" height="11" fill="#f0efec"><title>Departure date, GPT, G: 379 of 650 not matched</title></rect>
+<rect x="528.00" y="90" width="0.38" height="11" fill="#2a78d6"><title>Departure date, GPT, G: 1 of 650 correct value (0%)</title></rect>
+<rect x="528.38" y="90" width="67.31" height="11" fill="#86b6ef"><title>Departure date, GPT, G: 175 of 650 correct (blank) (27%)</title></rect>
+<rect x="595.69" y="90" width="25.77" height="11" fill="url(#p-different)"><title>Departure date, GPT, G: 67 of 650 incorrect value (10%)</title></rect>
+<rect x="621.46" y="90" width="10.00" height="11" fill="url(#p-missed)"><title>Departure date, GPT, G: 26 of 650 missed value (4%)</title></rect>
+<rect x="631.46" y="90" width="0.77" height="11" fill="url(#p-invented)"><title>Departure date, GPT, G: 2 of 650 invented value (0%)</title></rect>
+<text x="783" y="99" font-size="8.5" fill="#8a8984">271</text>
+<text x="522" y="113" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="104" width="250" height="11" fill="#f0efec"><title>Departure date, GPT, T: 0 of 650 not matched</title></rect>
+<rect x="528.00" y="104" width="73.08" height="11" fill="#2a78d6"><title>Departure date, GPT, T: 190 of 650 correct value (29%)</title></rect>
+<rect x="601.08" y="104" width="168.85" height="11" fill="#86b6ef"><title>Departure date, GPT, T: 439 of 650 correct (blank) (68%)</title></rect>
+<rect x="769.92" y="104" width="7.69" height="11" fill="url(#p-different)"><title>Departure date, GPT, T: 20 of 650 incorrect value (3%)</title></rect>
+<rect x="777.62" y="104" width="0.38" height="11" fill="url(#p-invented)"><title>Departure date, GPT, T: 1 of 650 invented value (0%)</title></rect>
+<text x="783" y="113" font-size="8.5" fill="#8a8984">650</text>
+<text x="424" y="133" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 2.5</text>
+<text x="522" y="133" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="124" width="250" height="11" fill="#f0efec"><title>Departure date, Gemini 2.5, N: 254 of 650 not matched</title></rect>
+<rect x="528.00" y="124" width="101.15" height="11" fill="#86b6ef"><title>Departure date, Gemini 2.5, N: 263 of 650 correct (blank) (40%)</title></rect>
+<rect x="629.15" y="124" width="44.62" height="11" fill="url(#p-different)"><title>Departure date, Gemini 2.5, N: 116 of 650 incorrect value (18%)</title></rect>
+<rect x="673.77" y="124" width="6.54" height="11" fill="url(#p-missed)"><title>Departure date, Gemini 2.5, N: 17 of 650 missed value (3%)</title></rect>
+<text x="783" y="133" font-size="8.5" fill="#8a8984">396</text>
+<text x="522" y="147" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="138" width="250" height="11" fill="#f0efec"><title>Departure date, Gemini 2.5, G: 186 of 650 not matched</title></rect>
+<rect x="528.00" y="138" width="2.69" height="11" fill="#2a78d6"><title>Departure date, Gemini 2.5, G: 7 of 650 correct value (1%)</title></rect>
+<rect x="530.69" y="138" width="119.23" height="11" fill="#86b6ef"><title>Departure date, Gemini 2.5, G: 310 of 650 correct (blank) (48%)</title></rect>
+<rect x="649.92" y="138" width="53.46" height="11" fill="url(#p-different)"><title>Departure date, Gemini 2.5, G: 139 of 650 incorrect value (21%)</title></rect>
+<rect x="703.38" y="138" width="3.08" height="11" fill="url(#p-missed)"><title>Departure date, Gemini 2.5, G: 8 of 650 missed value (1%)</title></rect>
+<text x="783" y="147" font-size="8.5" fill="#8a8984">464</text>
+<text x="522" y="161" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="152" width="250" height="11" fill="#f0efec"><title>Departure date, Gemini 2.5, T: 0 of 650 not matched</title></rect>
+<rect x="528.00" y="152" width="71.54" height="11" fill="#2a78d6"><title>Departure date, Gemini 2.5, T: 186 of 650 correct value (29%)</title></rect>
+<rect x="599.54" y="152" width="160.00" height="11" fill="#86b6ef"><title>Departure date, Gemini 2.5, T: 416 of 650 correct (blank) (64%)</title></rect>
+<rect x="759.54" y="152" width="8.85" height="11" fill="url(#p-different)"><title>Departure date, Gemini 2.5, T: 23 of 650 incorrect value (4%)</title></rect>
+<rect x="768.38" y="152" width="0.38" height="11" fill="url(#p-missed)"><title>Departure date, Gemini 2.5, T: 1 of 650 missed value (0%)</title></rect>
+<rect x="768.77" y="152" width="9.23" height="11" fill="url(#p-invented)"><title>Departure date, Gemini 2.5, T: 24 of 650 invented value (4%)</title></rect>
+<text x="783" y="161" font-size="8.5" fill="#8a8984">650</text>
+<text x="424" y="181" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 3.1</text>
+<text x="522" y="181" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="172" width="250" height="11" fill="#f0efec"><title>Departure date, Gemini 3.1, N: 80 of 650 not matched</title></rect>
+<rect x="528.00" y="172" width="142.31" height="11" fill="#86b6ef"><title>Departure date, Gemini 3.1, N: 370 of 650 correct (blank) (57%)</title></rect>
+<rect x="670.31" y="172" width="73.08" height="11" fill="url(#p-different)"><title>Departure date, Gemini 3.1, N: 190 of 650 incorrect value (29%)</title></rect>
+<rect x="743.38" y="172" width="3.85" height="11" fill="url(#p-missed)"><title>Departure date, Gemini 3.1, N: 10 of 650 missed value (2%)</title></rect>
+<text x="783" y="181" font-size="8.5" fill="#8a8984">570</text>
+<text x="522" y="195" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="186" width="250" height="11" fill="#f0efec"><title>Departure date, Gemini 3.1, G: 54 of 650 not matched</title></rect>
+<rect x="528.00" y="186" width="5.38" height="11" fill="#2a78d6"><title>Departure date, Gemini 3.1, G: 14 of 650 correct value (2%)</title></rect>
+<rect x="533.38" y="186" width="150.77" height="11" fill="#86b6ef"><title>Departure date, Gemini 3.1, G: 392 of 650 correct (blank) (60%)</title></rect>
+<rect x="684.15" y="186" width="61.54" height="11" fill="url(#p-different)"><title>Departure date, Gemini 3.1, G: 160 of 650 incorrect value (25%)</title></rect>
+<rect x="745.69" y="186" width="7.69" height="11" fill="url(#p-missed)"><title>Departure date, Gemini 3.1, G: 20 of 650 missed value (3%)</title></rect>
+<rect x="753.38" y="186" width="3.85" height="11" fill="url(#p-invented)"><title>Departure date, Gemini 3.1, G: 10 of 650 invented value (2%)</title></rect>
+<text x="783" y="195" font-size="8.5" fill="#8a8984">596</text>
+<text x="522" y="209" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="200" width="250" height="11" fill="#f0efec"><title>Departure date, Gemini 3.1, T: 0 of 650 not matched</title></rect>
+<rect x="528.00" y="200" width="72.31" height="11" fill="#2a78d6"><title>Departure date, Gemini 3.1, T: 188 of 650 correct value (29%)</title></rect>
+<rect x="600.31" y="200" width="169.23" height="11" fill="#86b6ef"><title>Departure date, Gemini 3.1, T: 440 of 650 correct (blank) (68%)</title></rect>
+<rect x="769.54" y="200" width="7.69" height="11" fill="url(#p-different)"><title>Departure date, Gemini 3.1, T: 20 of 650 incorrect value (3%)</title></rect>
+<rect x="777.23" y="200" width="0.77" height="11" fill="url(#p-missed)"><title>Departure date, Gemini 3.1, T: 2 of 650 missed value (0%)</title></rect>
+<text x="783" y="209" font-size="8.5" fill="#8a8984">650</text>
+<text x="424" y="229" font-size="10" font-weight="600" fill="#0b0b0b">Claude Thinking</text>
+<text x="522" y="229" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="220" width="250" height="11" fill="#f0efec"><title>Departure date, Claude Thinking, N: 186 of 650 not matched</title></rect>
+<rect x="528.00" y="220" width="115.00" height="11" fill="#86b6ef"><title>Departure date, Claude Thinking, N: 299 of 650 correct (blank) (46%)</title></rect>
+<rect x="643.00" y="220" width="56.15" height="11" fill="url(#p-different)"><title>Departure date, Claude Thinking, N: 146 of 650 incorrect value (22%)</title></rect>
+<rect x="699.15" y="220" width="6.54" height="11" fill="url(#p-missed)"><title>Departure date, Claude Thinking, N: 17 of 650 missed value (3%)</title></rect>
+<rect x="705.69" y="220" width="0.77" height="11" fill="url(#p-invented)"><title>Departure date, Claude Thinking, N: 2 of 650 invented value (0%)</title></rect>
+<text x="783" y="229" font-size="8.5" fill="#8a8984">464</text>
+<text x="522" y="243" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="234" width="250" height="11" fill="#f0efec"><title>Departure date, Claude Thinking, G: 157 of 650 not matched</title></rect>
+<rect x="528.00" y="234" width="9.62" height="11" fill="#2a78d6"><title>Departure date, Claude Thinking, G: 25 of 650 correct value (4%)</title></rect>
+<rect x="537.62" y="234" width="122.69" height="11" fill="#86b6ef"><title>Departure date, Claude Thinking, G: 319 of 650 correct (blank) (49%)</title></rect>
+<rect x="660.31" y="234" width="55.00" height="11" fill="url(#p-different)"><title>Departure date, Claude Thinking, G: 143 of 650 incorrect value (22%)</title></rect>
+<rect x="715.31" y="234" width="1.92" height="11" fill="url(#p-missed)"><title>Departure date, Claude Thinking, G: 5 of 650 missed value (1%)</title></rect>
+<rect x="717.23" y="234" width="0.38" height="11" fill="url(#p-invented)"><title>Departure date, Claude Thinking, G: 1 of 650 invented value (0%)</title></rect>
+<text x="783" y="243" font-size="8.5" fill="#8a8984">493</text>
+<text x="522" y="257" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="248" width="250" height="11" fill="#f0efec"><title>Departure date, Claude Thinking, T: 2 of 650 not matched</title></rect>
+<rect x="528.00" y="248" width="73.08" height="11" fill="#2a78d6"><title>Departure date, Claude Thinking, T: 190 of 650 correct value (29%)</title></rect>
+<rect x="601.08" y="248" width="168.46" height="11" fill="#86b6ef"><title>Departure date, Claude Thinking, T: 438 of 650 correct (blank) (67%)</title></rect>
+<rect x="769.54" y="248" width="7.69" height="11" fill="url(#p-different)"><title>Departure date, Claude Thinking, T: 20 of 650 incorrect value (3%)</title></rect>
+<text x="783" y="257" font-size="8.5" fill="#8a8984">648</text>
+<text x="0" y="312" font-size="12" font-weight="600" fill="#0b0b0b">Place of origin</text>
+<text x="0" y="332" font-size="10" font-weight="600" fill="#0b0b0b">Claude</text>
+<text x="98" y="332" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="323" width="250" height="11" fill="#f0efec"><title>Place of origin, Claude, N: 141 of 650 not matched</title></rect>
+<rect x="104.00" y="323" width="123.46" height="11" fill="#2a78d6"><title>Place of origin, Claude, N: 321 of 650 correct value (49%)</title></rect>
+<rect x="227.46" y="323" width="54.23" height="11" fill="url(#p-different)"><title>Place of origin, Claude, N: 141 of 650 incorrect value (22%)</title></rect>
+<rect x="281.69" y="323" width="18.08" height="11" fill="url(#p-missed)"><title>Place of origin, Claude, N: 47 of 650 missed value (7%)</title></rect>
+<text x="359" y="332" font-size="8.5" fill="#8a8984">509</text>
+<text x="98" y="346" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="337" width="250" height="11" fill="#f0efec"><title>Place of origin, Claude, G: 144 of 650 not matched</title></rect>
+<rect x="104.00" y="337" width="132.69" height="11" fill="#2a78d6"><title>Place of origin, Claude, G: 345 of 650 correct value (53%)</title></rect>
+<rect x="236.69" y="337" width="49.62" height="11" fill="url(#p-different)"><title>Place of origin, Claude, G: 129 of 650 incorrect value (20%)</title></rect>
+<rect x="286.31" y="337" width="12.31" height="11" fill="url(#p-missed)"><title>Place of origin, Claude, G: 32 of 650 missed value (5%)</title></rect>
+<text x="359" y="346" font-size="8.5" fill="#8a8984">506</text>
+<text x="98" y="360" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="351" width="250" height="11" fill="#f0efec"><title>Place of origin, Claude, T: 10 of 650 not matched</title></rect>
+<rect x="104.00" y="351" width="207.69" height="11" fill="#2a78d6"><title>Place of origin, Claude, T: 540 of 650 correct value (83%)</title></rect>
+<rect x="311.69" y="351" width="38.46" height="11" fill="url(#p-different)"><title>Place of origin, Claude, T: 100 of 650 incorrect value (15%)</title></rect>
+<text x="359" y="360" font-size="8.5" fill="#8a8984">640</text>
+<text x="0" y="380" font-size="10" font-weight="600" fill="#0b0b0b">GPT</text>
+<text x="98" y="380" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="371" width="250" height="11" fill="#f0efec"><title>Place of origin, GPT, N: 354 of 650 not matched</title></rect>
+<rect x="104.00" y="371" width="57.69" height="11" fill="#2a78d6"><title>Place of origin, GPT, N: 150 of 650 correct value (23%)</title></rect>
+<rect x="161.69" y="371" width="50.38" height="11" fill="url(#p-different)"><title>Place of origin, GPT, N: 131 of 650 incorrect value (20%)</title></rect>
+<rect x="212.08" y="371" width="5.77" height="11" fill="url(#p-missed)"><title>Place of origin, GPT, N: 15 of 650 missed value (2%)</title></rect>
+<text x="359" y="380" font-size="8.5" fill="#8a8984">296</text>
+<text x="98" y="394" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="385" width="250" height="11" fill="#f0efec"><title>Place of origin, GPT, G: 379 of 650 not matched</title></rect>
+<rect x="104.00" y="385" width="55.77" height="11" fill="#2a78d6"><title>Place of origin, GPT, G: 145 of 650 correct value (22%)</title></rect>
+<rect x="159.77" y="385" width="42.31" height="11" fill="url(#p-different)"><title>Place of origin, GPT, G: 110 of 650 incorrect value (17%)</title></rect>
+<rect x="202.08" y="385" width="6.15" height="11" fill="url(#p-missed)"><title>Place of origin, GPT, G: 16 of 650 missed value (2%)</title></rect>
+<text x="359" y="394" font-size="8.5" fill="#8a8984">271</text>
+<text x="98" y="408" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="399" width="250" height="11" fill="#f0efec"><title>Place of origin, GPT, T: 0 of 650 not matched</title></rect>
+<rect x="104.00" y="399" width="228.46" height="11" fill="#2a78d6"><title>Place of origin, GPT, T: 594 of 650 correct value (91%)</title></rect>
+<rect x="332.46" y="399" width="17.69" height="11" fill="url(#p-different)"><title>Place of origin, GPT, T: 46 of 650 incorrect value (7%)</title></rect>
+<rect x="350.15" y="399" width="3.85" height="11" fill="url(#p-missed)"><title>Place of origin, GPT, T: 10 of 650 missed value (2%)</title></rect>
+<text x="359" y="408" font-size="8.5" fill="#8a8984">650</text>
+<text x="0" y="428" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 2.5</text>
+<text x="98" y="428" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="419" width="250" height="11" fill="#f0efec"><title>Place of origin, Gemini 2.5, N: 254 of 650 not matched</title></rect>
+<rect x="104.00" y="419" width="92.69" height="11" fill="#2a78d6"><title>Place of origin, Gemini 2.5, N: 241 of 650 correct value (37%)</title></rect>
+<rect x="196.69" y="419" width="54.62" height="11" fill="url(#p-different)"><title>Place of origin, Gemini 2.5, N: 142 of 650 incorrect value (22%)</title></rect>
+<rect x="251.31" y="419" width="5.00" height="11" fill="url(#p-missed)"><title>Place of origin, Gemini 2.5, N: 13 of 650 missed value (2%)</title></rect>
+<text x="359" y="428" font-size="8.5" fill="#8a8984">396</text>
+<text x="98" y="442" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="433" width="250" height="11" fill="#f0efec"><title>Place of origin, Gemini 2.5, G: 186 of 650 not matched</title></rect>
+<rect x="104.00" y="433" width="121.15" height="11" fill="#2a78d6"><title>Place of origin, Gemini 2.5, G: 315 of 650 correct value (48%)</title></rect>
+<rect x="225.15" y="433" width="54.62" height="11" fill="url(#p-different)"><title>Place of origin, Gemini 2.5, G: 142 of 650 incorrect value (22%)</title></rect>
+<rect x="279.77" y="433" width="2.69" height="11" fill="url(#p-missed)"><title>Place of origin, Gemini 2.5, G: 7 of 650 missed value (1%)</title></rect>
+<text x="359" y="442" font-size="8.5" fill="#8a8984">464</text>
+<text x="98" y="456" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="447" width="250" height="11" fill="#f0efec"><title>Place of origin, Gemini 2.5, T: 0 of 650 not matched</title></rect>
+<rect x="104.00" y="447" width="225.38" height="11" fill="#2a78d6"><title>Place of origin, Gemini 2.5, T: 586 of 650 correct value (90%)</title></rect>
+<rect x="329.38" y="447" width="24.62" height="11" fill="url(#p-different)"><title>Place of origin, Gemini 2.5, T: 64 of 650 incorrect value (10%)</title></rect>
+<text x="359" y="456" font-size="8.5" fill="#8a8984">650</text>
+<text x="0" y="476" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 3.1</text>
+<text x="98" y="476" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="467" width="250" height="11" fill="#f0efec"><title>Place of origin, Gemini 3.1, N: 80 of 650 not matched</title></rect>
+<rect x="104.00" y="467" width="160.77" height="11" fill="#2a78d6"><title>Place of origin, Gemini 3.1, N: 418 of 650 correct value (64%)</title></rect>
+<rect x="264.77" y="467" width="58.46" height="11" fill="url(#p-different)"><title>Place of origin, Gemini 3.1, N: 152 of 650 incorrect value (23%)</title></rect>
+<text x="359" y="476" font-size="8.5" fill="#8a8984">570</text>
+<text x="98" y="490" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="481" width="250" height="11" fill="#f0efec"><title>Place of origin, Gemini 3.1, G: 54 of 650 not matched</title></rect>
+<rect x="104.00" y="481" width="157.31" height="11" fill="#2a78d6"><title>Place of origin, Gemini 3.1, G: 409 of 650 correct value (63%)</title></rect>
+<rect x="261.31" y="481" width="71.92" height="11" fill="url(#p-different)"><title>Place of origin, Gemini 3.1, G: 187 of 650 incorrect value (29%)</title></rect>
+<text x="359" y="490" font-size="8.5" fill="#8a8984">596</text>
+<text x="98" y="504" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="495" width="250" height="11" fill="#f0efec"><title>Place of origin, Gemini 3.1, T: 0 of 650 not matched</title></rect>
+<rect x="104.00" y="495" width="206.15" height="11" fill="#2a78d6"><title>Place of origin, Gemini 3.1, T: 536 of 650 correct value (82%)</title></rect>
+<rect x="310.15" y="495" width="43.85" height="11" fill="url(#p-different)"><title>Place of origin, Gemini 3.1, T: 114 of 650 incorrect value (18%)</title></rect>
+<text x="359" y="504" font-size="8.5" fill="#8a8984">650</text>
+<text x="0" y="524" font-size="10" font-weight="600" fill="#0b0b0b">Claude Thinking</text>
+<text x="98" y="524" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="104" y="515" width="250" height="11" fill="#f0efec"><title>Place of origin, Claude Thinking, N: 186 of 650 not matched</title></rect>
+<rect x="104.00" y="515" width="118.08" height="11" fill="#2a78d6"><title>Place of origin, Claude Thinking, N: 307 of 650 correct value (47%)</title></rect>
+<rect x="222.08" y="515" width="55.00" height="11" fill="url(#p-different)"><title>Place of origin, Claude Thinking, N: 143 of 650 incorrect value (22%)</title></rect>
+<rect x="277.08" y="515" width="5.38" height="11" fill="url(#p-missed)"><title>Place of origin, Claude Thinking, N: 14 of 650 missed value (2%)</title></rect>
+<text x="359" y="524" font-size="8.5" fill="#8a8984">464</text>
+<text x="98" y="538" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="104" y="529" width="250" height="11" fill="#f0efec"><title>Place of origin, Claude Thinking, G: 157 of 650 not matched</title></rect>
+<rect x="104.00" y="529" width="142.31" height="11" fill="#2a78d6"><title>Place of origin, Claude Thinking, G: 370 of 650 correct value (57%)</title></rect>
+<rect x="246.31" y="529" width="44.62" height="11" fill="url(#p-different)"><title>Place of origin, Claude Thinking, G: 116 of 650 incorrect value (18%)</title></rect>
+<rect x="290.92" y="529" width="2.69" height="11" fill="url(#p-missed)"><title>Place of origin, Claude Thinking, G: 7 of 650 missed value (1%)</title></rect>
+<text x="359" y="538" font-size="8.5" fill="#8a8984">493</text>
+<text x="98" y="552" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="104" y="543" width="250" height="11" fill="#f0efec"><title>Place of origin, Claude Thinking, T: 2 of 650 not matched</title></rect>
+<rect x="104.00" y="543" width="243.46" height="11" fill="#2a78d6"><title>Place of origin, Claude Thinking, T: 633 of 650 correct value (97%)</title></rect>
+<rect x="347.46" y="543" width="5.77" height="11" fill="url(#p-different)"><title>Place of origin, Claude Thinking, T: 15 of 650 incorrect value (2%)</title></rect>
+<text x="359" y="552" font-size="8.5" fill="#8a8984">648</text>
+<text x="424" y="312" font-size="12" font-weight="600" fill="#0b0b0b">Place of stay</text>
+<text x="424" y="332" font-size="10" font-weight="600" fill="#0b0b0b">Claude</text>
+<text x="522" y="332" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="323" width="250" height="11" fill="#f0efec"><title>Place of stay, Claude, N: 141 of 650 not matched</title></rect>
+<rect x="528.00" y="323" width="40.38" height="11" fill="#2a78d6"><title>Place of stay, Claude, N: 105 of 650 correct value (16%)</title></rect>
+<rect x="568.38" y="323" width="83.46" height="11" fill="url(#p-different)"><title>Place of stay, Claude, N: 217 of 650 incorrect value (33%)</title></rect>
+<rect x="651.85" y="323" width="71.92" height="11" fill="url(#p-missed)"><title>Place of stay, Claude, N: 187 of 650 missed value (29%)</title></rect>
+<text x="783" y="332" font-size="8.5" fill="#8a8984">509</text>
+<text x="522" y="346" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="337" width="250" height="11" fill="#f0efec"><title>Place of stay, Claude, G: 144 of 650 not matched</title></rect>
+<rect x="528.00" y="337" width="50.00" height="11" fill="#2a78d6"><title>Place of stay, Claude, G: 130 of 650 correct value (20%)</title></rect>
+<rect x="578.00" y="337" width="120.38" height="11" fill="url(#p-different)"><title>Place of stay, Claude, G: 313 of 650 incorrect value (48%)</title></rect>
+<rect x="698.38" y="337" width="24.23" height="11" fill="url(#p-missed)"><title>Place of stay, Claude, G: 63 of 650 missed value (10%)</title></rect>
+<text x="783" y="346" font-size="8.5" fill="#8a8984">506</text>
+<text x="522" y="360" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="351" width="250" height="11" fill="#f0efec"><title>Place of stay, Claude, T: 10 of 650 not matched</title></rect>
+<rect x="528.00" y="351" width="204.23" height="11" fill="#2a78d6"><title>Place of stay, Claude, T: 531 of 650 correct value (82%)</title></rect>
+<rect x="732.23" y="351" width="41.92" height="11" fill="url(#p-different)"><title>Place of stay, Claude, T: 109 of 650 incorrect value (17%)</title></rect>
+<text x="783" y="360" font-size="8.5" fill="#8a8984">640</text>
+<text x="424" y="380" font-size="10" font-weight="600" fill="#0b0b0b">GPT</text>
+<text x="522" y="380" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="371" width="250" height="11" fill="#f0efec"><title>Place of stay, GPT, N: 354 of 650 not matched</title></rect>
+<rect x="528.00" y="371" width="7.69" height="11" fill="#2a78d6"><title>Place of stay, GPT, N: 20 of 650 correct value (3%)</title></rect>
+<rect x="535.69" y="371" width="91.15" height="11" fill="url(#p-different)"><title>Place of stay, GPT, N: 237 of 650 incorrect value (36%)</title></rect>
+<rect x="626.85" y="371" width="15.00" height="11" fill="url(#p-missed)"><title>Place of stay, GPT, N: 39 of 650 missed value (6%)</title></rect>
+<text x="783" y="380" font-size="8.5" fill="#8a8984">296</text>
+<text x="522" y="394" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="385" width="250" height="11" fill="#f0efec"><title>Place of stay, GPT, G: 379 of 650 not matched</title></rect>
+<rect x="528.00" y="385" width="3.46" height="11" fill="#2a78d6"><title>Place of stay, GPT, G: 9 of 650 correct value (1%)</title></rect>
+<rect x="531.46" y="385" width="88.85" height="11" fill="url(#p-different)"><title>Place of stay, GPT, G: 231 of 650 incorrect value (36%)</title></rect>
+<rect x="620.31" y="385" width="11.92" height="11" fill="url(#p-missed)"><title>Place of stay, GPT, G: 31 of 650 missed value (5%)</title></rect>
+<text x="783" y="394" font-size="8.5" fill="#8a8984">271</text>
+<text x="522" y="408" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="399" width="250" height="11" fill="#f0efec"><title>Place of stay, GPT, T: 0 of 650 not matched</title></rect>
+<rect x="528.00" y="399" width="200.38" height="11" fill="#2a78d6"><title>Place of stay, GPT, T: 521 of 650 correct value (80%)</title></rect>
+<rect x="728.38" y="399" width="40.77" height="11" fill="url(#p-different)"><title>Place of stay, GPT, T: 106 of 650 incorrect value (16%)</title></rect>
+<rect x="769.15" y="399" width="8.85" height="11" fill="url(#p-missed)"><title>Place of stay, GPT, T: 23 of 650 missed value (4%)</title></rect>
+<text x="783" y="408" font-size="8.5" fill="#8a8984">650</text>
+<text x="424" y="428" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 2.5</text>
+<text x="522" y="428" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="419" width="250" height="11" fill="#f0efec"><title>Place of stay, Gemini 2.5, N: 254 of 650 not matched</title></rect>
+<rect x="528.00" y="419" width="50.00" height="11" fill="#2a78d6"><title>Place of stay, Gemini 2.5, N: 130 of 650 correct value (20%)</title></rect>
+<rect x="578.00" y="419" width="93.08" height="11" fill="url(#p-different)"><title>Place of stay, Gemini 2.5, N: 242 of 650 incorrect value (37%)</title></rect>
+<rect x="671.08" y="419" width="9.23" height="11" fill="url(#p-missed)"><title>Place of stay, Gemini 2.5, N: 24 of 650 missed value (4%)</title></rect>
+<text x="783" y="428" font-size="8.5" fill="#8a8984">396</text>
+<text x="522" y="442" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="433" width="250" height="11" fill="#f0efec"><title>Place of stay, Gemini 2.5, G: 186 of 650 not matched</title></rect>
+<rect x="528.00" y="433" width="56.92" height="11" fill="#2a78d6"><title>Place of stay, Gemini 2.5, G: 148 of 650 correct value (23%)</title></rect>
+<rect x="584.92" y="433" width="117.69" height="11" fill="url(#p-different)"><title>Place of stay, Gemini 2.5, G: 306 of 650 incorrect value (47%)</title></rect>
+<rect x="702.62" y="433" width="3.85" height="11" fill="url(#p-missed)"><title>Place of stay, Gemini 2.5, G: 10 of 650 missed value (2%)</title></rect>
+<text x="783" y="442" font-size="8.5" fill="#8a8984">464</text>
+<text x="522" y="456" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="447" width="250" height="11" fill="#f0efec"><title>Place of stay, Gemini 2.5, T: 0 of 650 not matched</title></rect>
+<rect x="528.00" y="447" width="238.46" height="11" fill="#2a78d6"><title>Place of stay, Gemini 2.5, T: 620 of 650 correct value (95%)</title></rect>
+<rect x="766.46" y="447" width="10.38" height="11" fill="url(#p-different)"><title>Place of stay, Gemini 2.5, T: 27 of 650 incorrect value (4%)</title></rect>
+<rect x="776.85" y="447" width="1.15" height="11" fill="url(#p-missed)"><title>Place of stay, Gemini 2.5, T: 3 of 650 missed value (0%)</title></rect>
+<text x="783" y="456" font-size="8.5" fill="#8a8984">650</text>
+<text x="424" y="476" font-size="10" font-weight="600" fill="#0b0b0b">Gemini 3.1</text>
+<text x="522" y="476" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="467" width="250" height="11" fill="#f0efec"><title>Place of stay, Gemini 3.1, N: 80 of 650 not matched</title></rect>
+<rect x="528.00" y="467" width="126.92" height="11" fill="#2a78d6"><title>Place of stay, Gemini 3.1, N: 330 of 650 correct value (51%)</title></rect>
+<rect x="654.92" y="467" width="57.69" height="11" fill="url(#p-different)"><title>Place of stay, Gemini 3.1, N: 150 of 650 incorrect value (23%)</title></rect>
+<rect x="712.62" y="467" width="34.62" height="11" fill="url(#p-missed)"><title>Place of stay, Gemini 3.1, N: 90 of 650 missed value (14%)</title></rect>
+<text x="783" y="476" font-size="8.5" fill="#8a8984">570</text>
+<text x="522" y="490" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="481" width="250" height="11" fill="#f0efec"><title>Place of stay, Gemini 3.1, G: 54 of 650 not matched</title></rect>
+<rect x="528.00" y="481" width="124.62" height="11" fill="#2a78d6"><title>Place of stay, Gemini 3.1, G: 324 of 650 correct value (50%)</title></rect>
+<rect x="652.62" y="481" width="104.62" height="11" fill="url(#p-different)"><title>Place of stay, Gemini 3.1, G: 272 of 650 incorrect value (42%)</title></rect>
+<text x="783" y="490" font-size="8.5" fill="#8a8984">596</text>
+<text x="522" y="504" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="495" width="250" height="11" fill="#f0efec"><title>Place of stay, Gemini 3.1, T: 0 of 650 not matched</title></rect>
+<rect x="528.00" y="495" width="238.46" height="11" fill="#2a78d6"><title>Place of stay, Gemini 3.1, T: 620 of 650 correct value (95%)</title></rect>
+<rect x="766.46" y="495" width="11.54" height="11" fill="url(#p-different)"><title>Place of stay, Gemini 3.1, T: 30 of 650 incorrect value (5%)</title></rect>
+<text x="783" y="504" font-size="8.5" fill="#8a8984">650</text>
+<text x="424" y="524" font-size="10" font-weight="600" fill="#0b0b0b">Claude Thinking</text>
+<text x="522" y="524" font-size="9.5" text-anchor="end" fill="#52514e">N</text>
+<rect x="528" y="515" width="250" height="11" fill="#f0efec"><title>Place of stay, Claude Thinking, N: 186 of 650 not matched</title></rect>
+<rect x="528.00" y="515" width="37.31" height="11" fill="#2a78d6"><title>Place of stay, Claude Thinking, N: 97 of 650 correct value (15%)</title></rect>
+<rect x="565.31" y="515" width="104.23" height="11" fill="url(#p-different)"><title>Place of stay, Claude Thinking, N: 271 of 650 incorrect value (42%)</title></rect>
+<rect x="669.54" y="515" width="36.92" height="11" fill="url(#p-missed)"><title>Place of stay, Claude Thinking, N: 96 of 650 missed value (15%)</title></rect>
+<text x="783" y="524" font-size="8.5" fill="#8a8984">464</text>
+<text x="522" y="538" font-size="9.5" text-anchor="end" fill="#52514e">G</text>
+<rect x="528" y="529" width="250" height="11" fill="#f0efec"><title>Place of stay, Claude Thinking, G: 157 of 650 not matched</title></rect>
+<rect x="528.00" y="529" width="45.38" height="11" fill="#2a78d6"><title>Place of stay, Claude Thinking, G: 118 of 650 correct value (18%)</title></rect>
+<rect x="573.38" y="529" width="127.31" height="11" fill="url(#p-different)"><title>Place of stay, Claude Thinking, G: 331 of 650 incorrect value (51%)</title></rect>
+<rect x="700.69" y="529" width="16.92" height="11" fill="url(#p-missed)"><title>Place of stay, Claude Thinking, G: 44 of 650 missed value (7%)</title></rect>
+<text x="783" y="538" font-size="8.5" fill="#8a8984">493</text>
+<text x="522" y="552" font-size="9.5" text-anchor="end" fill="#52514e">T</text>
+<rect x="528" y="543" width="250" height="11" fill="#f0efec"><title>Place of stay, Claude Thinking, T: 2 of 650 not matched</title></rect>
+<rect x="528.00" y="543" width="206.54" height="11" fill="#2a78d6"><title>Place of stay, Claude Thinking, T: 537 of 650 correct value (83%)</title></rect>
+<rect x="734.54" y="543" width="40.38" height="11" fill="url(#p-different)"><title>Place of stay, Claude Thinking, T: 105 of 650 incorrect value (16%)</title></rect>
+<rect x="774.92" y="543" width="2.31" height="11" fill="url(#p-missed)"><title>Place of stay, Claude Thinking, T: 6 of 650 missed value (1%)</title></rect>
+<text x="783" y="552" font-size="8.5" fill="#8a8984">648</text>
+</svg>

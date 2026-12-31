@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 719 484" width="719" height="484" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="719" height="484" fill="#ffffff"/>
+<text x="178.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Claude Opus 5.6</text>
+<text x="298.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Claude Fable 5.2</text>
+<text x="418.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Gemini 4 Carbon</text>
+<text x="538.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">Gemini Helium</text>
+<text x="658.0" y="21" font-size="11" font-weight="600" text-anchor="middle" fill="#0b0b0b">GPT-6.3 Astra</text>
+<text x="138.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="178.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="218.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="258.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="298.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="338.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="378.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="418.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="458.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="498.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="538.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="578.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="618.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">N</text>
+<text x="658.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">G</text>
+<text x="698.0" y="41" font-size="10" text-anchor="middle" fill="#52514e">T</text>
+<text x="4" y="41" font-size="11" font-weight="600" fill="#0b0b0b">Field</text>
+<text x="4" y="70.0" font-size="11" font-weight="600" fill="#0b0b0b">Title</text>
+<circle cx="138.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="66.0" r="16.00" fill="#1d91c0"><title>Claude Opus 5.6 · N · Title: 89% right (580 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="66.0" r="16.00" fill="#1d91c0"><title>Claude Opus 5.6 · G · Title: 89% right (581 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="66.0" r="16.00" fill="#225ea8"><title>Claude Opus 5.6 · T · Title: 94% right (612 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="66.0" r="15.80" fill="#1d91c0"><title>Claude Fable 5.2 · N · Title: 82% right (523 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="66.0" r="15.80" fill="#1d91c0"><title>Claude Fable 5.2 · G · Title: 82% right (523 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="66.0" r="16.00" fill="#253494"><title>Claude Fable 5.2 · T · Title: 99% right (648 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="66.0" r="15.60" fill="#225ea8"><title>Gemini 4 Carbon · N · Title: 91% right (565 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="66.0" r="15.56" fill="#225ea8"><title>Gemini 4 Carbon · G · Title: 92% right (569 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="66.0" r="16.00" fill="#253494"><title>Gemini 4 Carbon · T · Title: 97% right (632 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="66.0" r="15.51" fill="#1d91c0"><title>Gemini Helium · G · Title: 87% right (536 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="66.0" r="16.00" fill="#253494"><title>Gemini Helium · T · Title: 97% right (632 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="66.0" r="15.53" fill="#1d91c0"><title>GPT-6.3 Astra · N · Title: 85% right (525 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="66.0" r="15.69" fill="#1d91c0"><title>GPT-6.3 Astra · G · Title: 83% right (519 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="66.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="66.0" r="16.00" fill="#081d58"><title>GPT-6.3 Astra · T · Title: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<text x="4" y="110.0" font-size="11" font-weight="600" fill="#0b0b0b">Arrival date</text>
+<circle cx="138.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="106.0" r="16.00" fill="#1d91c0"><title>Claude Opus 5.6 · N · Arrival date: 87% right (570 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="106.0" r="16.00" fill="#1d91c0"><title>Claude Opus 5.6 · G · Arrival date: 84% right (550 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="106.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · T · Arrival date: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="106.0" r="15.80" fill="#1d91c0"><title>Claude Fable 5.2 · N · Arrival date: 83% right (531 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="106.0" r="15.80" fill="#1d91c0"><title>Claude Fable 5.2 · G · Arrival date: 83% right (532 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="106.0" r="16.00" fill="#253494"><title>Claude Fable 5.2 · T · Arrival date: 99% right (644 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="106.0" r="15.60" fill="#41b6c4"><title>Gemini 4 Carbon · N · Arrival date: 71% right (441 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="106.0" r="15.56" fill="#41b6c4"><title>Gemini 4 Carbon · G · Arrival date: 75% right (466 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="106.0" r="16.00" fill="#253494"><title>Gemini 4 Carbon · T · Arrival date: 98% right (642 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="106.0" r="15.51" fill="#c7e9b4"><title>Gemini Helium · G · Arrival date: 59% right (364 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="106.0" r="16.00" fill="#081d58"><title>Gemini Helium · T · Arrival date: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="106.0" r="15.53" fill="#1d91c0"><title>GPT-6.3 Astra · N · Arrival date: 81% right (501 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="106.0" r="15.69" fill="#1d91c0"><title>GPT-6.3 Astra · G · Arrival date: 82% right (514 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="106.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="106.0" r="16.00" fill="#253494"><title>GPT-6.3 Astra · T · Arrival date: 95% right (620 of 650); 650 of 650 scored</title></circle>
+<text x="4" y="150.0" font-size="11" font-weight="600" fill="#0b0b0b">Departure date</text>
+<circle cx="138.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="146.0" r="16.00" fill="#1d91c0"><title>Claude Opus 5.6 · N · Departure date: 88% right (574 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="146.0" r="16.00" fill="#1d91c0"><title>Claude Opus 5.6 · G · Departure date: 85% right (556 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="146.0" r="16.00" fill="#253494"><title>Claude Opus 5.6 · T · Departure date: 98% right (640 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="146.0" r="15.80" fill="#41b6c4"><title>Claude Fable 5.2 · N · Departure date: 79% right (504 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="146.0" r="15.80" fill="#41b6c4"><title>Claude Fable 5.2 · G · Departure date: 79% right (501 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="146.0" r="16.00" fill="#1d91c0"><title>Claude Fable 5.2 · T · Departure date: 88% right (575 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="146.0" r="15.60" fill="#41b6c4"><title>Gemini 4 Carbon · N · Departure date: 71% right (443 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="146.0" r="15.56" fill="#41b6c4"><title>Gemini 4 Carbon · G · Departure date: 75% right (465 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="146.0" r="16.00" fill="#253494"><title>Gemini 4 Carbon · T · Departure date: 95% right (621 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="146.0" r="15.51" fill="#41b6c4"><title>Gemini Helium · G · Departure date: 76% right (466 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="146.0" r="16.00" fill="#253494"><title>Gemini Helium · T · Departure date: 96% right (630 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="146.0" r="15.53" fill="#1d91c0"><title>GPT-6.3 Astra · N · Departure date: 83% right (509 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="146.0" r="15.69" fill="#41b6c4"><title>GPT-6.3 Astra · G · Departure date: 72% right (450 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="146.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="146.0" r="16.00" fill="#253494"><title>GPT-6.3 Astra · T · Departure date: 96% right (630 of 650); 650 of 650 scored</title></circle>
+<text x="4" y="190.0" font-size="11" font-weight="600" fill="#0b0b0b">Place of stay</text>
+<circle cx="138.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="186.0" r="16.00" fill="#41b6c4"><title>Claude Opus 5.6 · N · Place of stay: 76% right (494 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="186.0" r="16.00" fill="#41b6c4"><title>Claude Opus 5.6 · G · Place of stay: 77% right (505 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="186.0" r="16.00" fill="#225ea8"><title>Claude Opus 5.6 · T · Place of stay: 92% right (604 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="186.0" r="15.80" fill="#7fcdbb"><title>Claude Fable 5.2 · N · Place of stay: 69% right (443 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="186.0" r="15.80" fill="#41b6c4"><title>Claude Fable 5.2 · G · Place of stay: 73% right (463 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="186.0" r="16.00" fill="#225ea8"><title>Claude Fable 5.2 · T · Place of stay: 92% right (603 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="186.0" r="15.60" fill="#7fcdbb"><title>Gemini 4 Carbon · N · Place of stay: 62% right (386 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="186.0" r="15.56" fill="#c7e9b4"><title>Gemini 4 Carbon · G · Place of stay: 53% right (331 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="186.0" r="16.00" fill="#225ea8"><title>Gemini 4 Carbon · T · Place of stay: 91% right (593 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="186.0" r="15.51" fill="#c7e9b4"><title>Gemini Helium · G · Place of stay: 55% right (342 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="186.0" r="16.00" fill="#253494"><title>Gemini Helium · T · Place of stay: 95% right (618 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="186.0" r="15.53" fill="#c7e9b4"><title>GPT-6.3 Astra · N · Place of stay: 48% right (295 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="186.0" r="15.69" fill="#c7e9b4"><title>GPT-6.3 Astra · G · Place of stay: 55% right (347 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="186.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="186.0" r="16.00" fill="#1d91c0"><title>GPT-6.3 Astra · T · Place of stay: 88% right (577 of 650); 650 of 650 scored</title></circle>
+<text x="4" y="230.0" font-size="11" font-weight="600" fill="#0b0b0b">Place of origin</text>
+<circle cx="138.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="226.0" r="16.00" fill="#225ea8"><title>Claude Opus 5.6 · N · Place of origin: 90% right (585 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="226.0" r="16.00" fill="#1d91c0"><title>Claude Opus 5.6 · G · Place of origin: 89% right (582 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="226.0" r="16.00" fill="#253494"><title>Claude Opus 5.6 · T · Place of origin: 98% right (641 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="226.0" r="15.80" fill="#41b6c4"><title>Claude Fable 5.2 · N · Place of origin: 79% right (503 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="226.0" r="15.80" fill="#41b6c4"><title>Claude Fable 5.2 · G · Place of origin: 77% right (491 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="226.0" r="16.00" fill="#1d91c0"><title>Claude Fable 5.2 · T · Place of origin: 83% right (541 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="226.0" r="15.60" fill="#1d91c0"><title>Gemini 4 Carbon · N · Place of origin: 80% right (496 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="226.0" r="15.56" fill="#41b6c4"><title>Gemini 4 Carbon · G · Place of origin: 79% right (487 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="226.0" r="16.00" fill="#225ea8"><title>Gemini 4 Carbon · T · Place of origin: 91% right (596 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="226.0" r="15.51" fill="#1d91c0"><title>Gemini Helium · G · Place of origin: 83% right (512 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="226.0" r="16.00" fill="#225ea8"><title>Gemini Helium · T · Place of origin: 93% right (608 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="226.0" r="15.53" fill="#1d91c0"><title>GPT-6.3 Astra · N · Place of origin: 85% right (521 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="226.0" r="15.69" fill="#1d91c0"><title>GPT-6.3 Astra · G · Place of origin: 88% right (555 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="226.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="226.0" r="16.00" fill="#253494"><title>GPT-6.3 Astra · T · Place of origin: 98% right (637 of 650); 650 of 650 scored</title></circle>
+<text x="4" y="270.0" font-size="11" font-weight="600" fill="#0b0b0b">With spouse</text>
+<circle cx="138.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="266.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · N · With spouse: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="266.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · G · With spouse: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="266.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · T · With spouse: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="266.0" r="15.80" fill="#081d58"><title>Claude Fable 5.2 · N · With spouse: 100% right (634 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="266.0" r="15.80" fill="#081d58"><title>Claude Fable 5.2 · G · With spouse: 100% right (634 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="266.0" r="16.00" fill="#081d58"><title>Claude Fable 5.2 · T · With spouse: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="266.0" r="15.60" fill="#081d58"><title>Gemini 4 Carbon · N · With spouse: 100% right (618 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="266.0" r="15.56" fill="#081d58"><title>Gemini 4 Carbon · G · With spouse: 100% right (615 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="266.0" r="16.00" fill="#081d58"><title>Gemini 4 Carbon · T · With spouse: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="266.0" r="15.51" fill="#081d58"><title>Gemini Helium · G · With spouse: 100% right (611 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="266.0" r="16.00" fill="#081d58"><title>Gemini Helium · T · With spouse: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="266.0" r="15.53" fill="#081d58"><title>GPT-6.3 Astra · N · With spouse: 100% right (612 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="266.0" r="15.69" fill="#081d58"><title>GPT-6.3 Astra · G · With spouse: 100% right (625 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="266.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="266.0" r="16.00" fill="#081d58"><title>GPT-6.3 Astra · T · With spouse: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<text x="4" y="310.0" font-size="11" font-weight="600" fill="#0b0b0b">With siblings</text>
+<circle cx="138.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="306.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · N · With siblings: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="306.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · G · With siblings: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="306.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · T · With siblings: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="306.0" r="15.80" fill="#081d58"><title>Claude Fable 5.2 · N · With siblings: 100% right (634 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="306.0" r="15.80" fill="#081d58"><title>Claude Fable 5.2 · G · With siblings: 100% right (634 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="306.0" r="16.00" fill="#081d58"><title>Claude Fable 5.2 · T · With siblings: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="306.0" r="15.60" fill="#253494"><title>Gemini 4 Carbon · N · With siblings: 96% right (598 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="306.0" r="15.56" fill="#253494"><title>Gemini 4 Carbon · G · With siblings: 96% right (595 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="306.0" r="16.00" fill="#081d58"><title>Gemini 4 Carbon · T · With siblings: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="306.0" r="15.51" fill="#225ea8"><title>Gemini Helium · G · With siblings: 93% right (570 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="306.0" r="16.00" fill="#081d58"><title>Gemini Helium · T · With siblings: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="306.0" r="15.53" fill="#253494"><title>GPT-6.3 Astra · N · With siblings: 96% right (592 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="306.0" r="15.69" fill="#253494"><title>GPT-6.3 Astra · G · With siblings: 96% right (605 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="306.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="306.0" r="16.00" fill="#081d58"><title>GPT-6.3 Astra · T · With siblings: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<text x="4" y="350.0" font-size="11" font-weight="600" fill="#0b0b0b">Children count</text>
+<circle cx="138.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="138.0" cy="346.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · N · Children count: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="178.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="178.0" cy="346.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · G · Children count: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="218.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="218.0" cy="346.0" r="16.00" fill="#081d58"><title>Claude Opus 5.6 · T · Children count: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="258.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="258.0" cy="346.0" r="15.80" fill="#081d58"><title>Claude Fable 5.2 · N · Children count: 100% right (634 of 634); 634 of 650 scored</title></circle>
+<circle cx="298.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="298.0" cy="346.0" r="15.80" fill="#081d58"><title>Claude Fable 5.2 · G · Children count: 100% right (634 of 634); 634 of 650 scored</title></circle>
+<circle cx="338.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="338.0" cy="346.0" r="16.00" fill="#081d58"><title>Claude Fable 5.2 · T · Children count: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="378.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="378.0" cy="346.0" r="15.60" fill="#081d58"><title>Gemini 4 Carbon · N · Children count: 100% right (618 of 618); 618 of 650 scored</title></circle>
+<circle cx="418.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="346.0" r="15.56" fill="#081d58"><title>Gemini 4 Carbon · G · Children count: 100% right (615 of 615); 615 of 650 scored</title></circle>
+<circle cx="458.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="458.0" cy="346.0" r="16.00" fill="#081d58"><title>Gemini 4 Carbon · T · Children count: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="538.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="538.0" cy="346.0" r="15.51" fill="#081d58"><title>Gemini Helium · G · Children count: 100% right (611 of 611); 611 of 650 scored</title></circle>
+<circle cx="578.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="578.0" cy="346.0" r="16.00" fill="#081d58"><title>Gemini Helium · T · Children count: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<circle cx="618.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="618.0" cy="346.0" r="15.53" fill="#081d58"><title>GPT-6.3 Astra · N · Children count: 100% right (612 of 612); 612 of 650 scored</title></circle>
+<circle cx="658.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="658.0" cy="346.0" r="15.69" fill="#081d58"><title>GPT-6.3 Astra · G · Children count: 100% right (625 of 625); 625 of 650 scored</title></circle>
+<circle cx="698.0" cy="346.0" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="698.0" cy="346.0" r="16.00" fill="#081d58"><title>GPT-6.3 Astra · T · Children count: 100% right (650 of 650); 650 of 650 scored</title></circle>
+<line x1="118" x2="118" y1="6" y2="366" stroke="#8a8984" stroke-width="1"/>
+<line x1="238" x2="238" y1="6" y2="366" stroke="#8a8984" stroke-width="1"/>
+<line x1="358" x2="358" y1="6" y2="366" stroke="#8a8984" stroke-width="1"/>
+<line x1="478" x2="478" y1="6" y2="366" stroke="#8a8984" stroke-width="1"/>
+<line x1="598" x2="598" y1="6" y2="366" stroke="#8a8984" stroke-width="1"/>
+<line x1="718.5" x2="718.5" y1="6" y2="366" stroke="#8a8984" stroke-width="1"/>
+<line x1="118" x2="718.5" y1="28" y2="28" stroke="#9d9c96" stroke-width="0.6"/>
+<line x1="0" x2="718.5" y1="46" y2="46" stroke="#8a8984" stroke-width="1"/>
+<line x1="0" x2="718.5" y1="366" y2="366" stroke="#8a8984" stroke-width="1"/>
+<text x="0" y="395" font-size="10" fill="#52514e">Share right (%):</text>
+<rect x="84" y="386" width="24" height="11" fill="#edf8b1"/>
+<text x="96.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e"><40</text>
+<rect x="108" y="386" width="24" height="11" fill="#c7e9b4"/>
+<text x="120.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e">40</text>
+<rect x="132" y="386" width="24" height="11" fill="#7fcdbb"/>
+<text x="144.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e">60</text>
+<rect x="156" y="386" width="24" height="11" fill="#41b6c4"/>
+<text x="168.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e">70</text>
+<rect x="180" y="386" width="24" height="11" fill="#1d91c0"/>
+<text x="192.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e">80</text>
+<rect x="204" y="386" width="24" height="11" fill="#225ea8"/>
+<text x="216.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e">90</text>
+<rect x="228" y="386" width="24" height="11" fill="#253494"/>
+<text x="240.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e">95</text>
+<rect x="252" y="386" width="24" height="11" fill="#081d58"/>
+<text x="264.0" y="408" font-size="8.5" text-anchor="middle" fill="#52514e">100</text>
+<text x="310" y="395" font-size="10" fill="#52514e">Travelers scored:</text>
+<circle cx="418.0" cy="391" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="418.0" cy="391" r="16.00" fill="#1d91c0"><title>650 of 650 scored</title></circle>
+<text x="418.0" y="419.0" font-size="8.5" text-anchor="middle" fill="#52514e">650</text>
+<circle cx="464.0" cy="391" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="464.0" cy="391" r="13.85" fill="#1d91c0"><title>487 of 650 scored</title></circle>
+<text x="464.0" y="419.0" font-size="8.5" text-anchor="middle" fill="#52514e">487</text>
+<circle cx="510.0" cy="391" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="510.0" cy="391" r="11.31" fill="#1d91c0"><title>325 of 650 scored</title></circle>
+<text x="510.0" y="419.0" font-size="8.5" text-anchor="middle" fill="#52514e">325</text>
+<circle cx="556.0" cy="391" r="16.0" fill="none" stroke="#9d9c96" stroke-width="0.7"/><circle cx="556.0" cy="391" r="7.99" fill="#1d91c0"><title>162 of 650 scored</title></circle>
+<text x="556.0" y="419.0" font-size="8.5" text-anchor="middle" fill="#52514e">162</text>
+<text x="0" y="438" font-size="10" fill="#52514e">Outline: all 650 answers possible (every ground-truth traveler × 10 runs) · filled area: travelers scored · fill color: share of those right</text>
+<text x="0" y="454" font-size="10" fill="#52514e">N: image only · G: image + guidance · T: image + guidance + transcription · 10 runs, three pages pooled</text>
+<text x="0" y="474" font-size="10" fill="#52514e">Gemini models at a lower thinking level than their default: Gemini 4 Carbon low, Gemini Helium medium · no value shown: Gemini Helium N not completed</text>
+</svg>

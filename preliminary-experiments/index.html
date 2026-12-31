@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Preliminary Experiments — Question Answering and Data Extraction
-description: Two experiments on 18th-century Venetian archival records, rerun with five newer models.
+description: Two experiments on 18th-century Venetian archival records, rerun with five late-2026 models.
 ---
 
 <style>
@@ -47,7 +47,7 @@ description: Two experiments on 18th-century Venetian archival records, rerun wi
 <p class="sub">Claude Opus 5.6 &middot; Claude Fable 5.2 &middot; Gemini 4 Carbon &middot; Gemini Helium &middot; GPT-6.3 Astra</p>
 <p class="intro">
   The two experiments from our <a href="{{ '/preliminary-work/' | relative_url }}">preliminary work</a>,
-  run again on five newer models with the same prompts and scoring rules.
+  run again on five late-2026 models with the same prompts and scoring rules.
   The Part I ground truth was corrected on 2026-12-30; the <a href="{{ '/preliminary-experiments/compare-old-new.html' | relative_url }}#scoring-changes">comparison page</a> explains the changes.
   Each results page gives the date it was generated and the date its data was collected.
 </p>
@@ -60,8 +60,8 @@ description: Two experiments on 18th-century Venetian archival records, rerun wi
   </li>
   <li>
     <div class="report-main">
-      <div class="report-title"><a href="{{ '/preliminary-experiments/compare-old-new.html' | relative_url }}">Original and Newer Models Compared</a></div>
-      <div class="desc">The main results of both parts for all ten models: the five from the original experiments and the five newer ones. Part I accuracy, naive and guided; Part II F1 and name error rate in conditions N, G and T.</div>
+      <div class="report-title"><a href="{{ '/preliminary-experiments/compare-old-new.html' | relative_url }}">Early-2026 and Late-2026 Models Compared</a></div>
+      <div class="desc">The main results of both parts for all ten models: five early-2026 models and five late-2026 models. Part I accuracy, naive and guided; Part II F1 and name error rate in conditions N, G and T.</div>
     </div>
   </li>
 </ul>
@@ -118,6 +118,12 @@ description: Two experiments on 18th-century Venetian archival records, rerun wi
   </li>
   <li>
     <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/raw_answers_short.html' | relative_url }}">Every Answer in Every Run: Counts and Short Answers</a></div>
+      <div class="desc">Every run&rsquo;s answer to the counting and short-answer questions, naive beside guided, colored by size of error. Leaves out only the page images that every model answered correctly in every run.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
       <div class="report-title"><a href="{{ '/preliminary-experiments/difficulty_comparison.html' | relative_url }}">Difficulty Analysis</a></div>
       <div class="desc">Which questions are hardest and easiest across models, naive and guided side by side.</div>
     </div>
@@ -136,8 +142,14 @@ description: Two experiments on 18th-century Venetian archival records, rerun wi
   </li>
   <li>
     <div class="report-main">
+      <div class="report-title"><a href="{{ '/preliminary-experiments/raw_answers_transcription.html' | relative_url }}">Every Answer in Every Run: Transcription</a></div>
+      <div class="desc">Every run&rsquo;s answer to Q2, Q10, Q12 and Q22, lined up with the ground truth phrase by phrase, with the differences marked.</div>
+    </div>
+  </li>
+  <li>
+    <div class="report-main">
       <div class="report-title"><a href="{{ '/preliminary-experiments/transcription_runs.html' | relative_url }}">Transcription Answers: Best and Worst Runs, All Ten Models</a></div>
-      <div class="desc">Every answer to Q10, Q12 and Q22 in each model&rsquo;s best and worst run, naive and guided, beside the ground truth. Includes the original models.</div>
+      <div class="desc">Every answer to Q10, Q12 and Q22 in each model&rsquo;s best and worst run, naive and guided, beside the ground truth. Includes the early-2026 models.</div>
     </div>
   </li>
   <li>
@@ -149,7 +161,7 @@ description: Two experiments on 18th-century Venetian archival records, rerun wi
   <li>
     <div class="report-main">
       <div class="report-title"><a href="{{ '/preliminary-experiments/number_gender_runs.html' | relative_url }}">Number, Gender and Plural Errors by Run, All Ten Models</a></div>
-      <div class="desc">Which of the 10 runs contain these errors, and what each run wrote. Includes the original models.</div>
+      <div class="desc">Which of the 10 runs contain these errors, and what each run wrote. Includes the early-2026 models.</div>
     </div>
   </li>
   <li>

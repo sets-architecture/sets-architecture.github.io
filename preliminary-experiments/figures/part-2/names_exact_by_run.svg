@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 822 300" width="822" height="300" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="822" height="300" fill="#ffffff"/>
+<text x="0" y="14" font-size="12" font-weight="600" fill="#0b0b0b">Matched names spelled exactly right, per run</text>
+<text x="0" y="32" font-size="10" fill="#52514e">Share of matched names with no character edits · more is better</text>
+<text x="0" y="48" font-size="10" fill="#52514e">10 runs per model; runs with the same value share one dot, its area proportional to their number · N and G share a scale; T has its own</text>
+<text x="0" y="64" font-size="10" fill="#52514e">N: image only · G: image + guidance · T: image + guidance + transcription</text>
+<text x="0" y="111.0" font-size="11" font-weight="600" fill="#0b0b0b">Claude Opus 5.6</text>
+<text x="0" y="141.0" font-size="11" font-weight="600" fill="#0b0b0b">Claude Fable 5.2</text>
+<line x1="0" x2="810" y1="122" y2="122" stroke="#e4e3df" stroke-width="1"/>
+<text x="0" y="171.0" font-size="11" font-weight="600" fill="#0b0b0b">Gemini 4 Carbon</text>
+<line x1="0" x2="810" y1="152" y2="152" stroke="#e4e3df" stroke-width="1"/>
+<text x="0" y="201.0" font-size="11" font-weight="600" fill="#0b0b0b">Gemini Helium</text>
+<line x1="0" x2="810" y1="182" y2="182" stroke="#e4e3df" stroke-width="1"/>
+<text x="0" y="231.0" font-size="11" font-weight="600" fill="#0b0b0b">GPT-6.3 Astra</text>
+<line x1="0" x2="810" y1="212" y2="212" stroke="#e4e3df" stroke-width="1"/>
+<text x="217.0" y="84" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0b0b0b">N</text>
+<line x1="112" x2="322" y1="242" y2="242" stroke="#8a8984" stroke-width="0.8"/>
+<line x1="112.00" x2="112.00" y1="92" y2="246" stroke="#8a8984" stroke-width="0.8"/>
+<text x="112.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">20%</text>
+<line x1="154.00" x2="154.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="154.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">30%</text>
+<line x1="196.00" x2="196.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="196.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">40%</text>
+<line x1="238.00" x2="238.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="238.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">50%</text>
+<line x1="280.00" x2="280.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="280.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">60%</text>
+<line x1="322.00" x2="322.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="322.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">70%</text>
+<circle cx="286.46" cy="107.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, N, runs 7, 9: 61.5% of matched names exact</title></circle>
+<circle cx="292.92" cy="107.00" r="5.81" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, N, runs 1, 2, 4, 5, 8: 63.1% of matched names exact</title></circle>
+<circle cx="299.38" cy="107.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, N, run 3: 64.6% of matched names exact</title></circle>
+<circle cx="305.85" cy="107.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, N, runs 6, 10: 66.2% of matched names exact</title></circle>
+<circle cx="234.67" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, run 4: 49.2% of matched names exact</title></circle>
+<circle cx="238.00" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, run 8: 50.0% of matched names exact</title></circle>
+<circle cx="241.33" cy="137.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, runs 5, 9: 50.8% of matched names exact</title></circle>
+<circle cx="251.12" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, run 2: 53.1% of matched names exact</title></circle>
+<circle cx="254.67" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, run 10: 54.0% of matched names exact</title></circle>
+<circle cx="257.69" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, run 1: 54.7% of matched names exact</title></circle>
+<circle cx="264.25" cy="137.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, runs 3, 6: 56.2% of matched names exact</title></circle>
+<circle cx="265.10" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, N, run 7: 56.5% of matched names exact</title></circle>
+<circle cx="194.67" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 9: 39.7% of matched names exact</title></circle>
+<circle cx="197.35" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 3: 40.3% of matched names exact</title></circle>
+<circle cx="207.02" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 7: 42.6% of matched names exact</title></circle>
+<circle cx="220.20" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 6: 45.8% of matched names exact</title></circle>
+<circle cx="227.67" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 2: 47.5% of matched names exact</title></circle>
+<circle cx="238.00" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 8: 50.0% of matched names exact</title></circle>
+<circle cx="244.77" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 4: 51.6% of matched names exact</title></circle>
+<circle cx="248.00" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 10: 52.4% of matched names exact</title></circle>
+<circle cx="254.67" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 5: 54.0% of matched names exact</title></circle>
+<circle cx="258.32" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, N, run 1: 54.8% of matched names exact</title></circle>
+<circle cx="151.93" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 6: 29.5% of matched names exact</title></circle>
+<circle cx="158.82" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 3: 31.1% of matched names exact</title></circle>
+<circle cx="161.00" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 8: 31.7% of matched names exact</title></circle>
+<circle cx="168.00" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 9: 33.3% of matched names exact</title></circle>
+<circle cx="170.26" cy="227.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, runs 7, 10: 33.9% of matched names exact</title></circle>
+<circle cx="175.00" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 4: 35.0% of matched names exact</title></circle>
+<circle cx="186.36" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 5: 37.7% of matched names exact</title></circle>
+<circle cx="201.33" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 1: 41.3% of matched names exact</title></circle>
+<circle cx="204.13" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, N, run 2: 41.9% of matched names exact</title></circle>
+<text x="461.0" y="84" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0b0b0b">G</text>
+<line x1="356" x2="566" y1="242" y2="242" stroke="#8a8984" stroke-width="0.8"/>
+<line x1="356.00" x2="356.00" y1="92" y2="246" stroke="#8a8984" stroke-width="0.8"/>
+<text x="356.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">20%</text>
+<line x1="398.00" x2="398.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="398.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">30%</text>
+<line x1="440.00" x2="440.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="440.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">40%</text>
+<line x1="482.00" x2="482.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="482.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">50%</text>
+<line x1="524.00" x2="524.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="524.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">60%</text>
+<line x1="566.00" x2="566.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="566.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">70%</text>
+<circle cx="530.46" cy="107.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, G, runs 3, 5, 7: 61.5% of matched names exact</title></circle>
+<circle cx="536.92" cy="107.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, G, runs 1, 2, 6: 63.1% of matched names exact</title></circle>
+<circle cx="543.38" cy="107.00" r="5.20" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, G, runs 4, 8, 9, 10: 64.6% of matched names exact</title></circle>
+<circle cx="478.67" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, run 6: 49.2% of matched names exact</title></circle>
+<circle cx="485.23" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, run 1: 50.8% of matched names exact</title></circle>
+<circle cx="488.56" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, run 4: 51.6% of matched names exact</title></circle>
+<circle cx="492.00" cy="137.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, runs 2, 9: 52.4% of matched names exact</title></circle>
+<circle cx="498.15" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, run 10: 53.8% of matched names exact</title></circle>
+<circle cx="498.67" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, run 5: 54.0% of matched names exact</title></circle>
+<circle cx="508.25" cy="137.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, runs 7, 8: 56.2% of matched names exact</title></circle>
+<circle cx="517.00" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, G, run 3: 58.3% of matched names exact</title></circle>
+<circle cx="454.00" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, run 9: 43.3% of matched names exact</title></circle>
+<circle cx="468.45" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, run 7: 46.8% of matched names exact</title></circle>
+<circle cx="475.44" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, run 4: 48.4% of matched names exact</title></circle>
+<circle cx="485.33" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, run 8: 50.8% of matched names exact</title></circle>
+<circle cx="492.33" cy="167.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, runs 3, 6: 52.5% of matched names exact</title></circle>
+<circle cx="498.67" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, run 5: 54.0% of matched names exact</title></circle>
+<circle cx="499.80" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, run 10: 54.2% of matched names exact</title></circle>
+<circle cx="506.10" cy="167.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, G, runs 1, 2: 55.7% of matched names exact</title></circle>
+<circle cx="421.03" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 2: 35.5% of matched names exact</title></circle>
+<circle cx="432.00" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 3: 38.1% of matched names exact</title></circle>
+<circle cx="433.00" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 8: 38.3% of matched names exact</title></circle>
+<circle cx="451.02" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 5: 42.6% of matched names exact</title></circle>
+<circle cx="457.08" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 10: 44.1% of matched names exact</title></circle>
+<circle cx="461.68" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 6: 45.2% of matched names exact</title></circle>
+<circle cx="468.45" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 9: 46.8% of matched names exact</title></circle>
+<circle cx="471.67" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 7: 47.5% of matched names exact</title></circle>
+<circle cx="482.00" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 4: 50.0% of matched names exact</title></circle>
+<circle cx="485.68" cy="197.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, G, run 1: 50.9% of matched names exact</title></circle>
+<circle cx="412.00" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, run 4: 33.3% of matched names exact</title></circle>
+<circle cx="423.48" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, run 3: 36.1% of matched names exact</title></circle>
+<circle cx="425.33" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, run 10: 36.5% of matched names exact</title></circle>
+<circle cx="433.00" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, run 2: 38.3% of matched names exact</title></circle>
+<circle cx="436.06" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, run 9: 39.1% of matched names exact</title></circle>
+<circle cx="438.67" cy="227.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, runs 5, 6, 7: 39.7% of matched names exact</title></circle>
+<circle cx="448.13" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, run 1: 41.9% of matched names exact</title></circle>
+<circle cx="452.00" cy="227.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, G, run 8: 42.9% of matched names exact</title></circle>
+<text x="705.0" y="84" font-size="11.5" font-weight="600" text-anchor="middle" fill="#0b0b0b">T</text>
+<line x1="600" x2="810" y1="242" y2="242" stroke="#8a8984" stroke-width="0.8"/>
+<line x1="600.00" x2="600.00" y1="92" y2="246" stroke="#8a8984" stroke-width="0.8"/>
+<text x="600.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">90%</text>
+<line x1="642.00" x2="642.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="642.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">92%</text>
+<line x1="684.00" x2="684.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="684.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">94%</text>
+<line x1="726.00" x2="726.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="726.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">96%</text>
+<line x1="768.00" x2="768.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="768.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">98%</text>
+<line x1="810.00" x2="810.00" y1="92" y2="246" stroke="#e4e3df" stroke-width="0.8"/>
+<text x="810.00" y="258" font-size="9.5" text-anchor="middle" fill="#52514e">100%</text>
+<circle cx="648.46" cy="107.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, T, runs 3, 6, 7: 92.3% of matched names exact</title></circle>
+<circle cx="680.77" cy="107.00" r="5.81" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, T, runs 2, 4, 5, 9, 10: 93.8% of matched names exact</title></circle>
+<circle cx="713.08" cy="107.00" r="3.68" fill="#2a78d6" fill-opacity="0.6"><title>Claude Opus 5.6, T, runs 1, 8: 95.4% of matched names exact</title></circle>
+<circle cx="648.46" cy="137.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, T, run 4: 92.3% of matched names exact</title></circle>
+<circle cx="680.77" cy="137.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, T, runs 8, 9, 10: 93.8% of matched names exact</title></circle>
+<circle cx="713.08" cy="137.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, T, runs 1, 2, 7: 95.4% of matched names exact</title></circle>
+<circle cx="745.38" cy="137.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>Claude Fable 5.2, T, runs 3, 5, 6: 96.9% of matched names exact</title></circle>
+<circle cx="648.46" cy="167.00" r="5.20" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, T, runs 1, 4, 5, 9: 92.3% of matched names exact</title></circle>
+<circle cx="680.77" cy="167.00" r="5.81" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, T, runs 2, 3, 7, 8, 10: 93.8% of matched names exact</title></circle>
+<circle cx="713.08" cy="167.00" r="2.60" fill="#2a78d6" fill-opacity="0.6"><title>Gemini 4 Carbon, T, run 6: 95.4% of matched names exact</title></circle>
+<circle cx="648.46" cy="197.00" r="6.88" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, T, runs 2, 4, 5, 6, 7, 8, 10: 92.3% of matched names exact</title></circle>
+<circle cx="680.77" cy="197.00" r="4.50" fill="#2a78d6" fill-opacity="0.6"><title>Gemini Helium, T, runs 1, 3, 9: 93.8% of matched names exact</title></circle>
+<circle cx="745.38" cy="227.00" r="8.22" fill="#2a78d6" fill-opacity="0.6"><title>GPT-6.3 Astra, T, runs 1, 2, 3, 4, 5, 6, 7, 8, 9, 10: 96.9% of matched names exact</title></circle>
+<circle cx="642.13" cy="44" r="2.60" fill="#2a78d6" fill-opacity="0.6"/>
+<text x="648.73" y="47.5" font-size="9.5" fill="#52514e">1 run</text>
+<circle cx="695.54" cy="44" r="5.81" fill="#2a78d6" fill-opacity="0.6"/>
+<text x="705.36" y="47.5" font-size="9.5" fill="#52514e">5 runs</text>
+<circle cx="759.98" cy="44" r="8.22" fill="#2a78d6" fill-opacity="0.6"/>
+<text x="772.20" y="47.5" font-size="9.5" fill="#52514e">10 runs</text>
+<text x="0" y="290" font-size="10" fill="#52514e">Gemini models at a lower thinking level than their default: Gemini 4 Carbon low, Gemini Helium medium · no value shown: Gemini Helium N not completed</text>
+</svg>
