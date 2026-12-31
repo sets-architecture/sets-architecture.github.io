@@ -17,7 +17,7 @@ description: SETS project page.
   <h3 style="margin-top:0;">Experiments Completed December 2026</h3>
   <p>The Propel funded work launched us into a more refined set of experiments. The following page links to the details and analyses:</p>
   <ul>
-    <li><a href="{{ '/preliminary-experiments/' | relative_url }}"><b>Preliminary Experiments Part I and Part II</b></a> — Part I is a question-answering exercise across 39 archival page images under two conditions: with and without expert guidance. Part II is a data-extraction exercise across 3 archival page images which includes three conditions: without guidance, with guidance, and with both guidance and a transcription</li>
+    <li><a href="{{ '/preliminary-experiments/' | relative_url }}"><b>Preliminary Experiments Part I and Part II</b></a> — Part I is a question-answering exercise across 39 archival page images under two conditions: with and without expert guidance. Part II is a data-extraction exercise across 3 archival page images which includes three conditions: without guidance, with guidance, and with both guidance and a transcription.</li>
   </ul>
 </section>
 <section id="phase-1">
