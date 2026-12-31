@@ -27,7 +27,6 @@ description: SETS project page.
 </section>
 
 <section id="outcomes">
-  <h3 id="outcomes-title" style="margin-top:0;">Early Experiments</h3>
 
   <div class="card" aria-labelledby="outcomes-title">
     <!-- Mermaid diagram -->
