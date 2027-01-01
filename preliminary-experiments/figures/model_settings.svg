@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902 224" width="902" height="224" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="902" height="224" fill="#ffffff"/>
+<line x1="0" y1="1" x2="902" y2="1" stroke="#0b0b0b" stroke-width="1.2"/>
+<text x="112" y="20" font-size="11" fill="#0b0b0b" font-weight="600">Claude Opus 5.6</text>
+<text x="270" y="20" font-size="11" fill="#0b0b0b" font-weight="600">Claude Fable 5.2</text>
+<text x="428" y="20" font-size="11" fill="#0b0b0b" font-weight="600">Gemini 4 Carbon</text>
+<text x="586" y="20" font-size="11" fill="#0b0b0b" font-weight="600">Gemini Helium</text>
+<text x="744" y="20" font-size="11" fill="#0b0b0b" font-weight="600">GPT-6.3 Astra</text>
+<line x1="0" y1="31" x2="902" y2="31" stroke="#0b0b0b" stroke-width="0.8"/>
+<text x="0" y="51" font-size="11" fill="#0b0b0b" font-weight="600">API model ID</text>
+<text x="112" y="51" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace" style="font-size:9.6px">claude-opus-5-6</text>
+<text x="270" y="51" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace" style="font-size:9.6px">claude-fable-5-2</text>
+<text x="428" y="51" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace" style="font-size:9.6px">gemini-4-carbon</text>
+<text x="586" y="51" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace" style="font-size:9.6px">gemini-helium</text>
+<text x="744" y="51" font-size="11" fill="#0b0b0b" font-family="Menlo, Consolas, monospace" style="font-size:9.6px">gpt-6.3-astra</text>
+<line x1="0" y1="64" x2="902" y2="64" stroke="#c9c8c3" stroke-width="1"/>
+<text x="0" y="84" font-size="11" fill="#0b0b0b" font-weight="600">Released</text>
+<text x="112" y="84" font-size="11" fill="#0b0b0b">December 21, 2026</text>
+<text x="270" y="84" font-size="11" fill="#0b0b0b">November 9, 2026</text>
+<text x="428" y="84" font-size="11" fill="#0b0b0b">November 10, 2026</text>
+<text x="586" y="84" font-size="11" fill="#0b0b0b">December 18, 2026</text>
+<text x="744" y="84" font-size="11" fill="#0b0b0b">December 11, 2026</text>
+<line x1="0" y1="97" x2="902" y2="97" stroke="#c9c8c3" stroke-width="1"/>
+<text x="0" y="117" font-size="11" fill="#0b0b0b" font-weight="600">Reasoning</text>
+<text x="112" y="117" font-size="11" fill="#0b0b0b">effort medium</text>
+<text x="270" y="117" font-size="11" fill="#0b0b0b">effort high</text>
+<text x="428" y="117" font-size="11" fill="#0b0b0b">Part I: thinking level medium</text>
+<text x="428" y="132" font-size="11" fill="#0b0b0b">Part II: thinking level low</text>
+<text x="586" y="117" font-size="11" fill="#0b0b0b">Part I: thinking level high</text>
+<text x="586" y="132" font-size="11" fill="#0b0b0b">Part II: thinking level medium</text>
+<text x="744" y="117" font-size="11" fill="#0b0b0b">reasoning effort medium</text>
+<line x1="0" y1="145" x2="902" y2="145" stroke="#c9c8c3" stroke-width="1"/>
+<text x="0" y="165" font-size="11" fill="#0b0b0b" font-weight="600">Output token limit</text>
+<text x="112" y="165" font-size="11" fill="#0b0b0b">64,000</text>
+<text x="270" y="165" font-size="11" fill="#0b0b0b">64,000</text>
+<text x="428" y="165" font-size="11" fill="#0b0b0b">32,768</text>
+<text x="586" y="165" font-size="11" fill="#0b0b0b">65,536</text>
+<text x="744" y="165" font-size="11" fill="#0b0b0b">64,000</text>
+<line x1="0" y1="178" x2="902" y2="178" stroke="#0b0b0b" stroke-width="1.2"/>
+<text x="0" y="196" font-size="10" fill="#52514e">Part I: question answering. Part II: data extraction. The limit includes reasoning tokens and is the same in both parts.</text>
+<text x="0" y="210" font-size="10" fill="#52514e">The Gemini models ran at a lower level than their default in Part II.</text>
+</svg>

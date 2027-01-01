@@ -19,15 +19,17 @@ a { color: #1858a7; }
 <body>
 <p class="back"><a href="/preliminary-experiments/">&larr; Preliminary Experiments</a></p>
 <h1>Model parameters: what each model is sent, and why</h1>
-<p class="dates">Page generated: 2026-12-31<br>Source updated: 2026-12-31</p>
+<p class="dates">Page generated: 2027-01-01<br>Source updated: 2027-01-01</p>
 <p>Applies to every call in both experiments: question answering (guided and naive) and
 data extraction (phases N naive, G guided, T + transcription). Vendor documentation was read on 2026-12-28, and the
 behaviour marked <em>verified</em> was observed from the APIs that day.</p>
 <h2 id="the-rule-applied-to-every-model">The rule applied to every model</h2>
 <ol>
-<li><strong>One sampling setting, the vendor default.</strong> The early-2026 models ran at
-   temperature 0. None of these five models allows that (details per model
-   below). Temperature is therefore not sent to any model. Checkpoints carry the
+<li><strong>One sampling setting, the vendor default.</strong> Four of the five early-2026
+   models ran at temperature 0. The fifth, Claude Opus 4.5 (thinking), ran at 1,
+   the default, because extended thinking requires it. None of the five late-2026
+   models can be run at temperature 0 (details per model below). Temperature is
+   therefore not sent to any of them. Checkpoints carry the
    label <code>single</code> instead of <code>t0</code>.</li>
 <li><strong>Reasoning depth at the vendor's default level, written out explicitly.</strong> All
    five models reason before answering, and none can be switched to plain
