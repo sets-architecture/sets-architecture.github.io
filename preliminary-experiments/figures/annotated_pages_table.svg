@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 224" width="580" height="224" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="580" height="224" fill="#ffffff"/>
+<line x1="0" y1="1" x2="580" y2="1" stroke="#0b0b0b" stroke-width="1.2"/>
+<text x="0" y="35" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600">Page</text>
+<text x="190" y="20" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">Structural</text>
+<text x="190" y="35" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">complexity</text>
+<text x="320" y="20" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">Visual</text>
+<text x="320" y="35" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">density</text>
+<text x="450" y="20" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">Mean accuracy,</text>
+<text x="450" y="35" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">early-2026 models</text>
+<text x="580" y="20" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">Mean accuracy,</text>
+<text x="580" y="35" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="600">late-2026 models</text>
+<line x1="0" y1="46" x2="580" y2="46" stroke="#0b0b0b" stroke-width="0.8"/>
+<text x="0" y="66" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600">3</text>
+<text x="190" y="66" font-size="11" fill="#0b0b0b" text-anchor="end">3.6</text>
+<text x="320" y="66" font-size="11" fill="#0b0b0b" text-anchor="end">0.0</text>
+<text x="450" y="66" font-size="11" fill="#0b0b0b" text-anchor="end">85.3%</text>
+<text x="580" y="66" font-size="11" fill="#0b0b0b" text-anchor="end">99.0%</text>
+<line x1="0" y1="79" x2="580" y2="79" stroke="#c9c8c3" stroke-width="1"/>
+<text x="0" y="99" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600">7</text>
+<text x="190" y="99" font-size="11" fill="#0b0b0b" text-anchor="end">2.7</text>
+<text x="320" y="99" font-size="11" fill="#0b0b0b" text-anchor="end">16.8</text>
+<text x="450" y="99" font-size="11" fill="#0b0b0b" text-anchor="end">86.4%</text>
+<text x="580" y="99" font-size="11" fill="#0b0b0b" text-anchor="end">99.4%</text>
+<line x1="0" y1="112" x2="580" y2="112" stroke="#c9c8c3" stroke-width="1"/>
+<text x="0" y="132" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600">13</text>
+<text x="190" y="132" font-size="11" fill="#0b0b0b" text-anchor="end">2.7</text>
+<text x="320" y="132" font-size="11" fill="#0b0b0b" text-anchor="end">15.8</text>
+<text x="450" y="132" font-size="11" fill="#0b0b0b" text-anchor="end">81.9%</text>
+<text x="580" y="132" font-size="11" fill="#0b0b0b" text-anchor="end">96.7%</text>
+<line x1="0" y1="145" x2="580" y2="145" stroke="#c9c8c3" stroke-width="1"/>
+<text x="0" y="165" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600">15</text>
+<text x="190" y="165" font-size="11" fill="#0b0b0b" text-anchor="end">0.0</text>
+<text x="320" y="165" font-size="11" fill="#0b0b0b" text-anchor="end">44.4</text>
+<text x="450" y="165" font-size="11" fill="#0b0b0b" text-anchor="end">83.2%</text>
+<text x="580" y="165" font-size="11" fill="#0b0b0b" text-anchor="end">99.7%</text>
+<line x1="0" y1="178" x2="580" y2="178" stroke="#0b0b0b" stroke-width="1.2"/>
+<text x="0" y="196" font-size="10" fill="#52514e">Complexity and density are scaled from 0 (the lowest of the 39 pages) to 100 (the highest).</text>
+<text x="0" y="210" font-size="10" fill="#52514e">Mean accuracy of five models, guided condition, all 22 questions, 10 runs per model.</text>
+</svg>
